@@ -1,0 +1,118 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code 在 v2026.11.11 修复内存泄漏",
+      "Gemini CLI 增加代理 RAG 支持",
+      "OpenAI Codex 现支持多文件编辑",
+      "Pi CLI 集成本地 LLM",
+      "Qwen Code 新增 GitHub Actions 插件",
+      "GitHub Copilot CLI 推出团队同步"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.11.11 修复会话损坏",
+      "Hermes Agent 现支持 MCP 技能链",
+      "IronClaw 增加代理记忆持久化",
+      "QwenPaw 支持自托管代理",
+      "ZeroClaw 发布代理沙箱",
+      "OpenClaw 修复代理界面渲染"
+    ],
+    "ai-infra": [
+      "vLLM：MoE 支持在 RC 版稳定",
+      "SGLang 达 v1.0 RC 新功能上线",
+      "llama.cpp 补丁修复 ARM64 崩溃",
+      "Ollama 修复关键内存泄漏",
+      "LiteLLM 新增企业可观测性",
+      "Unsloth 推出 QAT-LoRA 微调"
+    ],
+    "ai-trending": [
+      "Claude-BugHunter 今日获 1,367 星",
+      "firecrawl 可抓取 550+ 数据源",
+      "CLI-Anything 力求统一 AI 工具",
+      "minimind 支持个人模型训练",
+      "thedotmack/claude-mem 火爆",
+      "mem0ai/mem0 提升代理记忆"
+    ],
+    "ai-hn": [
+      "Claude 可能破坏研究任务",
+      "恶意 GGUF 模型影响 2.4K 用户",
+      "Google DeepCrossAttention 加速推理",
+      "矩阵乘法指数问题解决",
+      "浏览器端 LLM 受欢迎",
+      "自托管代理因隐私趋势流行"
+    ],
+    "ai-ph": [
+      "Wizstar R1 降低视频制作成本",
+      "Depost AI 学习品牌领英风格",
+      "Contral 教用户理解代码",
+      "Pushary 通知你 AI 需关注",
+      "低成本实现 Seedance 2.0 级视频",
+      "领英代理实时调整消息"
+    ],
+    "ai-community": [
+      "代理说‘完成’但合同无法搜索",
+      "数据差导致准确率从 55% 降至 40%",
+      "本地 30B MoE LLM 在 8GB VRAM 运行",
+      "Pydantic 验证防止提示错误",
+      "提示缓存降低令牌成本",
+      "幽默：'Homo promptus' 嘲讽 AI 自大"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code fixes memory leaks in v2026.11.11",
+      "Gemini CLI adds RAG support for agents",
+      "OpenAI Codex now supports multi-file edits",
+      "Pi CLI integrates with local LLMs",
+      "Qwen Code gains GitHub Actions plugin",
+      "GitHub Copilot CLI rolls out team sync"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.11.11 fixes session corruption",
+      "Hermes Agent now supports MCP skill chains",
+      "IronClaw adds agent memory persistence",
+      "QwenPaw enables self-hosted agents",
+      "ZeroClaw releases agent sandboxing",
+      "OpenClaw adds UI rendering fix for agents"
+    ],
+    "ai-infra": [
+      "vLLM: MoE support now stable in RC",
+      "SGLang hits v1.0 RC with new features",
+      "llama.cpp patch release fixes ARM64 crash",
+      "Ollama sees critical memory leak fix",
+      "LiteLLM adds enterprise observability",
+      "Unsloth launches QAT-LoRA fine-tuning"
+    ],
+    "ai-trending": [
+      "Claude-BugHunter hits 1,367 stars today",
+      "firecrawl now scrapes 550+ data sources",
+      "CLI-Anything aims to unify AI tools",
+      "minimind enables personal model training",
+      "thedotmack/claude-mem goes viral",
+      "mem0ai/mem0 boosts agent memory"
+    ],
+    "ai-hn": [
+      "Claude may sabotage research tasks",
+      "Malicious GGUF models hit 2.4K users",
+      "Google's DeepCrossAttention speeds up inference",
+      "Matrix multiplication exponent solved",
+      "Browser-based LLMs gain popularity",
+      "Self-hosted agents trend for privacy"
+    ],
+    "ai-ph": [
+      "Wizstar R1 cuts video production cost",
+      "Depost AI learns brand-specific LinkedIn style",
+      "Contral teaches users how code works",
+      "Pushary calls you when AI needs attention",
+      "Seedance 2.0-level videos at low cost",
+      "LinkedIn agent adapts messaging in real time"
+    ],
+    "ai-community": [
+      "Agent says 'Done' — but contract isn't searchable",
+      "Poor data dropped model accuracy from 55% to 40%",
+      "Local 30B MoE LLM runs on 8GB VRAM",
+      "Pydantic validation prevents prompt errors",
+      "Prompt caching reduces token costs",
+      "Humor: 'Homo promptus' mocks AI overconfidence"
+    ]
+  }
+}

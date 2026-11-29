@@ -1,6 +1,6 @@
 {
   "anthropic": {
-    "lastChecked": "2026-11-28T04:11:31.926Z",
+    "lastChecked": "2026-11-29T03:12:59.345Z",
     "seenUrls": {
       "https://www.anthropic.com/news/responsible-scaling-policy-v3": "2026-11-13T22:37:05.591Z",
       "https://www.anthropic.com/research/deprecation-updates-opus-3": "2026-09-09T21:14:42.000Z",
@@ -565,7 +565,7 @@
     }
   },
   "openai": {
-    "lastChecked": "2026-11-28T04:11:33.891Z",
+    "lastChecked": "2026-11-29T03:13:01.059Z",
     "seenUrls": {
       "https://openai.com/index/arvind-kc-chief-people-officer/": "2026-11-03T13:34:40.079Z",
       "https://openai.com/index/put-ai-to-work-for-your-product-team/": "2026-11-10T09:52:35.698Z",
@@ -1535,7 +1535,7 @@
       "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/": "2026-11-25T01:34:06.453Z",
       "https://openai.com/business/learn/deploying-daybreak-red/": "2026-11-21T20:57:49.058Z",
       "https://openai.com/index/introducing-medchembench/": "2026-11-27T06:29:48.290Z",
-      "https://openai.com/index/perplexity-and-intelligence/": "2026-11-27T12:21:12.141Z",
+      "https://openai.com/index/perplexity-and-intelligence/": "2026-11-28T13:22:36.655Z",
       "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/": "2026-11-27T23:49:02.485Z"
     }
   }
