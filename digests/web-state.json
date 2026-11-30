@@ -1,6 +1,6 @@
 {
   "anthropic": {
-    "lastChecked": "2026-11-29T03:12:59.345Z",
+    "lastChecked": "2026-11-30T03:40:42.969Z",
     "seenUrls": {
       "https://www.anthropic.com/news/responsible-scaling-policy-v3": "2026-11-13T22:37:05.591Z",
       "https://www.anthropic.com/research/deprecation-updates-opus-3": "2026-09-09T21:14:42.000Z",
@@ -518,7 +518,7 @@
       "https://www.anthropic.com/news/anthropic-institute-agenda": "2026-11-18T17:12:33.278Z",
       "https://www.anthropic.com/news/deprecation-updates-opus-3": "2026-10-14T16:10:58.000Z",
       "https://www.anthropic.com/news/2028-ai-leadership": "2026-10-14T16:00:17.000Z",
-      "https://www.anthropic.com/research/writing-tools-for-agents": "2026-10-13T18:18:21.000Z",
+      "https://www.anthropic.com/research/writing-tools-for-agents": "2026-11-29T20:26:12.428Z",
       "https://www.anthropic.com/research/desktop-extensions": "2026-10-13T18:13:32.000Z",
       "https://www.anthropic.com/research/claude-think-tool": "2026-10-13T18:12:04.000Z",
       "https://www.anthropic.com/research/strategic-warning-for-ai-risk-progress-and-insights-from-our-frontier-red-team": "2026-10-23T20:56:25.000Z",
@@ -565,7 +565,7 @@
     }
   },
   "openai": {
-    "lastChecked": "2026-11-29T03:13:01.059Z",
+    "lastChecked": "2026-11-30T03:40:44.561Z",
     "seenUrls": {
       "https://openai.com/index/arvind-kc-chief-people-officer/": "2026-11-03T13:34:40.079Z",
       "https://openai.com/index/put-ai-to-work-for-your-product-team/": "2026-11-10T09:52:35.698Z",
@@ -1536,7 +1536,7 @@
       "https://openai.com/business/learn/deploying-daybreak-red/": "2026-11-21T20:57:49.058Z",
       "https://openai.com/index/introducing-medchembench/": "2026-11-27T06:29:48.290Z",
       "https://openai.com/index/perplexity-and-intelligence/": "2026-11-28T13:22:36.655Z",
-      "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/": "2026-11-27T23:49:02.485Z"
+      "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/": "2026-11-29T23:05:20.507Z"
     }
   }
 }

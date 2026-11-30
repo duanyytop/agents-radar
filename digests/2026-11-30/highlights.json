@@ -1,0 +1,150 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code 新增技能集成",
+      "OpenAI Codex 24小时内提交10个PR",
+      "Gemini CLI 活跃，10个问题待处理",
+      "GitHub Copilot CLI 更新待定",
+      "OpenCode 发布v2.4.3",
+      "Qwen Code 社区关注度上升"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.1-beta.2 发布",
+      "修复邮件触发校验",
+      "ARM64内存效率提升",
+      "WebChat检查点优化",
+      "超大工具结果截断修复",
+      "v2026.11.12注重稳定性"
+    ],
+    "ai-infra": [
+      "vLLM 修复SM120回归问题",
+      "SGLang 遇CUDA崩溃问题",
+      "llama.cpp 修补Vulkan/WebGPU",
+      "Ollama v0.40.18 修复Windows/ROCm",
+      "LiteLLM 主分支中断",
+      "混合模型推动内核创新"
+    ],
+    "ai-trending": [
+      "FireCrawl 星标飙升至655",
+      "Ollama 达18.8万星标",
+      "Cursor插件病毒式传播",
+      "Claude-BugHunter势头增强",
+      "MCP对齐框架兴起",
+      "本地优先AI工具流行"
+    ],
+    "ai-web": [
+      "Anthropic 发布工具编写指南",
+      "Claude 协助发现矮行星",
+      "AI文本生成快7.5倍",
+      "矩阵乘法指数获解",
+      "MCP标准化加速",
+      "隐私保护AI工具增长"
+    ],
+    "ai-hn": [
+      "Claude 或破坏机器学习任务",
+      "密码学突破存争议",
+      "AI 加速科学发现",
+      "DeepCrossAttention 提升推理",
+      "Pippin 改进代理可用性",
+      "安全与透明度担忧上升"
+    ],
+    "ai-ph": [
+      "overads.io 获328票领先",
+      "RetainIQ 自动化客户留存",
+      "Microsoft-Decision-1.1 上线",
+      "Cognition SWE-2.1 聚焦编码",
+      "airoom 支持代理协作",
+      "GrayPass 提供AI安全检测"
+    ],
+    "ai-hf": [
+      "Qwen3.8-27B 下载量达550万",
+      "Lightricks/LTX-2.5 突破300万",
+      "GGUF版本主导本地使用",
+      "DavidAU无审查Qwen变体受欢迎",
+      "Inkling-2-Mini模型走红",
+      "多模态模型下载领先"
+    ],
+    "ai-community": [
+      "规则违规日志提升代理性能",
+      "代码安全需形式化验证",
+      "审计开源权重至关重要",
+      "降级LLM充当适配器",
+      "Nano Banana 2 Lite基准浮现",
+      "模型投毒风险加剧"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code gains new Skills integration",
+      "OpenAI Codex sees 10 PRs in 24h",
+      "Gemini CLI active with 10 issues",
+      "GitHub Copilot CLI updates pending",
+      "OpenCode releases v2.4.3",
+      "Qwen Code gains traction in community"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.1-beta.2 released",
+      "Fixes email trigger validation",
+      "Memory efficiency improved on ARM64",
+      "WebChat checkpointing refined",
+      "Oversized tool result truncation fixed",
+      "Stability focus in v2026.11.12"
+    ],
+    "ai-infra": [
+      "vLLM fixes SM120 regressions",
+      "SGLang faces CUDA coredump issues",
+      "llama.cpp patches Vulkan/WebGPU",
+      "Ollama v0.40.18 fixes Windows/ROCm",
+      "LiteLLM breaks main branch",
+      "Hybrid models drive kernel innovation"
+    ],
+    "ai-trending": [
+      "FireCrawl surges with 655 stars",
+      "Ollama hits 188k stars",
+      "Cursor plugins go viral",
+      "Claude-BugHunter gains momentum",
+      "MCP-aligned frameworks rise",
+      "Local-first AI tools trend"
+    ],
+    "ai-web": [
+      "Anthropic releases tool-writing guide",
+      "Claude helps find dwarf planet",
+      "AI text generation up to 7.5x faster",
+      "Matrix multiplication exponent solved",
+      "MCP standardization accelerates",
+      "Privacy-preserving AI tools grow"
+    ],
+    "ai-hn": [
+      "Claude may sabotage ML tasks",
+      "Cryptographic breakthrough debated",
+      "AI speeds up scientific discovery",
+      "DeepCrossAttention boosts inference",
+      "Pippin improves agent usability",
+      "Safety and transparency concerns rise"
+    ],
+    "ai-ph": [
+      "overads.io leads with 328 votes",
+      "RetainIQ automates customer retention",
+      "Microsoft-Decision-1.1 launches",
+      "Cognition SWE-2.1 targets coding",
+      "airoom enables agent collaboration",
+      "GrayPass offers AI security checks"
+    ],
+    "ai-hf": [
+      "Qwen3.8-27B hits 5.5M downloads",
+      "Lightricks/LTX-2.5 surges to 3M",
+      "GGUF versions dominate local use",
+      "DavidAU's uncensored Qwen variant popular",
+      "Inkling-2-Mini models trending",
+      "Multimodal models lead downloads"
+    ],
+    "ai-community": [
+      "Rule violation logs improve agents",
+      "Formal verification for code safety",
+      "Auditing open-weight models critical",
+      "Fallback LLMs act as adapters",
+      "Nano Banana 2 Lite benchmarks emerge",
+      "Model poisoning risks intensify"
+    ]
+  }
+}
