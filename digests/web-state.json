@@ -1,6 +1,6 @@
 {
   "anthropic": {
-    "lastChecked": "2026-11-30T03:40:42.969Z",
+    "lastChecked": "2026-12-01T07:43:18.691Z",
     "seenUrls": {
       "https://www.anthropic.com/news/responsible-scaling-policy-v3": "2026-11-13T22:37:05.591Z",
       "https://www.anthropic.com/research/deprecation-updates-opus-3": "2026-09-09T21:14:42.000Z",
@@ -439,7 +439,7 @@
       "https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards": "2026-11-13T22:37:05.617Z",
       "https://www.anthropic.com/research/riemann-zeta": "2026-11-13T22:37:05.606Z",
       "https://www.anthropic.com/research/reviewing-the-evidence-on-worker-retraining-programs": "2026-11-13T17:02:43.417Z",
-      "https://www.anthropic.com/research/multiagent-systems": "2026-10-23T20:56:21.000Z",
+      "https://www.anthropic.com/research/multiagent-systems": "2026-11-30T19:21:01.801Z",
       "https://www.anthropic.com/news/claude-text-watermark": "2026-11-13T18:29:31.569Z",
       "https://www.anthropic.com/research/Claude-accelerates-protein-design": "2026-11-13T22:37:05.601Z",
       "https://www.anthropic.com/research/team/economics": "2026-10-17T01:04:54.000Z",
@@ -560,12 +560,13 @@
       "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": "2026-11-18T23:26:25.522Z",
       "https://www.anthropic.com/research/claude-black-hole-physics": "2026-11-18T21:42:44.116Z",
       "https://www.anthropic.com/news/ipo-close": "2026-11-20T12:41:01.161Z",
-      "https://www.anthropic.com/research/working-with-ai": "2026-11-23T22:13:27.525Z",
-      "https://www.anthropic.com/research/migrating-api-to-rust": "2026-11-25T16:27:43.869Z"
+      "https://www.anthropic.com/research/working-with-ai": "2026-11-30T10:08:01.993Z",
+      "https://www.anthropic.com/research/migrating-api-to-rust": "2026-11-25T16:27:43.869Z",
+      "https://www.anthropic.com/research/server-firmware-vulnerability": "2026-11-30T16:23:25.152Z"
     }
   },
   "openai": {
-    "lastChecked": "2026-11-30T03:40:44.561Z",
+    "lastChecked": "2026-12-01T07:43:18.829Z",
     "seenUrls": {
       "https://openai.com/index/arvind-kc-chief-people-officer/": "2026-11-03T13:34:40.079Z",
       "https://openai.com/index/put-ai-to-work-for-your-product-team/": "2026-11-10T09:52:35.698Z",
@@ -576,7 +577,7 @@
       "https://openai.com/index/inside-our-in-house-data-agent/": "2026-11-02T13:19:13.083Z",
       "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/": "2026-11-08T12:36:48.447Z",
       "https://openai.com/index/openai-deutschland/": "2026-11-09T18:35:33.421Z",
-      "https://openai.com/news/": "2026-11-27T09:12:47.822Z",
+      "https://openai.com/news/": "2026-11-30T21:21:34.802Z",
       "https://openai.com/news/engineering/": "2026-11-27T09:12:27.602Z",
       "https://openai.com/news/safety-alignment/": "2026-11-27T09:12:25.549Z",
       "https://openai.com/news/product-releases/": "2026-11-27T09:12:39.669Z",
@@ -776,10 +777,10 @@
       "https://openai.com/index/introducing-the-teen-safety-blueprint/": "2026-11-14T12:44:45.929Z",
       "https://openai.com/index/openai-api/": "2026-11-27T06:34:31.390Z",
       "https://openai.com/index/gpt-4o-system-card/": "2026-11-05T10:12:01.391Z",
-      "https://openai.com/index/gpt-4-research/": "2026-11-23T23:51:08.017Z",
+      "https://openai.com/index/gpt-4-research/": "2026-12-01T06:56:40.737Z",
       "https://openai.com/index/memory-and-new-controls-for-chatgpt/": "2026-11-27T06:34:04.314Z",
       "https://openai.com/index/introducing-the-codex-app/": "2026-11-13T22:12:47.449Z",
-      "https://openai.com/index/chatgpt-for-teachers/": "2026-10-22T04:41:48.263Z",
+      "https://openai.com/index/chatgpt-for-teachers/": "2026-11-30T16:24:32.681Z",
       "https://openai.com/index/chatgpt-plus/": "2026-11-03T13:42:55.723Z",
       "https://openai.com/index/whisper/": "2026-11-24T05:42:39.702Z",
       "https://openai.com/index/gpt-4/": "2026-11-18T00:09:03.780Z",
@@ -1307,7 +1308,7 @@
       "https://openai.com/index/scientific-computing-agentic-ai/": "2026-11-24T05:42:41.336Z",
       "https://openai.com/business/guides-and-resources/identifying-and-scaling-ai-use-cases/": "2026-11-08T12:49:03.918Z",
       "https://openai.com/business/guides-and-resources/inside-gpt5-our-best-model-for-work/": "2026-11-04T20:10:37.583Z",
-      "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/": "2026-11-04T20:10:15.675Z",
+      "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/": "2026-11-30T13:52:09.845Z",
       "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-with-ai/": "2026-11-04T20:10:15.897Z",
       "https://openai.com/business/guides-and-resources/how-openai-uses-codex/": "2026-11-04T20:10:43.855Z",
       "https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency/": "2026-11-18T13:50:36.229Z",
@@ -1445,7 +1446,7 @@
       "https://openai.com/index/how-we-will-do-better-for-australia/": "2026-11-14T12:44:25.389Z",
       "https://openai.com/index/lenfest-ai-collaborative-expansion/": "2026-11-13T22:12:49.844Z",
       "https://openai.com/index/introducing-gpt-6-1-sol/": "seen",
-      "https://openai.com/index/introducing-dots/": "2026-11-27T06:33:53.691Z",
+      "https://openai.com/index/introducing-dots/": "2026-11-30T18:17:12.939Z",
       "https://openai.com/index/devday-2026-recap/": "2026-11-27T12:25:21.521Z",
       "https://openai.com/index/towards-safety-cases-for-frontier-ai-training/": "2026-11-03T18:06:47.269Z",
       "https://openai.com/index/albertsons-reimagining-retail/": "2026-11-13T22:14:21.419Z",
@@ -1518,7 +1519,7 @@
       "https://openai.com/index/chatgpt-plus-for-veterans/": "2026-11-25T01:34:18.804Z",
       "https://openai.com/index/introducing-chatgpt-wallet/": "2026-11-27T06:33:52.439Z",
       "https://openai.com/index/advancing-computer-use-for-healthcare-teams/": "2026-11-27T06:33:55.343Z",
-      "https://openai.com/index/science-at-the-frontier/": "2026-11-25T01:34:09.976Z",
+      "https://openai.com/index/science-at-the-frontier/": "2026-11-30T22:00:08.543Z",
       "https://openai.com/index/strengthening-online-child-safety/": "2026-11-25T01:34:21.125Z",
       "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/": "2026-11-27T15:42:17.263Z",
       "https://openai.com/index/expanding-chatgpt-for-academic-researchers/": "2026-11-26T05:42:15.169Z",
@@ -1530,13 +1531,14 @@
       "https://openai.com/index/advancing-chip-design-with-our-models/": "2026-11-26T00:26:15.929Z",
       "https://openai.com/index/managing-frontier-ai-risk/": "2026-11-27T09:12:21.302Z",
       "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership/": "2026-11-25T01:34:10.987Z",
-      "https://openai.com/index/inside-the-codex-sandbox/": "2026-11-25T01:35:11.854Z",
+      "https://openai.com/index/inside-the-codex-sandbox/": "2026-11-30T18:00:38.142Z",
       "https://openai.com/index/research-acceleration-jagged-frontier/": "seen",
-      "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/": "2026-11-25T01:34:06.453Z",
+      "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/": "2026-11-30T18:00:33.357Z",
       "https://openai.com/business/learn/deploying-daybreak-red/": "2026-11-21T20:57:49.058Z",
-      "https://openai.com/index/introducing-medchembench/": "2026-11-27T06:29:48.290Z",
+      "https://openai.com/index/introducing-medchembench/": "2026-11-30T15:28:38.603Z",
       "https://openai.com/index/perplexity-and-intelligence/": "2026-11-28T13:22:36.655Z",
-      "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/": "2026-11-29T23:05:20.507Z"
+      "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/": "2026-11-30T23:11:38.170Z",
+      "https://openai.com/index/people-must-remain-in-control-of-the-future/": "2026-12-01T06:43:04.229Z"
     }
   }
 }

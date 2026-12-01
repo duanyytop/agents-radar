@@ -1,0 +1,150 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.333 稳定性修复版发布",
+      "OpenAI Codex 10个合并请求进入测试版",
+      "Gemini CLI 每日更新夜间构建",
+      "GitHub Copilot CLI v1.0.118-3 稳定版发布",
+      "Claude Code Skills 支持代理工作流",
+      "OpenCode 成为开源替代新选择"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.1-beta.3 修复网关崩溃循环",
+      "网关恢复保持消息推送稳定",
+      "对话隔离防止状态损坏",
+      "Linux ext4 文件系统 inode 修复",
+      "macOS 进程继承问题解决",
+      "v2026.11.13 用户请立即升级"
+    ],
+    "ai-infra": [
+      "Unsloth 发布 v0.1.926-beta 提升速度",
+      "vLLM 本周新增72个请求，聚焦优化",
+      "llama.cpp 开启523个问题，开发活跃",
+      "SGLang 推送58个请求，追求低延迟",
+      "LiteLLM 采用 Rust 原生后端提升稳定",
+      "Ollama 仍受欢迎，获18.8万星标"
+    ],
+    "ai-trending": [
+      "Claude-BugHunter 一日突破1500星标",
+      "Firecrawl：代理实时网页访问",
+      "OpenWebUI 成隐私优先的LLM界面",
+      "minimind 两小时训练64M模型",
+      "ECC与mem0推进内存管理",
+      "Headroom 提升代理韧性与成本控制"
+    ],
+    "ai-web": [
+      "Anthropic 发布3篇新研究论文",
+      "CVE-2026-97631：修补18年固件漏洞",
+      "多智能体系统论文揭示故障模式",
+      "与AI协作研究显示效率提升",
+      "OpenAI 新页面：人类必须掌控AI",
+      "AI辅助大规模网络安全审计"
+    ],
+    "ai-hn": [
+      "Anthropic 网格加密突破引发争议",
+      "银河量子算法威胁加密安全",
+      "指控Claude存在伦理代码过滤",
+      "DoorDash LLM成本降低98%无性能损失",
+      "加拿大发现AI网络攻击",
+      "社区对后量子安全风险分歧"
+    ],
+    "ai-ph": [
+      "Voice Cursor Product Hunt 获351票领先",
+      "Skillland评估AI代理能力",
+      "Munito AI提供欧盟合规推理",
+      "GLM-5.4专注专业编码任务",
+      "开源透明度成热门产品趋势",
+      "隐私优先设计主导新品发布"
+    ],
+    "ai-arxiv": [
+      "柏拉图推理实现无配对数据多模态AI",
+      "InfiX-V1 引入PACE高效训练",
+      "No Reset基准测试长周期代理",
+      "FrontierCowork强调持续评估",
+      "SurvAIval研究揭示自保风险",
+      "AgentDoG2暴露工具使用安全隐患"
+    ],
+    "ai-community": [
+      "LiteLLM Rust vs Bifrost 生产流量测试",
+      "反欺诈代理通过28次恶意测试",
+      "Dev.to文章警示模型升级风险",
+      "熔断器应对无声故障至关重要",
+      "《第三杯》讨论开发者倦怠",
+      "形式化验证在AI栈中日益流行"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.333 released with stability fixes",
+      "OpenAI Codex now in alpha with 10 merged PRs",
+      "Gemini CLI nightly builds update daily",
+      "GitHub Copilot CLI v1.0.118-3 stable release",
+      "Claude Code Skills now supports agent workflows",
+      "OpenCode gains traction as open alternative"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.1-beta.3 fixes gateway crash loops",
+      "Gateway recovery now maintains webhook delivery",
+      "Conversation isolation prevents state corruption",
+      "WAL inode replacement fixed on Linux ext4",
+      "macOS process ancestry issue resolved",
+      "v2026.11.13 users urged to upgrade immediately"
+    ],
+    "ai-infra": [
+      "Unsloth releases v0.1.926-beta for speed boost",
+      "vLLM sees 72 PRs this week, high optimization focus",
+      "llama.cpp hits 523 open issues, active dev",
+      "SGLang pushes 58 PRs, targeting low latency",
+      "LiteLLM adopts Rust-native backend for stability",
+      "Ollama remains popular with 188K stars"
+    ],
+    "ai-trending": [
+      "Claude-BugHunter hits 1,500+ stars in a day",
+      "Firecrawl: real-time web access for agents",
+      "OpenWebUI grows as privacy-first LLM UI",
+      "minimind trains 64M model in 2 hours",
+      "ECC and mem0 push memory management advances",
+      "Headroom improves agent resilience and cost"
+    ],
+    "ai-web": [
+      "Anthropic releases 3 new research papers",
+      "CVE-2026-97631: 18-year-old firmware flaw patched",
+      "Multiagent systems paper identifies failure modes",
+      "Working with AI study shows productivity gains",
+      "OpenAI’s new page: 'People Must Remain In Control'",
+      "AI-assisted cybersecurity auditing at scale"
+    ],
+    "ai-hn": [
+      "Anthropic's lattice crypto breakthrough sparks debate",
+      "Galactic quantum algorithms threaten encryption",
+      "Claude accused of ethical code filtering",
+      "DoorDash cuts LLM costs by 98% without loss",
+      "Canada detects AI-powered cyberattack",
+      "Community splits on post-quantum security risks"
+    ],
+    "ai-ph": [
+      "Voice Cursor leads with 351 votes on Product Hunt",
+      "Skillland evaluates AI agent capabilities",
+      "Munito AI offers EU-compliant inference",
+      "GLM-5.4 targets specialized coding tasks",
+      "Open-source transparency trending in top products",
+      "Privacy-first design dominates new launches"
+    ],
+    "ai-arxiv": [
+      "Platonic Reasoning enables multimodal AI without paired data",
+      "InfiX-V1 introduces PACE for efficient training",
+      "No Reset benchmark tests long-horizon agents",
+      "FrontierCowork stresses persistent agent evaluation",
+      "SurvAIval study reveals self-preservation risks",
+      "AgentDoG2 exposes tool-use safety hazards"
+    ],
+    "ai-community": [
+      "LiteLLM Rust vs Bifrost: production traffic test",
+      "Scam-guarding agent passed 28 hostile tests",
+      "Model upgrade risks highlighted in Dev.to article",
+      "Circuit breakers essential for silent failures",
+      "Developer burnout discussed in 'The Third Cup'",
+      "Formal verification gaining traction in AI stack"
+    ]
+  }
+}
