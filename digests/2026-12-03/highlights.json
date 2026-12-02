@@ -1,0 +1,150 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.334 稳定性修复版发布",
+      "OpenAI Codex 更新至 rust-v0.173.0",
+      "Gemini CLI 进入夜间构建版本",
+      "Qwen Code 在开源社区受关注",
+      "Pi CLI 工具 24 小时新增 10 个 PR",
+      "GitHub Copilot CLI v1.0.119 稳定版发布"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.1 提升网关稳定性",
+      "新版本修复代理重启/重连问题",
+      "内存溯源追踪可信根节点",
+      "安全补丁防止静默提权",
+      "今日合并 227 个高影响 PR",
+      "跨会话代理恢复能力提升"
+    ],
+    "ai-infra": [
+      "vLLM v0.33.0 稳定版，暂无新发布",
+      "SGLang v1.0 开发活跃",
+      "llama.cpp v1.1.0-dev 引入破坏性变更",
+      "Ollama v0.40.19 待 LTS 发布",
+      "LiteLLM v1.113.0-rc.1 进入候选阶段",
+      "Unsloth 持续开发中"
+    ],
+    "ai-trending": [
+      "Firecrawl 星标达 21.5 万，增长迅猛",
+      "AutoClip：桌面 AI 视频编辑器趋势",
+      "minimind：64M 模型 2 小时训练完成",
+      "stitch-skills 与 superpowers 受关注",
+      "thedotmack/claude-mem 实现持久上下文",
+      "infiniflow/ragflow 支持长期记忆"
+    ],
+    "ai-web": [
+      "Claude Opus 5、Sonnet 5、Haiku 4.5 上线",
+      "Claude Fable 5 与 Mythos 5 重新部署",
+      "Claude Corps：1.5 亿美元国家奖学金",
+      "网络安全验证计划扩展",
+      "企业前沿防护（EFS）推出",
+      "逻辑漏洞检测论文取得进展"
+    ],
+    "ai-hn": [
+      "OpenAI 前沿模型通过英国网络测试",
+      "DeepMind 发现更快量子算法",
+      "CellGemma 推动癌症研究",
+      "Hacker News 讨论 AI 主体性与伦理",
+      "热议‘不讨喜’AI 的实用性",
+      "代理工作流推动指令文件增长"
+    ],
+    "ai-ph": [
+      "One：AI 代理信任层上线",
+      "Obvious：AI 驱动可扩展软件工厂",
+      "RELAI 代理评估循环聚焦失败",
+      "Excellent：代理可靠性平台",
+      "Mistral Clipstral 受关注",
+      "Xiaomi-Lens-0 开启新模型访问"
+    ],
+    "ai-arxiv": [
+      "评估 LLM 在开放决策中的表现",
+      "48 条 LLM 力量法则基准发布",
+      "SwayBench 测量对话奉承度",
+      "自改进代理快速演进",
+      "高效多模态推理突破",
+      "LLM 对齐研究关注度上升"
+    ],
+    "ai-community": [
+      "AI 代理已成为核心工程实体",
+      "编程已死——代理工程为王",
+      "只读代理发现 3 个 AWS 根因",
+      "LangChain 与 LangGraph 成必备",
+      "幻觉困扰代码生成",
+      "AgentSec 与 Impeccable 受关注"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.334 released with stability fixes",
+      "OpenAI Codex updates with rust-v0.173.0",
+      "Gemini CLI now in nightly builds",
+      "Qwen Code gains traction in open-source community",
+      "Pi CLI tool sees 10 new PRs in 24h",
+      "GitHub Copilot CLI v1.0.119 stable release"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.1 boosts gateway stability",
+      "New release fixes agent restart/reconnect issues",
+      "Memory provenance now tracks trusted roots",
+      "Security patch prevents silent root drops",
+      "227 high-impact PRs merged today",
+      "Agent recovery improved across sessions"
+    ],
+    "ai-infra": [
+      "vLLM v0.33.0 stable, no new release",
+      "SGLang v1.0 tracking with active dev",
+      "llama.cpp v1.1.0-dev introduces breaking changes",
+      "Ollama v0.40.19 pending LTS release",
+      "LiteLLM v1.113.0-rc.1 now in RC phase",
+      "Unsloth continues active development"
+    ],
+    "ai-trending": [
+      "Firecrawl hits 215K stars, rising fast",
+      "AutoClip: desktop AI video editor trend",
+      "minimind: 64M LLM trained in 2 hours",
+      "stitch-skills and superpowers gain momentum",
+      "thedotmack/claude-mem enables persistent context",
+      "infiniflow/ragflow powers long-term memory"
+    ],
+    "ai-web": [
+      "Claude Opus 5, Sonnet 5, Haiku 4.5 launched",
+      "Claude Fable 5 & Mythos 5 re-deployed",
+      "Claude Corps: $150M national fellowship",
+      "Cyber Verification Program expanded",
+      "Enterprise Frontier Safeguards (EFS) introduced",
+      "Logic bug detection paper shows progress"
+    ],
+    "ai-hn": [
+      "OpenAI frontier model cracked UK cyber-test",
+      "DeepMind discovers faster quantum algorithms",
+      "CellGemma accelerates cancer research",
+      "Hacker News debates AI agency & ethics",
+      "Viral thread on 'disagreeable' AI usefulness",
+      "Agent workflows drive instruction file growth"
+    ],
+    "ai-ph": [
+      "One: trust layer for AI agents launches",
+      "Obvious: scalable software factories via AI",
+      "RELAI Agent Eval Loop focuses on failures",
+      "Excellent: agent reliability platform",
+      "Mistral Clipstral gains attention",
+      "Xiaomi-Lens-0 opens new model access"
+    ],
+    "ai-arxiv": [
+      "Evaluating LLMs in open-ended decision-making",
+      "48 Laws of LLM Power benchmark unveiled",
+      "SwayBench measures sycophancy in chats",
+      "Self-improving agents advance rapidly",
+      "Efficient multimodal reasoning breakthrough",
+      "LLM alignment research grows in focus"
+    ],
+    "ai-community": [
+      "AI agents now first-class engineering entities",
+      "Coding is dead—agent engineering reigns",
+      "Read-only agent finds 3 AWS root causes",
+      "LangChain & LangGraph become essential",
+      "Hallucinations plague code generation",
+      "AgentSec and Impeccable gain traction"
+    ]
+  }
+}
