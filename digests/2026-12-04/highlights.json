@@ -1,0 +1,150 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.336 stabilizes enterprise features",
+      "OpenAI Codex enters active alpha phase",
+      "Gemini CLI now on nightly builds",
+      "GitHub Copilot CLI gains session continuity",
+      "OpenCode prioritizes open interoperability",
+      "Pi tool offers low-level CLI control"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.2 releases with update fixes",
+      "In-place updates now optimize state handling",
+      "Plugin advisories no longer block updates",
+      "Service-account installs include safety guidance",
+      "Google Antigravity enabled via agy CLI",
+      "High-severity bugs persist in Gateway"
+    ],
+    "ai-infra": [
+      "vLLM leads in kernel optimization and stability",
+      "SGLang advances speculative decoding",
+      "llama.cpp excels in edge inference",
+      "Ollama remains top for local LLM deployment",
+      "LiteLLM unifies multi-provider routing",
+      "Unsloth simplifies fine-tuning workflows"
+    ],
+    "ai-trending": [
+      "firecrawl hits 216K stars, +969 today",
+      "ollama surges to 189K stars, +399",
+      "CLI-Anything boosts AI agent integration",
+      "minimind drives lightweight training interest",
+      "Graphify-Labs enables dynamic knowledge",
+      "Agent tooling matures with persistent memory"
+    ],
+    "ai-web": [
+      "Anthropic's 2026 midterms study released",
+      "Honeytokens debut as proactive security",
+      "Joint post-quantum crypto statement issued",
+      "Claude used in 10% of US civic engagement",
+      "AI safety mechanisms reduce misuse",
+      "OpenAI hints at enterprise partnerships"
+    ],
+    "ai-hn": [
+      "MiniMax-M4: open-weight multimodal MoE model",
+      "Semantic collapse found in LLMs",
+      "Rust-based search engines gain traction",
+      "eBPF agent harnesses enable scalability",
+      "Calls grow for OpenAI/Anthropic transparency",
+      "AI surveillance and job displacement concerns rise"
+    ],
+    "ai-ph": [
+      "Wellows 2.0 leads with 371 votes",
+      "Amazon Ergo hits 400+ tokens/sec",
+      "Atelier Social MCP automates social media",
+      "Thrivea uses AI for hiring workflows",
+      "AI agents dominate automation trends",
+      "Creator visibility tools gain momentum"
+    ],
+    "ai-arxiv": [
+      "Grounded Policy Learning reduces hallucination",
+      "Unwrite deletes records without replay",
+      "StratEdit cures overthinking with tiny edits",
+      "Cadence regulates speculative decoding",
+      "FLIP estimates Lipschitz stability fast",
+      "AeroPartBench exposes neural aerodynamics flaws"
+    ],
+    "ai-community": [
+      "Cometflow IDE invites community input",
+      "Pip the Robot explains AI memory loss",
+      "Gemma 4 E2B benchmarks on Intel Iris Xe",
+      "Dev.to highlights AI agent reliability",
+      "Edge inference performance gains traction",
+      "Post-quantum cryptography accelerates due to AI fears"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.336 stabilizes enterprise features",
+      "OpenAI Codex enters active alpha phase",
+      "Gemini CLI now on nightly builds",
+      "GitHub Copilot CLI gains session continuity",
+      "OpenCode prioritizes open interoperability",
+      "Pi tool offers low-level CLI control"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.2 releases with update fixes",
+      "In-place updates now optimize state handling",
+      "Plugin advisories no longer block updates",
+      "Service-account installs include safety guidance",
+      "Google Antigravity enabled via agy CLI",
+      "High-severity bugs persist in Gateway"
+    ],
+    "ai-infra": [
+      "vLLM leads in kernel optimization and stability",
+      "SGLang advances speculative decoding",
+      "llama.cpp excels in edge inference",
+      "Ollama remains top for local LLM deployment",
+      "LiteLLM unifies multi-provider routing",
+      "Unsloth simplifies fine-tuning workflows"
+    ],
+    "ai-trending": [
+      "firecrawl hits 216K stars, +969 today",
+      "ollama surges to 189K stars, +399",
+      "CLI-Anything boosts AI agent integration",
+      "minimind drives lightweight training interest",
+      "Graphify-Labs enables dynamic knowledge",
+      "Agent tooling matures with persistent memory"
+    ],
+    "ai-web": [
+      "Anthropic's 2026 midterms study released",
+      "Honeytokens debut as proactive security",
+      "Joint post-quantum crypto statement issued",
+      "Claude used in 10% of US civic engagement",
+      "AI safety mechanisms reduce misuse",
+      "OpenAI hints at enterprise partnerships"
+    ],
+    "ai-hn": [
+      "MiniMax-M4: open-weight multimodal MoE model",
+      "Semantic collapse found in LLMs",
+      "Rust-based search engines gain traction",
+      "eBPF agent harnesses enable scalability",
+      "Calls grow for OpenAI/Anthropic transparency",
+      "AI surveillance and job displacement concerns rise"
+    ],
+    "ai-ph": [
+      "Wellows 2.0 leads with 371 votes",
+      "Amazon Ergo hits 400+ tokens/sec",
+      "Atelier Social MCP automates social media",
+      "Thrivea uses AI for hiring workflows",
+      "AI agents dominate automation trends",
+      "Creator visibility tools gain momentum"
+    ],
+    "ai-arxiv": [
+      "Grounded Policy Learning reduces hallucination",
+      "Unwrite deletes records without replay",
+      "StratEdit cures overthinking with tiny edits",
+      "Cadence regulates speculative decoding",
+      "FLIP estimates Lipschitz stability fast",
+      "AeroPartBench exposes neural aerodynamics flaws"
+    ],
+    "ai-community": [
+      "Cometflow IDE invites community input",
+      "Pip the Robot explains AI memory loss",
+      "Gemma 4 E2B benchmarks on Intel Iris Xe",
+      "Dev.to highlights AI agent reliability",
+      "Edge inference performance gains traction",
+      "Post-quantum cryptography accelerates due to AI fears"
+    ]
+  }
+}
