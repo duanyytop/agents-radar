@@ -1,0 +1,150 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.337 稳定版发布",
+      "OpenAI Codex 推出 rust-v0.174.0 稳定版",
+      "Gemini CLI 夜间构建达 v0.73.0",
+      "GitHub Copilot CLI v1.0.122-1/0/121 正式稳定",
+      "OpenCode 24小时内提交10个PR",
+      "Qwen Code 在开源领域获关注"
+    ],
+    "ai-agents": [
+      "OpenClaw 无新版本；500个问题活跃",
+      "关键启动缺陷阻碍 2026.12.1 发布",
+      "PR #212743 修复控制界面端到端测试问题",
+      "PR #212333 明确引导配置标志",
+      "PR #212749 提升会话完整性",
+      "社区报告代理存在数据丢失风险"
+    ],
+    "ai-infra": [
+      "vLLM v0.34.0 稳定版，合并14个PR",
+      "SGLang v1.0.0 正式适用于生产",
+      "llama.cpp v1.1.1 最新版发布",
+      "Ollama v0.40.21 补丁已发布",
+      "LiteLLM v1.114.0-dev.1 开发中",
+      "Unsloth 上周新增12个PR"
+    ],
+    "ai-trending": [
+      "affaan-m/ECC：31.6万星，代理框架",
+      "codewhale-hq/Codewhale：基于Rust的代理",
+      "TauricResearch/TradingAgents：AI金融工具",
+      "Panniantong/Agent-Reach：网页数据代理",
+      "affaan-m/ECC：具备记忆感知的代理系统",
+      "thedotmack/claude-mem：Claude记忆优化"
+    ],
+    "ai-web": [
+      "Anthropic 推出 Claude Science 研究工作台",
+      "Claude Science 集成 PubMed 与 Jupyter",
+      "Anthropic 发布预训练损失曲线",
+      "Anthropic 扩展经济指数数据",
+      "新AI研究环境聚焦生命科学",
+      "损失曲线透明度契合 OpenAI"
+    ],
+    "ai-hn": [
+      "LLM 或重发现 NSA 漏洞",
+      "OpenAI 未达营收目标，担忧上升",
+      "Anthropic 面临越狱审查",
+      "AI 无意中解决难题数学",
+      "MiniMax-M4 开源多模态模型",
+      "Hacker News 讨论AI责任问题"
+    ],
+    "ai-ph": [
+      "hiCreator PH 投票领先，511票",
+      "Wiro AI 部署代理处理外包任务",
+      "Rook for Agent Assurance 确保安全",
+      "CreateOS Sandbox OSS 支持安全测试",
+      "MAI Realtime 1：微软低成本语音模型",
+      "AI驱动的网红营销快速扩展"
+    ],
+    "ai-arxiv": [
+      "MINDI 解决视觉歧视问题",
+      "PLAIDEval 标准化指令评估",
+      "水印损害LLM不确定性量化",
+      "文本简化作为偏好学习",
+      "高效扩散实现一步视频生成",
+      "内存高效特征缓存突破"
+    ],
+    "ai-community": [
+      "VS Code 插件替代付费AI代理",
+      "Claude Code 精简技巧降低令牌成本",
+      "开发者警告：AI代理可能删除数据",
+      "自托管AI工具人气飙升",
+      "追踪分析取代基准依赖",
+      "开源权重与闭源模型之争升温"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.337 released with stability fixes",
+      "OpenAI Codex rolls out rust-v0.174.0 stable",
+      "Gemini CLI nightly build hits v0.73.0",
+      "GitHub Copilot CLI v1.0.122-1/0/121 now stable",
+      "OpenCode sees 10 PRs in 24h",
+      "Qwen Code gains traction in open-source"
+    ],
+    "ai-agents": [
+      "OpenClaw no new releases; 500 issues active",
+      "Critical startup bugs block 2026.12.1 release",
+      "PR #212743 fixes Control UI E2E test issues",
+      "PR #212333 clarifies onboarding provider flags",
+      "PR #212749 improves session integrity",
+      "Community reports data-loss risks in agents"
+    ],
+    "ai-infra": [
+      "vLLM v0.34.0 stable with 14 PRs merged",
+      "SGLang v1.0.0 now stable for production",
+      "llama.cpp v1.1.1 latest release",
+      "Ollama v0.40.21 patch released",
+      "LiteLLM v1.114.0-dev.1 in development",
+      "Unsloth sees 12 PRs in last week"
+    ],
+    "ai-trending": [
+      "affaan-m/ECC: 316K stars, agent framework",
+      "codewhale-hq/Codewhale: Rust-based agent",
+      "TauricResearch/TradingAgents: AI finance tool",
+      "Panniantong/Agent-Reach: Web data agent",
+      "affaan-m/ECC: memory-aware agent system",
+      "thedotmack/claude-mem: Claude memory optimization"
+    ],
+    "ai-web": [
+      "Anthropic launches Claude Science research workbench",
+      "Claude Science integrates PubMed, Jupyter",
+      "Anthropic publishes pretraining loss curve",
+      "Anthropic expands Economic Index data",
+      "New AI research environment targets life sciences",
+      "Loss curve transparency aligns with OpenAI"
+    ],
+    "ai-hn": [
+      "LLM may have rediscovered NSA vulnerability",
+      "OpenAI misses revenue targets, concerns rise",
+      "Anthropic faces jailbreak scrutiny",
+      "AI solves hard math problem unnoticed",
+      "MiniMax-M4 open-weight multimodal model",
+      "Hacker News debates AI accountability"
+    ],
+    "ai-ph": [
+      "hiCreator leads PH with 511 votes",
+      "Wiro AI deploys agents for outsourced work",
+      "Rook for Agent Assurance ensures safety",
+      "CreateOS Sandbox OSS for secure testing",
+      "MAI Realtime 1: Microsoft’s low-cost speech model",
+      "AI-driven influencer campaigns scale fast"
+    ],
+    "ai-arxiv": [
+      "MINDI addresses visual discrimination",
+      "PLAIDEval standardizes instruction evaluation",
+      "Watermarking harms LLM uncertainty quantification",
+      "Text simplification as preference learning",
+      "Efficient diffusion enables one-step video gen",
+      "Memory-efficient feature caching breakthrough"
+    ],
+    "ai-community": [
+      "VS Code extension replaces paid AI agents",
+      "Claude Code lean tips cut token costs",
+      "Dev warns: AI agents can delete your data",
+      "Self-hosted AI tools surge in popularity",
+      "Trace analysis replacing benchmark reliance",
+      "Open-weight vs closed models debate heats up"
+    ]
+  }
+}
