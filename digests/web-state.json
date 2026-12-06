@@ -1,6 +1,6 @@
 {
   "anthropic": {
-    "lastChecked": "2026-12-05T01:09:33.616Z",
+    "lastChecked": "2026-12-06T03:27:36.545Z",
     "seenUrls": {
       "https://www.anthropic.com/news/responsible-scaling-policy-v3": "2026-11-13T22:37:05.591Z",
       "https://www.anthropic.com/research/deprecation-updates-opus-3": "2026-09-09T21:14:42.000Z",
@@ -568,11 +568,12 @@
       "https://www.anthropic.com/research/honeytokens": "2026-12-03T16:05:18.153Z",
       "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": "2026-12-03T23:14:46.823Z",
       "https://www.anthropic.com/research/wellbeing-ai-use": "2026-12-02T19:23:51.443Z",
-      "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": "2026-12-04T19:19:20.399Z"
+      "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": "2026-12-05T19:46:51.669Z",
+      "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-05T19:47:04.749Z"
     }
   },
   "openai": {
-    "lastChecked": "2026-12-05T01:09:33.263Z",
+    "lastChecked": "2026-12-06T03:27:37.302Z",
     "seenUrls": {
       "https://openai.com/index/arvind-kc-chief-people-officer/": "2026-11-03T13:34:40.079Z",
       "https://openai.com/index/put-ai-to-work-for-your-product-team/": "2026-11-10T09:52:35.698Z",
@@ -1380,7 +1381,7 @@
       "https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation/": "2026-12-02T20:16:24.687Z",
       "https://openai.com/index/disrupting-malicious-uses-of-ai-bad-grammar/": "2026-12-02T20:11:03.697Z",
       "https://openai.com/index/disrupting-malicious-uses-of-ai-spamouflage/": "2026-12-02T20:10:05.013Z",
-      "https://openai.com/index/model-misalignment-reporting-framework/": "2026-12-02T20:14:06.066Z",
+      "https://openai.com/index/model-misalignment-reporting-framework/": "2026-12-05T01:52:11.270Z",
       "https://openai.com/index/disrupting-malicious-uses-of-ai-doppelganger/": "2026-11-11T00:15:30.012Z",
       "https://openai.com/index/disrupting-malicious-uses-of-ai-tech-and-tariffs/": "2026-12-02T20:17:29.676Z",
       "https://openai.com/index/disrupting-malicious-uses-of-ai-data-center-bandwagon/": "2026-11-11T00:15:29.164Z",
@@ -1452,7 +1453,7 @@
       "https://openai.com/index/how-we-will-do-better-for-australia/": "2026-12-02T20:14:24.797Z",
       "https://openai.com/index/lenfest-ai-collaborative-expansion/": "2026-11-13T22:12:49.844Z",
       "https://openai.com/index/introducing-gpt-6-1-sol/": "seen",
-      "https://openai.com/index/introducing-dots/": "2026-12-04T16:35:08.701Z",
+      "https://openai.com/index/introducing-dots/": "2026-12-06T02:21:24.289Z",
       "https://openai.com/index/devday-2026-recap/": "2026-12-03T18:25:50.115Z",
       "https://openai.com/index/towards-safety-cases-for-frontier-ai-training/": "2026-11-03T18:06:47.269Z",
       "https://openai.com/index/albertsons-reimagining-retail/": "2026-11-13T22:14:21.419Z",
@@ -1503,7 +1504,7 @@
       "https://openai.com/index/dan-driscoll-joins-openai/": "2026-12-03T08:22:07.559Z",
       "https://openai.com/index/grid-protectors-program/": "2026-11-25T01:34:49.134Z",
       "https://openai.com/index/forward-deployed-engineering-means/": "2026-11-18T13:50:45.455Z",
-      "https://openai.com/index/accelerating-engineering-for-the-physical-world/": "2026-12-04T04:55:26.679Z",
+      "https://openai.com/index/accelerating-engineering-for-the-physical-world/": "2026-12-05T21:51:00.490Z",
       "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer/": "2026-12-02T18:06:51.130Z",
       "https://openai.com/index/a-thousand-fewer-paths-to-root/": "2026-12-03T08:21:58.650Z",
       "https://openai.com/index/introducing-images-2-6/": "2026-12-04T20:56:46.634Z",
@@ -1545,11 +1546,11 @@
       "https://openai.com/index/perplexity-and-intelligence/": "2026-12-03T08:22:23.759Z",
       "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/": "2026-12-03T08:22:03.532Z",
       "https://openai.com/index/people-must-remain-in-control-of-the-future/": "2026-12-03T08:22:08.690Z",
-      "https://openai.com/index/openai-aws-reinvent-2026/": "2026-12-04T21:22:50.177Z",
-      "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/": "2026-12-04T23:27:52.515Z",
+      "https://openai.com/index/openai-aws-reinvent-2026/": "2026-12-06T02:15:05.069Z",
+      "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/": "2026-12-05T20:01:53.312Z",
       "https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte/": "2026-12-03T08:21:53.321Z",
       "https://openai.com/index/expanding-our-salesforce-partnership/": "2026-12-04T18:10:09.312Z",
-      "https://openai.com/index/how-we-measure-alignment/": "2026-12-05T01:05:09.966Z",
+      "https://openai.com/index/how-we-measure-alignment/": "2026-12-05T21:14:10.660Z",
       "https://openai.com/ads/blog/more-ways-to-measure/": "seen"
     }
   }

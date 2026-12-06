@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code新增技能",
+      "Gemini CLI发布v0.73.0-nightly",
+      "OpenAI Codex进入α构建",
+      "Qwen Code活跃度飙升",
+      "Pi工具支持多模型工作流",
+      "GitHub Copilot CLI稳定更新"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.10.35发布（扩展稳定）",
+      "OpenClaw更新关键安全补丁",
+      "Hermes Agent增强多代理协同",
+      "IronClaw提升记忆持久性",
+      "QwenPaw新增实时推理支持",
+      "ZeroClaw引入代理沙箱"
+    ],
+    "ai-infra": [
+      "vLLM：开发分支修复FP8/NVFP4",
+      "SGLang：路线图支持SM120",
+      "llama.cpp：Hexagon/Vulkan内核调优",
+      "Ollama v0.40.22-rc0发布",
+      "LiteLLM：LTS版本安全加固",
+      "Unsloth：GGUF & MLX支持扩展"
+    ],
+    "ai-trending": [
+      "Unsloth：今日+181星",
+      "Omlx：Mac实时推理",
+      "Strata：一键模型安装",
+      "Alishahryar1/free-claude-code：397星",
+      "Apple Silicon LLM受关注",
+      "本地AI代理主导趋势"
+    ],
+    "ai-web": [
+      "Anthropic与OpenAI：联合加密警报",
+      "预训练损失指标新论文",
+      "非PQC系统发现加密漏洞",
+      "AI安全合作持续扩展",
+      "共享治理框架浮现",
+      "NSA参与AI对齐对话"
+    ],
+    "ai-hn": [
+      "Anthropic vs OpenAI：加密泄露",
+      "Plato's Key实现跨模型学习",
+      "Vibeproving提升缺陷检测",
+      "Mistral Vibe代码库上线",
+      "D20 Bench测试LLM角色扮演",
+      "AI自主性引发伦理争议"
+    ],
+    "ai-ph": [
+      "SoduWork以399票领先",
+      "Otari by Mozilla AI：开源代理",
+      "Google搜索控制台AI洞察上线",
+      "Deeta：记录联系历史",
+      "Glen：代理共享内存",
+      "AI副驾驶主导发布"
+    ],
+    "ai-community": [
+      "代理故障：责任归属？",
+      "AGENTS.md随时间退化",
+      "确定性验证防护",
+      "上下文缓存防漂移",
+      "代理类型安全数据处理",
+      "本地LLM部署挑战加剧"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code gains new skills",
+      "Gemini CLI releases v0.73.0-nightly",
+      "OpenAI Codex enters alpha builds",
+      "Qwen Code sees surge in activity",
+      "Pi tool now supports multi-model workflows",
+      "GitHub Copilot CLI stable with new updates"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.10.35 released (extended-stable)",
+      "Critical security patches in OpenClaw update",
+      "Hermes Agent gains multi-agent coordination",
+      "IronClaw enhances memory persistence",
+      "QwenPaw adds real-time inference support",
+      "ZeroClaw introduces agent sandboxing"
+    ],
+    "ai-infra": [
+      "vLLM: FP8/NVFP4 fixes in dev branch",
+      "SGLang: SM120 support in roadmap",
+      "llama.cpp: Hexagon/Vulkan kernel tuning",
+      "Ollama v0.40.22-rc0 released",
+      "LiteLLM: Security hardening in LTS",
+      "Unsloth: GGUF & MLX support expanded"
+    ],
+    "ai-trending": [
+      "Unsloth: +181 stars today",
+      "Omlx: Real-time Mac inference",
+      "Strata: One-click model install",
+      "Alishahryar1/free-claude-code: 397 stars",
+      "Apple Silicon LLMs gaining traction",
+      "Local AI agents dominate trends"
+    ],
+    "ai-web": [
+      "Anthropic & OpenAI: joint crypto alert",
+      "New paper on pretraining loss metrics",
+      "Cryptographic flaws found in non-PQC systems",
+      "AI safety collaboration expands",
+      "Shared governance frameworks emerge",
+      "NSA involved in AI alignment talks"
+    ],
+    "ai-hn": [
+      "Anthropic vs OpenAI: crypto breach",
+      "Plato's Key enables cross-model learning",
+      "Vibeproving boosts bug detection",
+      "Mistral Vibe for codebases launched",
+      "D20 Bench tests LLM roleplay",
+      "AI autonomy sparks ethical debate"
+    ],
+    "ai-ph": [
+      "SoduWork leads with 399 votes",
+      "Otari by Mozilla AI: open-source agent",
+      "Google Search Console AI insights live",
+      "Deeta: remembers contact history",
+      "Glen: shared memory for agents",
+      "AI copilots dominate product launch"
+    ],
+    "ai-community": [
+      "Agent failures: who takes blame?",
+      "AGENTS.md degrades over time",
+      "Deterministic validation guards",
+      "Context caching prevents drift",
+      "Type-safe data handling in agents",
+      "Local LLM deployment challenges grow"
+    ]
+  }
+}
