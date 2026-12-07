@@ -1,0 +1,150 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code 新增技能功能",
+      "OpenAI Codex 24小时内更新6次",
+      "Gemini CLI 发布v0.73.0-nightly",
+      "Qwen Code 现支持代理工作流",
+      "Pi 工具增加会话持久化",
+      "OpenCode 开启可扩展生态"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.4 修复会话安全",
+      "OpenClaw 今日500个问题与PR",
+      "共享聊天恢复更安全",
+      "模型权限扩展至非聊天",
+      "IronClaw 新增任务路由",
+      "Hermes Agent 支持内存层扩展"
+    ],
+    "ai-infra": [
+      "vLLM RC候选版: 0.35.0rc1",
+      "SGLang 稳定版v0.5.20",
+      "llama.cpp 补丁发布b13040–b13042",
+      "Ollama 0.40.21 存在严重回归",
+      "LiteLLM 代理性能下降",
+      "Unsloth 修复Windows GPU检测"
+    ],
+    "ai-trending": [
+      "Strata: 24小时内获1,170星",
+      "unsloth: Qwen4 & Gemma本地UI",
+      "Infisical 保障AI代理密钥安全",
+      "RAGFlow 实现持久化代理",
+      "Firecrawl 连接代理与网络数据",
+      "Graphify-Labs 构建知识图谱"
+    ],
+    "ai-web": [
+      "Anthropic IPO 募集916亿美元",
+      "ANT股票登陆纳斯达克",
+      "IPO募资总额935亿美元",
+      "绿鞋期权全部行权",
+      "同步私募配售完成",
+      "Anthropic 11个月后上市"
+    ],
+    "ai-hn": [
+      "开源模型超越数学基准",
+      "代理记忆受缩放定律限制",
+      "主权代理引发控制争议",
+      "LLM UI气味影响可用性",
+      "密码学联合声明发布",
+      "mcpfs 和 Opsh 获开发关注"
+    ],
+    "ai-ph": [
+      "Toat: 拥有自己电话的AI助手",
+      "Wispr Flow Canto-2: 语音模型扩大10倍",
+      "Clipjack 自动生成GTA VI片段",
+      "CybeDefend 开源项目上线",
+      "Mac版Quantum Guard 正式发布",
+      "AI代理迈向真实世界行动"
+    ],
+    "ai-hf": [
+      "Lightricks/LTX-2.5: 下载量310万",
+      "Qwen4-35B-A3B 领先榜单",
+      "GGUF量化Qwen模型爆发",
+      "Ergo模型下载量达2.2万",
+      "无审查微调病毒式传播",
+      "LTX-2.5: 视频生成首选模型"
+    ],
+    "ai-community": [
+      "AI丢弃38%流水线数据",
+      "代理存在静默数据丢失风险",
+      "提示注入=灾难性风险",
+      "代理AI需严格策略管控",
+      "基准与现实差距扩大",
+      "Harness工程替代提示工作"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code gains new Skills feature",
+      "OpenAI Codex updates 6 times in 24h",
+      "Gemini CLI hits v0.73.0-nightly",
+      "Qwen Code now supports agent workflows",
+      "Pi tool adds session persistence",
+      "OpenCode opens extensible ecosystem"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.4 fixes session security",
+      "500 issues and PRs in OpenClaw today",
+      "Shared chat recovery now safer",
+      "Model permissions expanded beyond chat",
+      "IronClaw gains new task routing",
+      "Hermes Agent scales with memory layers"
+    ],
+    "ai-infra": [
+      "vLLM RC candidate: 0.35.0rc1",
+      "SGLang stable at v0.5.20",
+      "llama.cpp patch releases b13040–b13042",
+      "Ollama 0.40.21 has critical regressions",
+      "LiteLLM proxy performance down",
+      "Unsloth fixes Windows GPU detection"
+    ],
+    "ai-trending": [
+      "Strata: 1,170 stars in 24h",
+      "unsloth: local UI for Qwen4 & Gemma",
+      "Infisical secures AI agent secrets",
+      "RAGFlow enables persistent agents",
+      "Firecrawl bridges agents to web data",
+      "Graphify-Labs builds knowledge graphs"
+    ],
+    "ai-web": [
+      "Anthropic IPO closes at $91.6B",
+      "ANT stock now trading on Nasdaq",
+      "IPO raised $93.5B gross",
+      "Greenshoe option fully exercised",
+      "Concurrent private placement done",
+      "Anthropic goes public after 11 months"
+    ],
+    "ai-hn": [
+      "Open-source models beat math benchmarks",
+      "Agent memory limited by scaling laws",
+      "Sovereign Agents spark control debate",
+      "LLM UI smells impact usability",
+      "Cryptography joint statement released",
+      "mcpfs and Opsh gain dev traction"
+    ],
+    "ai-ph": [
+      "Toat: AI assistant with its own phone",
+      "Wispr Flow Canto-2: 10x larger speech model",
+      "Clipjack auto-generates GTA VI clips",
+      "CybeDefend Open Source launched",
+      "Quantum Guard for Mac now live",
+      "AI agents move toward real-world action"
+    ],
+    "ai-hf": [
+      "Lightricks/LTX-2.5: 3.1M downloads",
+      "Qwen4-35B-A3B dominates charts",
+      "GGUF quantized Qwen models surge",
+      "Ergo model gains 22K downloads",
+      "Uncensored fine-tunes go viral",
+      "LTX-2.5: top video generation model"
+    ],
+    "ai-community": [
+      "AI dropped 38% of pipeline data",
+      "Silent data loss risks in agents",
+      "Prompt injection = catastrophic risk",
+      "Agentic AI needs strict policy gates",
+      "Benchmark vs. real-world gap grows",
+      "Harness engineering replaces prompt work"
+    ]
+  }
+}

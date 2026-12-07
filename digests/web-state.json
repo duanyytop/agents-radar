@@ -1,6 +1,6 @@
 {
   "anthropic": {
-    "lastChecked": "2026-12-06T03:27:36.545Z",
+    "lastChecked": "2026-12-07T03:46:30.258Z",
     "seenUrls": {
       "https://www.anthropic.com/news/responsible-scaling-policy-v3": "2026-11-13T22:37:05.591Z",
       "https://www.anthropic.com/research/deprecation-updates-opus-3": "2026-09-09T21:14:42.000Z",
@@ -559,7 +559,7 @@
       "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines": "2026-11-16T14:32:08.228Z",
       "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": "2026-11-18T23:26:25.522Z",
       "https://www.anthropic.com/research/claude-black-hole-physics": "2026-11-18T21:42:44.116Z",
-      "https://www.anthropic.com/news/ipo-close": "2026-11-20T12:41:01.161Z",
+      "https://www.anthropic.com/news/ipo-close": "2026-12-06T13:34:20.585Z",
       "https://www.anthropic.com/research/working-with-ai": "2026-11-30T10:08:01.993Z",
       "https://www.anthropic.com/research/migrating-api-to-rust": "2026-11-25T16:27:43.869Z",
       "https://www.anthropic.com/research/server-firmware-vulnerability": "2026-11-30T16:23:25.152Z",
@@ -573,7 +573,7 @@
     }
   },
   "openai": {
-    "lastChecked": "2026-12-06T03:27:37.302Z",
+    "lastChecked": "2026-12-07T03:46:31.519Z",
     "seenUrls": {
       "https://openai.com/index/arvind-kc-chief-people-officer/": "2026-11-03T13:34:40.079Z",
       "https://openai.com/index/put-ai-to-work-for-your-product-team/": "2026-11-10T09:52:35.698Z",
@@ -1453,7 +1453,7 @@
       "https://openai.com/index/how-we-will-do-better-for-australia/": "2026-12-02T20:14:24.797Z",
       "https://openai.com/index/lenfest-ai-collaborative-expansion/": "2026-11-13T22:12:49.844Z",
       "https://openai.com/index/introducing-gpt-6-1-sol/": "seen",
-      "https://openai.com/index/introducing-dots/": "2026-12-06T02:21:24.289Z",
+      "https://openai.com/index/introducing-dots/": "2026-12-06T09:41:36.895Z",
       "https://openai.com/index/devday-2026-recap/": "2026-12-03T18:25:50.115Z",
       "https://openai.com/index/towards-safety-cases-for-frontier-ai-training/": "2026-11-03T18:06:47.269Z",
       "https://openai.com/index/albertsons-reimagining-retail/": "2026-11-13T22:14:21.419Z",
@@ -1546,11 +1546,11 @@
       "https://openai.com/index/perplexity-and-intelligence/": "2026-12-03T08:22:23.759Z",
       "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/": "2026-12-03T08:22:03.532Z",
       "https://openai.com/index/people-must-remain-in-control-of-the-future/": "2026-12-03T08:22:08.690Z",
-      "https://openai.com/index/openai-aws-reinvent-2026/": "2026-12-06T02:15:05.069Z",
-      "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/": "2026-12-05T20:01:53.312Z",
+      "https://openai.com/index/openai-aws-reinvent-2026/": "2026-12-07T03:28:59.523Z",
+      "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/": "2026-12-07T03:34:23.158Z",
       "https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte/": "2026-12-03T08:21:53.321Z",
       "https://openai.com/index/expanding-our-salesforce-partnership/": "2026-12-04T18:10:09.312Z",
-      "https://openai.com/index/how-we-measure-alignment/": "2026-12-05T21:14:10.660Z",
+      "https://openai.com/index/how-we-measure-alignment/": "2026-12-07T00:22:04.494Z",
       "https://openai.com/ads/blog/more-ways-to-measure/": "seen"
     }
   }
