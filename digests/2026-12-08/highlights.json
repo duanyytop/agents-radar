@@ -1,0 +1,150 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.339 发布安全修复版",
+      "OpenAI Codex 进入测试阶段（v0.176.0-alpha.39）",
+      "Gemini CLI 更新：v0.73.0-nightly.20261208 上线",
+      "GitHub Copilot CLI v1.0.123-2 稳定版发布",
+      "OpenCode v2.4.6 发布，支持智能体",
+      "Qwen Code 新增多模态输入输出"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.6-beta.2 支持重启后聊天持久化",
+      "P0 问题仍影响 OpenClaw 稳定性",
+      "Hermes Agent 在智能工作流中崭露头角",
+      "IronClaw 提升跨平台可靠性",
+      "QwenPaw 集成 Qwen4 模型",
+      "ZeroClaw 引入沙箱式智能体执行"
+    ],
+    "ai-infra": [
+      "llama.cpp v1.112.3 稳定本地推理",
+      "LiteLLM v1.112.3 发布提升智能体可靠性",
+      "Unsloth 加速本地微调性能",
+      "vLLM 保持低延迟优化",
+      "SGLang 准备发布 v1.0",
+      "Ollama 尽管活跃但未发布新版本"
+    ],
+    "ai-trending": [
+      "Strata 单日获 2,852 星标",
+      "Magnitude 实现大模型在 Mac 运行",
+      "智能体框架演变为全栈工具",
+      "RAGFlow 与 Claude-Mem 聚焦长期记忆",
+      "AutoGPT 与 Codewhale 势头上升",
+      "Unsloth 成为本地模型界面首选"
+    ],
+    "ai-web": [
+      "Anthropic RCT 显示 AI 提升早期用户效率",
+      "31% 免费用户试用后付费升级 Claude Max",
+      "Claude Code 提升任务完成率",
+      "早期/晚期用户间 AI 生产力差距扩大",
+      "免费访问提升留存但未提升质量",
+      "社会科学研究验证真实影响"
+    ],
+    "ai-hn": [
+      "AI '技能' 是否过时？争议升温",
+      "Anthropic 与 OpenAI 共推加密进展",
+      "Vitalik 探索亚对数乘法突破",
+      "OpenAI 声称 AI 解决庞加莱猜想",
+      "开源 LLM 数学推理受热议",
+      "神经求解器突破物理模拟极限"
+    ],
+    "ai-ph": [
+      "Mira 作为快速智能体工作区上线",
+      "PandaProbe 实时检测对抗 AI 错误",
+      "2026 年度代码追踪开发者数据",
+      "dl.new 简化本地 AI 执行",
+      "Qwen4-35B-A3B 提升开源可及性",
+      "集成 GitHub 工具主导产品发布"
+    ],
+    "ai-arxiv": [
+      "幻觉是结构性的，非缺陷：von Rönge",
+      "公开审计不保证响应正确性",
+      "LoopMax 解决推理扩展瓶颈",
+      "MGraph 提升训练效率",
+      "TRACE-Mel 增强系统透明度",
+      "Co-RAG 为智能体注入情感智能"
+    ],
+    "ai-community": [
+      "AI 编写大部分代码——开发者承认",
+      "NinjaDuel V2 源自小型 AI 实验",
+      "构建用于 AI 生成测试的质量分析器",
+      "智能系统需可重放与沙箱",
+      "bfloat16 性能硬件差距持续",
+      "成本优化对规模化至关重要"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.339 released with security fixes",
+      "OpenAI Codex enters alpha stage (v0.176.0-alpha.39)",
+      "Gemini CLI updates: v0.73.0-nightly.20261208 live",
+      "GitHub Copilot CLI v1.0.123-2 now stable",
+      "OpenCode v2.4.6 launched with agent support",
+      "Qwen Code gains multimodal I/O capabilities"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.6-beta.2 adds persistent chat across restarts",
+      "P0 bugs still plague OpenClaw’s stability",
+      "Hermes Agent gains traction in agentic workflows",
+      "IronClaw enhances cross-platform reliability",
+      "QwenPaw integrates with Qwen4 models",
+      "ZeroClaw introduces sandboxed agent execution"
+    ],
+    "ai-infra": [
+      "llama.cpp v1.112.3 stabilizes local inference",
+      "LiteLLM v1.112.3 released for agentic reliability",
+      "Unsloth boosts local fine-tuning performance",
+      "vLLM maintains low-latency optimization",
+      "SGLang prepares for v1.0 release",
+      "Ollama sees no new release despite high activity"
+    ],
+    "ai-trending": [
+      "Strata hits 2,852 stars in one day",
+      "Magnitude enables big models on Macs",
+      "Agent frameworks evolve into full-stack tools",
+      "RAGFlow and Claude-Mem focus on long-term memory",
+      "AutoGPT and Codewhale gain momentum",
+      "Unsloth becomes go-to for local model UI"
+    ],
+    "ai-web": [
+      "Anthropic's RCT shows AI boosts early adopters",
+      "31% of free users pay post-trial for Claude Max",
+      "Claude Code increases task completion rates",
+      "AI productivity gap widens between early/late adopters",
+      "Free access drives retention but not quality gains",
+      "Real-world impact validated in social science study"
+    ],
+    "ai-hn": [
+      "Is AI 'skill' becoming irrelevant? Debate heats up",
+      "Anthropic & OpenAI unite on crypto advances",
+      "Vitalik explores sub-n-log-n multiplication breakthrough",
+      "OpenAI claims Poincaré conjecture solved by AI",
+      "Mathematical reasoning via open-source LLMs debated",
+      "Neural solvers push physics simulation limits"
+    ],
+    "ai-ph": [
+      "Mira launches as fast agent workspace for builders",
+      "PandaProbe fights AI errors with real-time checks",
+      "2026 Year in Code tracks developer analytics",
+      "dl.new streamlines local AI execution",
+      "Qwen4-35B-A3B boosts open-source accessibility",
+      "GitHub-integrated tools dominate product launches"
+    ],
+    "ai-arxiv": [
+      "Hallucinations are structural, not flawed: von Rönge",
+      "Public audits don’t guarantee response correctness",
+      "LoopMax tackles inference scalability bottlenecks",
+      "MGraph improves training efficiency",
+      "TRACE-Mel enhances transparency in AI systems",
+      "Co-RAG adds emotional intelligence to agents"
+    ],
+    "ai-community": [
+      "AI wrote most of code—developers admit it",
+      "NinjaDuel V2 shipped from a small AI experiment",
+      "Test quality analyzer built for AI-generated tests",
+      "Agentic systems demand replayability and sandboxes",
+      "Hardware gaps persist in bfloat16 performance",
+      "Cost optimization critical for scaling AI workloads"
+    ]
+  }
+}
