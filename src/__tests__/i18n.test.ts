@@ -2,14 +2,14 @@ import { describe, it, expect } from "vitest";
 import {
   MSG,
   CLI_REPORT,
-  OPENCLAW_REPORT,
+  ADE_REPORT,
   WEB_REPORT,
   TRENDING_REPORT,
   HN_REPORT,
   INFRA_REPORT,
   ISSUE_LABELS,
   CLI_ISSUE_TITLE,
-  OPENCLAW_ISSUE_TITLE,
+  ADE_ISSUE_TITLE,
   INFRA_ISSUE_TITLE,
   FOOTER,
   NOTIFY_LABELS,
@@ -31,8 +31,9 @@ describe("bilingual string maps", () => {
     { name: "CLI_REPORT.skillsHeading", obj: CLI_REPORT.skillsHeading },
     { name: "CLI_REPORT.comparison", obj: CLI_REPORT.comparison },
     { name: "CLI_REPORT.detail", obj: CLI_REPORT.detail },
-    { name: "OPENCLAW_REPORT.title", obj: OPENCLAW_REPORT.title },
-    { name: "OPENCLAW_REPORT.deepDive", obj: OPENCLAW_REPORT.deepDive },
+    { name: "ADE_REPORT.title", obj: ADE_REPORT.title },
+    { name: "ADE_REPORT.comparison", obj: ADE_REPORT.comparison },
+    { name: "ADE_REPORT.peers", obj: ADE_REPORT.peers },
     { name: "INFRA_REPORT.title", obj: INFRA_REPORT.title },
     { name: "INFRA_REPORT.comparison", obj: INFRA_REPORT.comparison },
     { name: "INFRA_REPORT.detail", obj: INFRA_REPORT.detail },
@@ -65,9 +66,14 @@ describe("issue title functions", () => {
     expect(CLI_ISSUE_TITLE("2026-03-12", "en")).toContain("AI CLI Tools Digest");
   });
 
-  it("OPENCLAW_ISSUE_TITLE produces zh and en titles", () => {
-    expect(OPENCLAW_ISSUE_TITLE("2026-03-12", "zh")).toContain("OpenClaw");
-    expect(OPENCLAW_ISSUE_TITLE("2026-03-12", "en")).toContain("OpenClaw Ecosystem Digest");
+  it("ADE_ISSUE_TITLE produces zh and en titles", () => {
+    expect(ADE_ISSUE_TITLE("2026-03-12", "zh")).toContain("ADE 生态日报");
+    expect(ADE_ISSUE_TITLE("2026-03-12", "en")).toContain("ADE Ecosystem Digest");
+  });
+
+  it("ADE_REPORT.deepDive names the focus project", () => {
+    expect(ADE_REPORT.deepDive("Orca").zh).toBe("Orca 项目深度报告");
+    expect(ADE_REPORT.deepDive("Orca").en).toBe("Orca Deep Dive");
   });
 
   it("INFRA_ISSUE_TITLE produces zh and en titles", () => {
@@ -127,7 +133,8 @@ describe("ISSUE_LABELS", () => {
   it("maps report types to label names", () => {
     expect(ISSUE_LABELS.cli.zh).toBe("digest");
     expect(ISSUE_LABELS.cli.en).toBe("digest-en");
-    expect(ISSUE_LABELS.openclaw.zh).toBe("openclaw");
+    expect(ISSUE_LABELS.ade.zh).toBe("ade");
+    expect(ISSUE_LABELS.ade.en).toBe("ade-en");
     expect(ISSUE_LABELS.infra.zh).toBe("infra");
     expect(ISSUE_LABELS.infra.en).toBe("infra-en");
     expect(ISSUE_LABELS.trending.en).toBe("trending-en");

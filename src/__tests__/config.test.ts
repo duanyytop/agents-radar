@@ -47,8 +47,8 @@ describe("loadConfig", () => {
     const config = loadConfig("/nonexistent/config.yml");
     expect(config.cliRepos.length).toBeGreaterThan(0);
     expect(config.skillsRepo).toBe("anthropics/skills");
-    expect(config.openclaw.id).toBe("openclaw");
-    expect(config.openclawPeers.length).toBeGreaterThan(0);
+    expect(config.ade.id).toBe("orca");
+    expect(config.adePeers.length).toBe(9);
     expect(config.infraRepos.length).toBeGreaterThan(0);
   });
 
@@ -105,23 +105,23 @@ skills_repo: custom/skills
     expect(config.skillsRepo).toBe("anthropics/skills");
   });
 
-  it("parses openclaw from YAML", () => {
+  it("parses ade from YAML", () => {
     vi.spyOn(fs, "existsSync").mockReturnValue(true);
     vi.spyOn(fs, "readFileSync").mockReturnValue(`
-openclaw:
-  id: myclaw
-  repo: org/myclaw
-  name: MyClaw
+ade:
+  id: myade
+  repo: org/myade
+  name: My ADE
   paginated: true
 `);
     const config = loadConfig("test.yml");
-    expect(config.openclaw).toEqual({ id: "myclaw", repo: "org/myclaw", name: "MyClaw", paginated: true });
+    expect(config.ade).toEqual({ id: "myade", repo: "org/myade", name: "My ADE", paginated: true });
   });
 
-  it("falls back to default openclaw when incomplete", () => {
+  it("falls back to default ade when incomplete", () => {
     vi.spyOn(fs, "existsSync").mockReturnValue(true);
-    vi.spyOn(fs, "readFileSync").mockReturnValue("openclaw:\n  id: partial\n");
+    vi.spyOn(fs, "readFileSync").mockReturnValue("ade:\n  id: partial\n");
     const config = loadConfig("test.yml");
-    expect(config.openclaw.id).toBe("openclaw"); // default
+    expect(config.ade.id).toBe("orca");
   });
 });

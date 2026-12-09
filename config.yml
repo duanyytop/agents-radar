@@ -39,31 +39,52 @@ cli_repos:
 
 skills_repo: anthropics/skills
 
-# ── OpenClaw (primary focus project) ─────────────────────────────────────────
-# Tracked with a dedicated deep-dive report. Set paginated: true for high-volume repos.
+# ── ADE (primary focus project) ──────────────────────────────────────────────
+# Agent development environments — the tools that run and orchestrate coding
+# agents. The focus project gets a dedicated deep-dive. Set paginated: true
+# for high-volume repos.
+#
+# These ten are the top of Matt Gapp's Conductor-alternatives list
+# (https://x.com/mattgapp/status/2118172089131929959), in that ranking order.
+# Orca is the focus; the other nine are peers.
 
-openclaw:
-  id: openclaw
-  repo: openclaw/openclaw
-  name: OpenClaw
+ade:
+  id: orca
+  repo: stablyai/orca
+  name: Orca
   paginated: true
 
-# ── OpenClaw peer projects ────────────────────────────────────────────────────
-# Tracked alongside OpenClaw for cross-ecosystem comparison.
+# ── ADE peer projects ─────────────────────────────────────────────────────────
+# Tracked alongside the focus ADE for cross-ecosystem comparison.
 
-openclaw_peers:
-  - id: hermes-agent
-    repo: nousresearch/hermes-agent
-    name: Hermes Agent
-  - id: ironclaw
-    repo: nearai/ironclaw
-    name: IronClaw
-  - id: qwenpaw
-    repo: agentscope-ai/QwenPaw
-    name: QwenPaw
-  - id: zeroclaw
-    repo: zeroclaw-labs/zeroclaw
-    name: ZeroClaw
+ade_peers:
+  - id: t3code
+    repo: pingdotgg/t3code
+    name: T3 Code
+  - id: paseo
+    repo: getpaseo/paseo
+    name: Paseo
+  - id: orchestrator
+    repo: OrchestratorInc/agent-orchestrator
+    name: Orchestrator
+  - id: paradev
+    repo: ParadevAI/Paradev
+    name: Paradev
+  - id: cmux
+    repo: manaflow-ai/cmux
+    name: cmux
+  - id: emdash
+    repo: generalaction/emdash
+    name: Emdash
+  - id: maestro
+    repo: RunMaestro/Maestro
+    name: Maestro
+  - id: nimbalyst
+    repo: nimbalyst/nimbalyst
+    name: Nimbalyst
+  - id: zeron
+    repo: zeronsh/zeron
+    name: Zeron
 
 # ── AI infrastructure ─────────────────────────────────────────────────────────
 # Inference engines, gateways and fine-tuning frameworks that the agent/CLI

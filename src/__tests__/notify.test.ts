@@ -50,7 +50,7 @@ describe("buildMessage", () => {
     const highlights: Highlights = {
       zh: {
         "ai-cli": ["Claude Code 发布 v1.2.0", "Gemini CLI 修复 streaming"],
-        "ai-agents": ["OpenClaw 新增 MCP 支持"],
+        "ai-agents": ["Orca 新增编排面板"],
       },
       en: {
         "ai-cli": ["Claude Code releases v1.2.0"],
@@ -64,7 +64,7 @@ describe("buildMessage", () => {
     );
     expect(msg).toContain("◦ Claude Code 发布 v1.2.0");
     expect(msg).toContain("◦ Gemini CLI 修复 streaming");
-    expect(msg).toContain("◦ OpenClaw 新增 MCP 支持");
+    expect(msg).toContain("◦ Orca 新增编排面板");
   });
 
   it("falls back to en highlights when a report's zh is missing", () => {
@@ -74,7 +74,7 @@ describe("buildMessage", () => {
       zh: {},
       en: {
         "ai-cli": ["Claude Code releases v1.2.0"],
-        "ai-agents": ["OpenClaw adds MCP support"],
+        "ai-agents": ["Orca adds an orchestration panel"],
       },
     };
     const msg = buildMessage(
@@ -84,7 +84,7 @@ describe("buildMessage", () => {
       highlights,
     );
     expect(msg).toContain("◦ Claude Code releases v1.2.0");
-    expect(msg).toContain("◦ OpenClaw adds MCP support");
+    expect(msg).toContain("◦ Orca adds an orchestration panel");
   });
 
   it("prefers zh highlights over en when both present", () => {
