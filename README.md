@@ -115,7 +115,7 @@ PRs and issues are fetched without a date filter and sorted by popularity (comme
 
 ### ADE ecosystem (GitHub)
 
-Agent development environments — the tools that run and orchestrate coding agents. Orca is the focus project (deep dive). The other nine are the rest of the top 10 from [Matt Gapp's Conductor-alternatives list](https://x.com/mattgapp/status/2118172089131929959), kept in that order.
+An ADE (Agent Development Environment) is a tool for running and orchestrating coding agents in parallel. Orca is the focus project (deep dive). The other nine are the rest of the top 10 from [Matt Gapp's Conductor-alternatives list](https://x.com/mattgapp/status/2118172089131929959), kept in that order.
 
 | Project | Repository | Stars |
 |---------|-----------|-------|

@@ -114,7 +114,7 @@ PR 和 Issue 不设时间过滤，按社区热度（评论数）排序，报告�
 
 ### ADE 生态（GitHub）
 
-智能体开发环境（ADE）是用来并行运行和编排编程智能体的工具。Orca 是重点项目（深度报告）。另外 9 个来自 [Matt Gapp 的 Conductor 替代名单](https://x.com/mattgapp/status/2118172089131929959) 前 10 名，顺序与原名单一致。
+智能体开发环境（Agent Development Environment，ADE）是用来并行运行和编排编程智能体的工具。Orca 是重点项目（深度报告）。另外 9 个来自 [Matt Gapp 的 Conductor 替代名单](https://x.com/mattgapp/status/2118172089131929959) 前 10 名，顺序与原名单一致。
 
 | 项目 | 仓库 | Stars |
 |------|------|-------|

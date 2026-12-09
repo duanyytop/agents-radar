@@ -40,9 +40,9 @@ cli_repos:
 skills_repo: anthropics/skills
 
 # ── ADE (primary focus project) ──────────────────────────────────────────────
-# Agent development environments — the tools that run and orchestrate coding
-# agents. The focus project gets a dedicated deep-dive. Set paginated: true
-# for high-volume repos.
+# ADE: Agent Development Environment. These tools run and orchestrate coding
+# agents in parallel. The focus project gets a dedicated deep-dive. Set
+# paginated: true for high-volume repos.
 #
 # These ten are the top of Matt Gapp's Conductor-alternatives list
 # (https://x.com/mattgapp/status/2118172089131929959), in that ranking order.
