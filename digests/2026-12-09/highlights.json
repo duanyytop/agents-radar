@@ -1,0 +1,150 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.340 企业版发布",
+      "OpenAI Codex 推出 rust-v0.175.0 + alpha",
+      "Gemini CLI 升级至 v0.74.0 预览版",
+      "GitHub Copilot CLI 发布 v1.0.124 补丁",
+      "OpenCode 在 CLI 生态中崭露头角",
+      "Pi 工具新增 AI 编码功能"
+    ],
+    "ai-agents": [
+      "Orca v1.4.300：一键浏览器导入",
+      "Orca v1.4.299：实时账户使用统计",
+      "Orca 优化 WSL 项目迁移",
+      "Orca 稳定手机连接",
+      "Orca 新增工作区清理界面",
+      "Orca 发布两次安卓更新"
+    ],
+    "ai-infra": [
+      "vLLM v0.35.0 稳定版上线",
+      "SGLang 问题数量激增",
+      "Ollama 无新版本，活跃度高",
+      "LiteLLM v1.113.0 修复安全漏洞",
+      "Unsloth beta v0.1.931 正式发布",
+      "llama.cpp 开发分支 b13097"
+    ],
+    "ai-trending": [
+      "Magnitude 开发者今日获 1.4K 星标",
+      "Basalt 适配 NVIDIA Blackwell",
+      "RinDig/icm-architect 引领代理趋势",
+      "ruvnet/ruflo 推动多代理集群",
+      "OpenCLI 提升浏览器自动化",
+      "OpenUI 在用户体验中加速"
+    ],
+    "ai-web": [
+      "Claude 发现矮行星候选体",
+      "Anthropic 论文揭示天文发现",
+      "OpenAI 暗示访问扩展",
+      "Millennium 更新预示产品转向",
+      "Deployment Gap 揭示基础设施重点",
+      "AI 成科学联合调查员"
+    ],
+    "ai-hn": [
+      "Nano Banana 3 面向边缘设备",
+      "谷歌模型引发效率争议",
+      "AI 威胁加密安全",
+      "NSA 警告 AI 破坏加密",
+      "AI 代理无法记录求解步骤",
+      "MIT 与博士生均使用 Claude"
+    ],
+    "ai-ph": [
+      "Morrow – 公司大脑正式上线",
+      "Numen AI 助手登陆 PH",
+      "Gemini 4 Live 实现实时翻译",
+      "OpenPencil 提供自托管方案",
+      "Motn 2.0 加强营销自动化",
+      "Postproxy Ads 聚焦广告流程"
+    ],
+    "ai-arxiv": [
+      "AmphionLive：开源语音代理",
+      "AgentBlackBox 调试失败执行",
+      "Coherent Fitting 提升模型泛化",
+      "因果回答即使错误仍可识别",
+      "Hymath 训练数学辅助模型",
+      "AI4Sci-Bench 评测科学代理"
+    ],
+    "ai-community": [
+      "AI 生成代码快，调试耗时久",
+      "众多开发者禁用 AI 核心逻辑",
+      "代理重新发现工作流模式",
+      "Intel Xe GPU 运行 EmbeddingGemma 2",
+      "RAG 系统需更严格标准",
+      "AGENTS.md 成为最佳实践"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.340 released with enterprise focus",
+      "OpenAI Codex launches rust-v0.175.0 + alpha",
+      "Gemini CLI updates to v0.74.0-preview",
+      "GitHub Copilot CLI gets v1.0.124 patch",
+      "OpenCode gains traction in CLI ecosystem",
+      "Pi tool adds new AI coding capabilities"
+    ],
+    "ai-agents": [
+      "Orca v1.4.300: one-step browser import",
+      "Orca v1.4.299: real-time account usage stats",
+      "Orca improves WSL project moves",
+      "Orca stabilizes phone connections",
+      "Orca adds workspace cleanup UI",
+      "Orca releases two Android updates"
+    ],
+    "ai-infra": [
+      "vLLM v0.35.0 stable release out",
+      "SGLang sees high issue volume",
+      "Ollama no new release, high activity",
+      "LiteLLM v1.113.0 with security fix",
+      "Unsloth beta v0.1.931 launched",
+      "llama.cpp on development b13097"
+    ],
+    "ai-trending": [
+      "Magnitude dev hits 1.4K stars today",
+      "Basalt optimized for NVIDIA Blackwell",
+      "RinDig/icm-architect leads agent trends",
+      "ruvnet/ruflo drives multi-agent swarms",
+      "OpenCLI boosts browser automation",
+      "OpenUI gains momentum in UX"
+    ],
+    "ai-web": [
+      "Claude discovers dwarf planet candidate",
+      "Anthropic paper details astronomical find",
+      "OpenAI hints at access expansion",
+      "Millennium update signals product shift",
+      "Deployment Gap reveals infrastructure focus",
+      "AI co-investigator role in science"
+    ],
+    "ai-hn": [
+      "Nano Banana 3 targets edge devices",
+      "Google’s model sparks efficiency debate",
+      "AI threatens cryptographic security",
+      "NSA warns of AI undermining encryption",
+      "AI agents fail to log problem-solving steps",
+      "MIT and PhD student both used Claude"
+    ],
+    "ai-ph": [
+      "Morrow – Company Brain launches",
+      "Numen AI assistant debuts on PH",
+      "Gemini 4 Live enables real-time translation",
+      "OpenPencil offers self-hosted alternative",
+      "Motn 2.0 boosts marketing automation",
+      "Postproxy Ads targets ad workflows"
+    ],
+    "ai-arxiv": [
+      "AmphionLive: open-source voice agent",
+      "AgentBlackBox debugs failed executions",
+      "Coherent Fitting improves model generalization",
+      "Causal answers detectable even when wrong",
+      "Hymath trains models for math assistance",
+      "AI4Sci-Bench benchmarks scientific agents"
+    ],
+    "ai-community": [
+      "AI generates code fast, but debugging takes hours",
+      "Many devs ban AI from core logic",
+      "Agents rediscover workflow patterns",
+      "Intel Xe GPU runs EmbeddingGemma 2",
+      "RAG systems need stricter standards",
+      "AGENTS.md emerging as best practice"
+    ]
+  }
+}
