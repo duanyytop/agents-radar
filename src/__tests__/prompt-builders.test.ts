@@ -245,18 +245,19 @@ describe("buildComparisonPrompt", () => {
 // ---------------------------------------------------------------------------
 
 describe("buildPeersComparisonPrompt", () => {
-  it("includes openclaw and peer sections", () => {
-    const openclawDigest = makeDigest({
-      config: { id: "openclaw", repo: "openclaw/openclaw", name: "OpenClaw" },
-      summary: "OC summary",
+  it("includes the focus ADE and peer sections", () => {
+    const adeDigest = makeDigest({
+      config: { id: "orca", repo: "stablyai/orca", name: "Orca" },
+      summary: "Orca summary",
     });
     const peerDigests = [
       makeDigest({ config: { ...cfg, name: "Peer" }, summary: "Peer summary", issues: [makeItem()] }),
     ];
-    const result = buildPeersComparisonPrompt(openclawDigest, peerDigests, "2026-03-09");
-    expect(result).toContain("OpenClaw（核心参照");
-    expect(result).toContain("OC summary");
+    const result = buildPeersComparisonPrompt(adeDigest, peerDigests, "2026-03-09");
+    expect(result).toContain("Orca（核心参照");
+    expect(result).toContain("Orca summary");
     expect(result).toContain("Peer summary");
+    expect(result).toContain("Orca 在生态中的定位");
   });
 });
 

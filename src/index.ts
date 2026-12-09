@@ -1,5 +1,5 @@
 /**
- * agents-radar: daily digest for AI CLI tools and OpenClaw.
+ * agents-radar: daily digest for AI CLI tools and agent development environments (ADEs).
  *
  * Env vars:
  *   LLM_PROVIDER        - "anthropic" | "openai" | "github-copilot" | "openrouter" (default: anthropic)
@@ -44,11 +44,7 @@ import {
   llmHealthLine,
   isConnectionError,
 } from "./report.ts";
-import {
-  buildCliReportContent,
-  buildOpenclawReportContent,
-  buildInfraReportContent,
-} from "./report-builders.ts";
+import { buildCliReportContent, buildAdeReportContent, buildInfraReportContent } from "./report-builders.ts";
 import {
   type BilingualBody,
   LANGS,
@@ -70,14 +66,7 @@ import { fetchDevtoData, type DevtoData } from "./devto.ts";
 import { fetchLobstersData, type LobstersData } from "./lobsters.ts";
 import { loadConfig } from "./config.ts";
 import { toCstDateStr, toUtcStr, weekdayOf, sleep } from "./date.ts";
-import {
-  type Lang,
-  MSG,
-  ISSUE_LABELS,
-  CLI_ISSUE_TITLE,
-  OPENCLAW_ISSUE_TITLE,
-  INFRA_ISSUE_TITLE,
-} from "./i18n.ts";
+import { type Lang, MSG, ISSUE_LABELS, CLI_ISSUE_TITLE, ADE_ISSUE_TITLE, INFRA_ISSUE_TITLE } from "./i18n.ts";
 
 // ---------------------------------------------------------------------------
 // Repo config — loaded from config.yml, falls back to built-in defaults
@@ -86,8 +75,8 @@ import {
 const {
   cliRepos: CLI_REPOS,
   skillsRepo: CLAUDE_SKILLS_REPO,
-  openclaw: OPENCLAW,
-  openclawPeers: OPENCLAW_PEERS,
+  ade: ADE,
+  adePeers: ADE_PEERS,
   infraRepos: INFRA_REPOS,
 } = loadConfig();
 
@@ -121,7 +110,7 @@ async function fetchAllData(
   devtoData: DevtoData;
   lobstersData: LobstersData;
 }> {
-  const allConfigs = [...CLI_REPOS, OPENCLAW, ...OPENCLAW_PEERS, ...INFRA_REPOS];
+  const allConfigs = [...CLI_REPOS, ADE, ...ADE_PEERS, ...INFRA_REPOS];
   console.log(
     `  Tracking: ${allConfigs.map((r) => r.id).join(", ")}, claude-code-skills, web, hn, ph, arxiv, ` +
       `${fetchHf ? "hf, " : ""}devto, lobsters`,
@@ -249,7 +238,7 @@ async function summarizeRepo(
 /** Every LLM-generated report body for one language. */
 interface Summaries {
   cliDigests: RepoDigest[];
-  openclawSummary: string;
+  adeSummary: string;
   skillsSummary: string;
   peerDigests: RepoDigest[];
   infraDigests: RepoDigest[];
@@ -263,7 +252,7 @@ interface Summaries {
  */
 async function generateSummaries(
   fetchedCli: RepoFetch[],
-  fetchedOpenclaw: RepoFetch,
+  fetchedAde: RepoFetch,
   skillsData: { prs: GitHubItem[]; issues: GitHubItem[] },
   fetchedPeers: RepoFetch[],
   fetchedInfra: RepoFetch[],
@@ -274,7 +263,7 @@ async function generateSummaries(
   const noActivity = MSG.noActivity[lang];
   const fail = MSG.summaryFailed[lang];
 
-  const [cliDigests, openclawSummary, skillsSummary, peerDigests, infraDigests, trendingSummary] =
+  const [cliDigests, adeSummary, skillsSummary, peerDigests, infraDigests, trendingSummary] =
     await Promise.all([
       Promise.all(
         fetchedCli.map((f) =>
@@ -287,12 +276,12 @@ async function generateSummaries(
         ),
       ),
       summarizeRepo(
-        fetchedOpenclaw,
+        fetchedAde,
         buildPeerPrompt(
-          fetchedOpenclaw.cfg,
-          fetchedOpenclaw.issues,
-          fetchedOpenclaw.prs,
-          fetchedOpenclaw.releases,
+          fetchedAde.cfg,
+          fetchedAde.issues,
+          fetchedAde.prs,
+          fetchedAde.releases,
           dateStr,
           50,
           30,
@@ -340,7 +329,7 @@ async function generateSummaries(
       })(),
     ]);
 
-  return { cliDigests, openclawSummary, skillsSummary, peerDigests, infraDigests, trendingSummary };
+  return { cliDigests, adeSummary, skillsSummary, peerDigests, infraDigests, trendingSummary };
 }
 
 // ---------------------------------------------------------------------------
@@ -366,16 +355,16 @@ async function localizeDigest(d: RepoDigest): Promise<RepoDigest> {
 
 /** Translate a full set of English report bodies into Chinese. */
 async function translateSummaries(en: Summaries): Promise<Summaries> {
-  const [cliDigests, openclawSummary, skillsSummary, peerDigests, infraDigests, trendingSummary] =
+  const [cliDigests, adeSummary, skillsSummary, peerDigests, infraDigests, trendingSummary] =
     await Promise.all([
       Promise.all(en.cliDigests.map(localizeDigest)),
-      localize(en.openclawSummary),
+      localize(en.adeSummary),
       localize(en.skillsSummary),
       Promise.all(en.peerDigests.map(localizeDigest)),
       Promise.all(en.infraDigests.map(localizeDigest)),
       localize(en.trendingSummary, LLM_TOKENS_TRENDING),
     ]);
-  return { cliDigests, openclawSummary, skillsSummary, peerDigests, infraDigests, trendingSummary };
+  return { cliDigests, adeSummary, skillsSummary, peerDigests, infraDigests, trendingSummary };
 }
 
 // ---------------------------------------------------------------------------
@@ -430,12 +419,12 @@ async function main(): Promise<void> {
     lobstersData,
   } = await fetchAllData(since, webState, isHfWeek);
 
-  const peerIds = new Set(OPENCLAW_PEERS.map((p) => p.id));
+  const peerIds = new Set(ADE_PEERS.map((p) => p.id));
   const infraIds = new Set(INFRA_REPOS.map((r) => r.id));
   const fetchedCli = fetched.filter(
-    (f) => f.cfg.id !== OPENCLAW.id && !peerIds.has(f.cfg.id) && !infraIds.has(f.cfg.id),
+    (f) => f.cfg.id !== ADE.id && !peerIds.has(f.cfg.id) && !infraIds.has(f.cfg.id),
   );
-  const fetchedOpenclaw = fetched.find((f) => f.cfg.id === OPENCLAW.id)!;
+  const fetchedAde = fetched.find((f) => f.cfg.id === ADE.id)!;
   const fetchedPeers = fetched.filter((f) => peerIds.has(f.cfg.id));
   const fetchedInfra = fetched.filter((f) => infraIds.has(f.cfg.id));
 
@@ -443,7 +432,7 @@ async function main(): Promise<void> {
   console.log("  Generating summaries (EN)...");
   const enSummaries = await generateSummaries(
     fetchedCli,
-    fetchedOpenclaw,
+    fetchedAde,
     skillsData,
     fetchedPeers,
     fetchedInfra,
@@ -462,13 +451,13 @@ async function main(): Promise<void> {
   console.log("  Calling LLM for comparative analyses (EN)...");
   const summariesByLang: Record<Lang, Summaries> = { zh: zhSummaries, en: enSummaries };
 
-  const makeOpenclawDigest = (lang: Lang): RepoDigest => ({
-    config: OPENCLAW,
-    issues: fetchedOpenclaw.issues,
-    prs: fetchedOpenclaw.prs,
-    releases: fetchedOpenclaw.releases,
-    discussions: fetchedOpenclaw.discussions,
-    summary: summariesByLang[lang].openclawSummary,
+  const makeAdeDigest = (lang: Lang): RepoDigest => ({
+    config: ADE,
+    issues: fetchedAde.issues,
+    prs: fetchedAde.prs,
+    releases: fetchedAde.releases,
+    discussions: fetchedAde.discussions,
+    summary: summariesByLang[lang].adeSummary,
   });
 
   // Routed through summarize() so a failed comparison degrades to a fixed
@@ -485,7 +474,7 @@ async function main(): Promise<void> {
     ),
     summarize(
       "peers-comparison",
-      buildPeersComparisonPrompt(makeOpenclawDigest("en"), enSummaries.peerDigests, dateStr, "en"),
+      buildPeersComparisonPrompt(makeAdeDigest("en"), enSummaries.peerDigests, dateStr, "en"),
       MSG.comparisonFailed.en,
     ),
     summarize(
@@ -510,7 +499,7 @@ async function main(): Promise<void> {
 
   // 4. Build + save all reports (zh + en)
   const cliContent: Record<Lang, string> = {} as Record<Lang, string>;
-  const openclawContent: Record<Lang, string> = {} as Record<Lang, string>;
+  const adeContent: Record<Lang, string> = {} as Record<Lang, string>;
   const infraContent: Record<Lang, string> = {} as Record<Lang, string>;
 
   for (const lang of LANGS) {
@@ -528,16 +517,16 @@ async function main(): Promise<void> {
       CLAUDE_SKILLS_REPO,
       lang,
     );
-    openclawContent[lang] = buildOpenclawReportContent(
-      fetchedOpenclaw,
+    adeContent[lang] = buildAdeReportContent(
+      fetchedAde,
       s.peerDigests,
-      s.openclawSummary,
+      s.adeSummary,
       peersComparisonByLang[lang],
       utcStr,
       dateStr,
       ft,
-      OPENCLAW,
-      OPENCLAW_PEERS,
+      ADE,
+      ADE_PEERS,
       lang,
     );
 
@@ -551,7 +540,7 @@ async function main(): Promise<void> {
     );
 
     console.log(`  Saved ${saveFile(cliContent[lang], dateStr, `ai-cli${suffix}.md`)}`);
-    console.log(`  Saved ${saveFile(openclawContent[lang], dateStr, `ai-agents${suffix}.md`)}`);
+    console.log(`  Saved ${saveFile(adeContent[lang], dateStr, `ai-agents${suffix}.md`)}`);
     console.log(`  Saved ${saveFile(infraContent[lang], dateStr, `ai-infra${suffix}.md`)}`);
   }
 
@@ -592,7 +581,7 @@ async function main(): Promise<void> {
   // translated from the result, so the Chinese files are never re-read here.
   const enReports: Record<string, string> = {
     "ai-cli": cliContent.en,
-    "ai-agents": openclawContent.en,
+    "ai-agents": adeContent.en,
     "ai-infra": infraContent.en,
   };
   for (const [id, enFile] of [
@@ -665,7 +654,7 @@ async function main(): Promise<void> {
   const highlightsPath = saveFile(JSON.stringify(highlights, null, 2), dateStr, "highlights.json");
   console.log(`  Saved ${highlightsPath}`);
 
-  // 6. Create GitHub issues for CLI + OpenClaw (zh + en)
+  // 6. Create GitHub issues for CLI + ADE (zh + en)
   if (digestRepo) {
     for (const lang of ["zh", "en"] as const) {
       const cliUrl = await createGitHubIssue(
@@ -675,12 +664,12 @@ async function main(): Promise<void> {
       );
       console.log(`  Created CLI issue (${lang}): ${cliUrl}`);
 
-      const ocUrl = await createGitHubIssue(
-        OPENCLAW_ISSUE_TITLE(dateStr, lang),
-        openclawContent[lang],
-        ISSUE_LABELS.openclaw[lang],
+      const adeUrl = await createGitHubIssue(
+        ADE_ISSUE_TITLE(dateStr, lang),
+        adeContent[lang],
+        ISSUE_LABELS.ade[lang],
       );
-      console.log(`  Created OpenClaw issue (${lang}): ${ocUrl}`);
+      console.log(`  Created ADE issue (${lang}): ${adeUrl}`);
 
       const infraUrl = await createGitHubIssue(
         INFRA_ISSUE_TITLE(dateStr, lang),

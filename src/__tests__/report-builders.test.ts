@@ -1,9 +1,5 @@
 import { describe, it, expect } from "vitest";
-import {
-  buildCliReportContent,
-  buildOpenclawReportContent,
-  buildInfraReportContent,
-} from "../report-builders.ts";
+import { buildCliReportContent, buildAdeReportContent, buildInfraReportContent } from "../report-builders.ts";
 import type { RepoDigest } from "../prompts.ts";
 import type { GitHubItem, GitHubRelease } from "../github.ts";
 
@@ -96,62 +92,62 @@ describe("buildCliReportContent", () => {
 });
 
 // ---------------------------------------------------------------------------
-// buildOpenclawReportContent
+// buildAdeReportContent
 // ---------------------------------------------------------------------------
 
-describe("buildOpenclawReportContent", () => {
+describe("buildAdeReportContent", () => {
   it("includes all sections (zh)", () => {
-    const openclaw = { id: "openclaw", repo: "openclaw/openclaw", name: "OpenClaw" };
+    const ade = { id: "orca", repo: "stablyai/orca", name: "Orca" };
     const peers = [{ id: "peer1", repo: "org/peer1", name: "Peer1" }];
     const peerDigests = [makeDigest({ config: peers[0] })];
-    const fetchedOpenclaw = {
-      cfg: openclaw,
+    const fetchedAde = {
+      cfg: ade,
       issues: [{ number: 1 } as unknown as GitHubItem],
       prs: [] as GitHubItem[],
       releases: [] as GitHubRelease[],
       discussions: [],
     };
 
-    const result = buildOpenclawReportContent(
-      fetchedOpenclaw,
+    const result = buildAdeReportContent(
+      fetchedAde,
       peerDigests,
-      "OpenClaw summary",
+      "Orca summary",
       "Peers comparison",
       "2026-03-09 00:00",
       "2026-03-09",
       "\nfooter",
-      openclaw,
+      ade,
       peers,
       "zh",
     );
 
-    expect(result).toContain("# OpenClaw 生态日报 2026-03-09");
+    expect(result).toContain("# ADE 生态日报 2026-03-09");
     expect(result).toContain("Issues: 1");
     expect(result).toContain("覆盖项目: 2 个");
-    expect(result).toContain("[OpenClaw](https://github.com/openclaw/openclaw)");
+    expect(result).toContain("[Orca](https://github.com/stablyai/orca)");
     expect(result).toContain("[Peer1](https://github.com/org/peer1)");
-    expect(result).toContain("OpenClaw 项目深度报告");
+    expect(result).toContain("Orca 项目深度报告");
     expect(result).toContain("横向生态对比");
     expect(result).toContain("同赛道项目详细报告");
     expect(result).toContain("footer");
   });
 
   it("renders in English", () => {
-    const openclaw = { id: "openclaw", repo: "openclaw/openclaw", name: "OpenClaw" };
-    const result = buildOpenclawReportContent(
-      { cfg: openclaw, issues: [], prs: [], releases: [], discussions: [] },
+    const ade = { id: "orca", repo: "stablyai/orca", name: "Orca" };
+    const result = buildAdeReportContent(
+      { cfg: ade, issues: [], prs: [], releases: [], discussions: [] },
       [],
       "summary",
       "comparison",
       "",
       "2026-03-09",
       "",
-      openclaw,
+      ade,
       [],
       "en",
     );
-    expect(result).toContain("# OpenClaw Ecosystem Digest 2026-03-09");
-    expect(result).toContain("OpenClaw Deep Dive");
+    expect(result).toContain("# ADE Ecosystem Digest 2026-03-09");
+    expect(result).toContain("Orca Deep Dive");
     expect(result).toContain("Cross-Ecosystem Comparison");
   });
 });

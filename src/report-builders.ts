@@ -4,7 +4,7 @@
 
 import type { RepoConfig, RepoFetch } from "./github.ts";
 import type { RepoDigest } from "./prompts.ts";
-import { type Lang, CLI_REPORT, OPENCLAW_REPORT, INFRA_REPORT } from "./i18n.ts";
+import { type Lang, CLI_REPORT, ADE_REPORT, INFRA_REPORT } from "./i18n.ts";
 
 // ---------------------------------------------------------------------------
 // CLI Report
@@ -104,26 +104,26 @@ export function buildInfraReportContent(
 }
 
 // ---------------------------------------------------------------------------
-// OpenClaw Report
+// ADE Report
 // ---------------------------------------------------------------------------
 
-export function buildOpenclawReportContent(
-  fetchedOpenclaw: RepoFetch,
+export function buildAdeReportContent(
+  fetchedAde: RepoFetch,
   peerDigests: RepoDigest[],
-  openclawSummary: string,
+  adeSummary: string,
   peersComparison: string,
   utcStr: string,
   dateStr: string,
   footer: string,
-  openclaw: RepoConfig,
-  openclawPeers: RepoConfig[],
+  ade: RepoConfig,
+  adePeers: RepoConfig[],
   lang: Lang = "zh",
 ): string {
-  const { issues, prs } = fetchedOpenclaw;
+  const { issues, prs } = fetchedAde;
 
   const peersRepoLinks =
-    `- [OpenClaw](https://github.com/${openclaw.repo})\n` +
-    openclawPeers.map((p) => `- [${p.name}](https://github.com/${p.repo})`).join("\n");
+    `- [${ade.name}](https://github.com/${ade.repo})\n` +
+    adePeers.map((p) => `- [${p.name}](https://github.com/${p.repo})`).join("\n");
 
   const peerDetailSections = peerDigests
     .map((d) =>
@@ -138,24 +138,24 @@ export function buildOpenclawReportContent(
     )
     .join("\n\n");
 
-  const title = `# ${OPENCLAW_REPORT.title[lang]} ${dateStr}\n\n`;
+  const title = `# ${ADE_REPORT.title[lang]} ${dateStr}\n\n`;
   const meta =
     lang === "en"
-      ? `> Issues: ${issues.length} | PRs: ${prs.length} | Projects covered: ${1 + openclawPeers.length} | Generated: ${utcStr} UTC\n\n`
-      : `> Issues: ${issues.length} | PRs: ${prs.length} | 覆盖项目: ${1 + openclawPeers.length} 个 | 生成时间: ${utcStr} UTC\n\n`;
+      ? `> Issues: ${issues.length} | PRs: ${prs.length} | Projects covered: ${1 + adePeers.length} | Generated: ${utcStr} UTC\n\n`
+      : `> Issues: ${issues.length} | PRs: ${prs.length} | 覆盖项目: ${1 + adePeers.length} 个 | 生成时间: ${utcStr} UTC\n\n`;
 
   return (
     title +
     meta +
     `${peersRepoLinks}\n\n` +
     `---\n\n` +
-    `## ${OPENCLAW_REPORT.deepDive[lang]}\n\n` +
-    openclawSummary +
+    `## ${ADE_REPORT.deepDive(ade.name)[lang]}\n\n` +
+    adeSummary +
     `\n\n---\n\n` +
-    `## ${OPENCLAW_REPORT.comparison[lang]}\n\n` +
+    `## ${ADE_REPORT.comparison[lang]}\n\n` +
     peersComparison +
     `\n\n---\n\n` +
-    `## ${OPENCLAW_REPORT.peers[lang]}\n\n` +
+    `## ${ADE_REPORT.peers[lang]}\n\n` +
     peerDetailSections +
     footer
   );

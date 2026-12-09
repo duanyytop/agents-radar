@@ -2,7 +2,7 @@
  * agents-radar MCP Server — Cloudflare Worker
  *
  * Exposes agents-radar digest data as MCP tools so any MCP-compatible
- * client (Claude Desktop, OpenClaw, etc.) can query the latest AI ecosystem reports.
+ * client (Claude Desktop, and others) can query the latest AI ecosystem reports.
  *
  * Tools:
  *   list_reports  — list available dates and report types
@@ -16,8 +16,8 @@ const PAGES_URL = "https://duanyytop.github.io/agents-radar";
 const REPORT_LABELS: Record<string, string> = {
   "ai-cli": "AI CLI Tools Digest (ZH)",
   "ai-cli-en": "AI CLI Tools Digest (EN)",
-  "ai-agents": "AI Agents Ecosystem (ZH)",
-  "ai-agents-en": "AI Agents Ecosystem (EN)",
+  "ai-agents": "ADE Ecosystem (ZH)",
+  "ai-agents-en": "ADE Ecosystem (EN)",
   "ai-web": "Official AI Content (ZH)",
   "ai-web-en": "Official AI Content (EN)",
   "ai-trending": "GitHub AI Trends (ZH)",

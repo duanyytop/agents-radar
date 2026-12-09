@@ -336,12 +336,12 @@ const TRUNCATION_NOTICE = "\n\n---\n> ⚠️ 内容超过 GitHub Issue 上限，
 
 /** GitHub label colors by label name. Default: "0075ca". */
 const LABEL_COLORS: Record<string, string> = {
-  openclaw: "e11d48",
+  ade: "e11d48",
   trending: "f9a825",
   hn: "ff6600",
   ph: "da552f",
   "digest-en": "1d76db",
-  "openclaw-en": "f472b6",
+  "ade-en": "f472b6",
   "web-en": "6366f1",
   "trending-en": "fbbf24",
   "hn-en": "fb923c",
@@ -387,6 +387,9 @@ const DIGEST_ISSUE_LABELS = new Set([
   "weekly-en",
   "monthly",
   "monthly-en",
+  // Issues opened before the ADE switch still carry these labels.
+  "openclaw",
+  "openclaw-en",
 ]);
 
 interface OpenIssue {

@@ -53,7 +53,7 @@ describe("buildFeishuMessage", () => {
     const highlights: Highlights = {
       zh: {
         "ai-cli": ["Claude Code 发布 v1.2.0", "Gemini CLI 修复 streaming"],
-        "ai-agents": ["OpenClaw 新增 MCP 支持"],
+        "ai-agents": ["Orca 新增编排面板"],
       },
       en: {
         "ai-cli": ["Claude Code releases v1.2.0"],
@@ -67,7 +67,7 @@ describe("buildFeishuMessage", () => {
     );
     expect(msg).toContain("◦ Claude Code 发布 v1.2.0");
     expect(msg).toContain("◦ Gemini CLI 修复 streaming");
-    expect(msg).toContain("◦ OpenClaw 新增 MCP 支持");
+    expect(msg).toContain("◦ Orca 新增编排面板");
   });
 
   it("works without highlights", () => {
