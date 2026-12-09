@@ -47,11 +47,11 @@ export ANTHROPIC_API_KEY=sk-ant-xxxxx
 
 The pipeline runs in five sequential phases, each implemented as a named async function in `src/index.ts`:
 
-1. **`fetchAllData`** — all network I/O in parallel: GitHub API (issues/PRs/releases) for 18 repos, Claude Code Skills, Anthropic/OpenAI sitemaps, GitHub Trending HTML + Search API, Hacker News Algolia API.
+1. **`fetchAllData`** — all network I/O in parallel: GitHub API (issues/PRs/releases) for 23 repos, Claude Code Skills, Anthropic/OpenAI sitemaps, GitHub Trending HTML + Search API, Hacker News Algolia API.
 2. **`generateSummaries`** — per-repo LLM calls **in English only**, all in parallel, rate-limited to 5 concurrent requests by a queue in `src/report.ts`.
 3. **`translateSummaries`** — translates the English bodies to Chinese via `translateToZh`.
-4. **Comparisons** — three English LLM calls (cross-tool CLI, OpenClaw cross-ecosystem, infra), each then translated.
-5. **Save phase** — `buildCliReportContent` / `buildOpenclawReportContent` / `buildInfraReportContent` (in `src/report-builders.ts`) build Markdown strings; the `saveXxxReport` functions (in `src/report-savers.ts`) generate their body in English, translate it, then write both language files and create both GitHub Issues.
+4. **Comparisons** — three English LLM calls (cross-tool CLI, ADE cross-ecosystem, infra), each then translated.
+5. **Save phase** — `buildCliReportContent` / `buildAdeReportContent` / `buildInfraReportContent` (in `src/report-builders.ts`) build Markdown strings; the `saveXxxReport` functions (in `src/report-savers.ts`) generate their body in English, translate it, then write both language files and create both GitHub Issues.
 
 ### English-first generation
 
@@ -69,11 +69,11 @@ Report bodies are generated **once in English** and translated to Chinese. Gener
 | `src/index.ts` | Orchestration: repo config, phase functions, `main()` |
 | `src/i18n.ts` | Centralized bilingual strings: `Lang` type, report titles, issue labels, footer text, `REPORT_LABELS`, `NOTIFY_LABELS` |
 | `src/github.ts` | GitHub API helpers: `fetchRecentItems`, `fetchRecentReleases`, `fetchRecentDiscussions` (GraphQL), `fetchSkillsData`, `createGitHubIssue`; shared `RepoFetch` type |
-| `src/config.ts` | Loads `config.yml` into `RadarConfig` (`cliRepos`, `skillsRepo`, `openclaw`, `openclawPeers`, `infraRepos`); built-in defaults when a section is missing |
+| `src/config.ts` | Loads `config.yml` into `RadarConfig` (`cliRepos`, `skillsRepo`, `ade`, `adePeers`, `infraRepos`); built-in defaults when a section is missing |
 | `src/prompts.ts` | LLM prompt builders for repo reports: `buildCliPrompt`, `buildPeerPrompt`, `buildInfraPrompt`, `buildComparisonPrompt`, `buildInfraComparisonPrompt`, `buildPeersComparisonPrompt`, `buildSkillsPrompt`; plus `buildTranslationPrompt` / `buildJsonTranslationPrompt` |
 | `src/prompts-data.ts` | LLM prompt builders for data-source reports: `buildTrendingPrompt`, `buildWebReportPrompt`, `buildHnPrompt` |
 | `src/report.ts` | `callLlm` (with concurrency limiter), `translateToZh`, `saveFile`, `autoGenFooter` (uses i18n), LLM token budget constants |
-| `src/report-builders.ts` | `buildCliReportContent`, `buildOpenclawReportContent`, `buildInfraReportContent` — assemble final Markdown strings for CLI, OpenClaw and infra reports |
+| `src/report-builders.ts` | `buildCliReportContent`, `buildAdeReportContent`, `buildInfraReportContent` — assemble final Markdown strings for CLI, ADE and infra reports |
 | `src/report-savers.ts` | `saveWebReport`, `saveTrendingReport`, `saveHnReport`, … — English LLM call + translation + both language files + optional GitHub issues; exports `LANGS` and `BilingualBody` |
 | `src/date.ts` | Date and timing utilities: `toCstDateStr`, `toUtcStr`, `weekdayOf`, `sleep` |
 | `src/providers/types.ts` | `LlmProvider` interface, `ProviderName` type, `VALID_PROVIDER_NAMES` |
@@ -97,7 +97,7 @@ Files written to `digests/YYYY-MM-DD/`:
 | File | Label | Notes |
 |------|-------|-------|
 | `ai-cli.md` | `digest` | Always generated |
-| `ai-agents.md` | `openclaw` | Always generated |
+| `ai-agents.md` | `ade` | Always generated |
 | `ai-infra.md` | `infra` | Always generated |
 | `ai-web.md` | `web` | Skipped if no new sitemap content |
 | `ai-trending.md` | `trending` | Skipped if both data sources fail |
@@ -108,7 +108,7 @@ Files written to `digests/YYYY-MM-DD/`:
 
 - **CLI_REPOS** (7): claude-code, codex, gemini-cli, copilot-cli, opencode, pi, qwen-code
 - **Discussions** (`discussions: true` in `config.yml`): codex, pi.
-- **OPENCLAW** + **OPENCLAW_PEERS** (5): openclaw/openclaw + 4 peer projects (sorted by stars)
+- **ADE** + **ADE_PEERS** (10): stablyai/orca as the focus project, plus T3 Code, Paseo, Orchestrator, Paradev, cmux, Emdash, Maestro, Nimbalyst, and Zeron — the top 10 of the Conductor-alternatives list, in that order
 - **INFRA_REPOS** (6): vllm, sglang, llama-cpp, ollama, litellm, unsloth — inference engines, gateway and fine-tuning layer
 - **CLAUDE_SKILLS_REPO**: anthropics/skills — no date filter, sorted by popularity
 - **Web**: anthropic.com + openai.com via sitemap, state in `digests/web-state.json`
@@ -146,6 +146,7 @@ Files written to `digests/YYYY-MM-DD/`:
   - `nanobot`, `nanoclaw`, `lobsterai`, `codewhale` — 17–37 items per 24h, well under the 30-issue + 20-PR prompt sample, so the model was padding a full 8-section report out of a handful of items.
   - `picoclaw`, `moltis` — removed by maintainer decision alongside the above.
   - Same audit fixed two renames: `qwibitai/nanoclaw` → `nanocoai/nanoclaw`, `agentscope-ai/CoPaw` → `agentscope-ai/QwenPaw`.
+  - December 2026: the OpenClaw set (openclaw, Hermes Agent, IronClaw, QwenPaw, ZeroClaw) was replaced by the top 10 ADEs. New issues use the `ade` / `ade-en` labels. `closeSupersededIssues` still recognizes the old `openclaw` labels so those archived issues keep getting closed.
 
 ## Web UI & RSS Feed
 

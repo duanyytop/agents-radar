@@ -52,7 +52,7 @@ Subscribe in any RSS reader (Feedly, Reeder, NewsBlur, etc.) to receive new dige
 
 **`https://agents-radar-mcp.duanyytop.workers.dev`**
 
-A hosted [Model Context Protocol](https://modelcontextprotocol.io) server that exposes agents-radar data as tools. Any MCP-compatible client (Claude Desktop, OpenClaw, etc.) can query the latest AI ecosystem reports directly.
+A hosted [Model Context Protocol](https://modelcontextprotocol.io) server that exposes agents-radar data as tools. Any MCP-compatible client, including Claude Desktop, can query the latest AI ecosystem reports directly.
 
 **Available tools:**
 
@@ -76,30 +76,6 @@ A hosted [Model Context Protocol](https://modelcontextprotocol.io) server that e
 ```
 
 Restart Claude Desktop after saving. You can then ask Claude things like:
-- *"What's the latest in AI CLI tools?"* → calls `get_latest`
-- *"Search for Claude Code mentions this week"* → calls `search`
-- *"Show me the AI trending report for 2026-03-05"* → calls `get_report`
-
-**OpenClaw setup** — run the following command:
-
-```bash
-openclaw mcp add --transport http agents-radar https://agents-radar-mcp.duanyytop.workers.dev
-```
-
-Or add it manually to `~/.openclaw/openclaw.json`:
-
-```json
-{
-  "mcpServers": {
-    "agents-radar": {
-      "type": "http",
-      "url": "https://agents-radar-mcp.duanyytop.workers.dev"
-    }
-  }
-}
-```
-
-You can then ask OpenClaw things like:
 - *"What's the latest in AI CLI tools?"* → calls `get_latest`
 - *"Search for Claude Code mentions this week"* → calls `search`
 - *"Show me the AI trending report for 2026-03-05"* → calls `get_report`
@@ -137,17 +113,22 @@ pulled in.
 
 PRs and issues are fetched without a date filter and sorted by popularity (comment count), so the report always reflects the most actively discussed skills — not just the newest.
 
-### OpenClaw + AI agent ecosystem (GitHub)
+### ADE ecosystem (GitHub)
 
-OpenClaw is tracked as the primary reference project, alongside several peer projects in the personal AI assistant / autonomous agent space for cross-ecosystem comparison.
+Agent development environments — the tools that run and orchestrate coding agents. Orca is the focus project (deep dive). The other nine are the rest of the top 10 from [Matt Gapp's Conductor-alternatives list](https://x.com/mattgapp/status/2118172089131929959), kept in that order.
 
 | Project | Repository | Stars |
 |---------|-----------|-------|
-| OpenClaw | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 387.8k |
-| Hermes Agent | [nousresearch/hermes-agent](https://github.com/nousresearch/hermes-agent) | 237.0k |
-| QwenPaw | [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) | 34.5k |
-| ZeroClaw | [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | 32.7k |
-| IronClaw | [nearai/ironclaw](https://github.com/nearai/ironclaw) | 12.6k |
+| Orca | [stablyai/orca](https://github.com/stablyai/orca) | 165.5k |
+| T3 Code | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 93.1k |
+| Paseo | [getpaseo/paseo](https://github.com/getpaseo/paseo) | 27.5k |
+| Orchestrator | [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 15.6k |
+| Paradev | [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) | 17.3k |
+| cmux | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.1k |
+| Emdash | [generalaction/emdash](https://github.com/generalaction/emdash) | 6.4k |
+| Maestro | [RunMaestro/Maestro](https://github.com/RunMaestro/Maestro) | 3.7k |
+| Nimbalyst | [nimbalyst/nimbalyst](https://github.com/nimbalyst/nimbalyst) | 2.2k |
+| Zeron | [zeronsh/zeron](https://github.com/zeronsh/zeron) | 3.9k |
 
 ### AI infrastructure (GitHub)
 
@@ -193,7 +174,7 @@ New articles are detected by comparing sitemap `lastmod` timestamps against a pe
 - Fetches issues, pull requests, and releases updated in the last 24 hours across all tracked repos
 - Tracks trending Claude Code Skills — sorted by community engagement, not recency
 - Generates a per-tool summary for each CLI repository and a cross-tool comparative analysis
-- Generates a deep OpenClaw project report plus a cross-ecosystem comparison against 4 peer projects
+- Generates a deep Orca report plus a cross-ecosystem comparison against the other 9 ADEs
 - Tracks 6 AI infrastructure projects (inference engines, gateways, fine-tuning) with a dedicated report and cross-project comparison
 - Scrapes official Anthropic and OpenAI web content via sitemaps; detects new articles incrementally
 - Monitors GitHub Trending daily + searches 6 AI topic tags; classifies repos by dimension and extracts trend signals
@@ -218,8 +199,8 @@ cli_repos:
     repo: owner/my-ai-cli
     name: My AI Tool
 
-# Add a new peer project to the OpenClaw ecosystem comparison
-openclaw_peers:
+# Add a new peer project to the ADE comparison
+ade_peers:
   - id: my-agent
     repo: owner/my-agent
     name: My Agent
@@ -328,7 +309,7 @@ Files are written to `digests/YYYY-MM-DD/`:
 | File | Content | GitHub Issue label |
 |------|---------|-------------------|
 | `ai-cli.md` | CLI digest — cross-tool comparison + per-tool details | `digest` |
-| `ai-agents.md` | OpenClaw deep report + cross-ecosystem comparison + 4 peer details | `openclaw` |
+| `ai-agents.md` | ADE digest — Orca deep report + cross-ecosystem comparison + 9 peer details | `ade` |
 | `ai-infra.md` | AI infrastructure digest — cross-project comparison + per-project details | `infra` |
 | `ai-web.md` | Official web content report (only written when new content exists) | `web` |
 | `ai-trending.md` | GitHub AI trending report — repos classified by dimension + trend signals (only written when data is available) | `trending` |
@@ -364,21 +345,26 @@ Each report is generated in both Chinese (`ai-cli.md`) and English (`ai-cli-en.m
 
 `ai-agents.md` / `ai-agents-en.md` structure:
 ```
-Issues: N | PRs: N | Projects covered: 5
+Issues: N | PRs: N | Projects covered: 10
 
-## OpenClaw Deep Dive
+## Orca Deep Dive
   Today's summary / Releases / Project progress / Community highlights /
   Bug stability / Feature requests / User feedback / Backlog
 
 ## Cross-Ecosystem Comparison
-  Ecosystem overview / Activity table / OpenClaw positioning /
+  Ecosystem overview / Activity table / Orca's position /
   Shared technical directions / Differentiation / Community maturity / Trend signals
 
 ## Peer Project Reports
-  <details> ZeroClaw     — Today's summary / Releases / Progress / ... (8 sections)
-  <details> Hermes Agent — ...
-  <details> IronClaw     — ...
-  <details> QwenPaw      — ...
+  <details> T3 Code      — Today's summary / Releases / Progress / ... (8 sections)
+  <details> Paseo        — ...
+  <details> Orchestrator — ...
+  <details> Paradev      — ...
+  <details> cmux         — ...
+  <details> Emdash       — ...
+  <details> Maestro      — ...
+  <details> Nimbalyst    — ...
+  <details> Zeron        — ...
 ```
 
 `ai-infra.md` / `ai-infra-en.md` structure:
@@ -441,7 +427,7 @@ Community sentiment signals
 Worth reading
 ```
 
-Historical digests are stored in [`digests/`](./digests/). Published issues are tagged by type: [`digest`](../../issues?q=is%3Aissue+label%3Adigest) · [`openclaw`](../../issues?q=is%3Aissue+label%3Aopenclaw) · [`web`](../../issues?q=is%3Aissue+label%3Aweb) · [`trending`](../../issues?q=is%3Aissue+label%3Atrending) · [`hn`](../../issues?q=is%3Aissue+label%3Ahn) · [`ph`](../../issues?q=is%3Aissue+label%3Aph) · [`arxiv`](../../issues?q=is%3Aissue+label%3Aarxiv) · [`hf`](../../issues?q=is%3Aissue+label%3Ahf) · [`community`](../../issues?q=is%3Aissue+label%3Acommunity).
+Historical digests are stored in [`digests/`](./digests/). Published issues are tagged by type: [`digest`](../../issues?q=is%3Aissue+label%3Adigest) · [`ade`](../../issues?q=is%3Aissue+label%3Aade) · [`web`](../../issues?q=is%3Aissue+label%3Aweb) · [`trending`](../../issues?q=is%3Aissue+label%3Atrending) · [`hn`](../../issues?q=is%3Aissue+label%3Ahn) · [`ph`](../../issues?q=is%3Aissue+label%3Aph) · [`arxiv`](../../issues?q=is%3Aissue+label%3Aarxiv) · [`hf`](../../issues?q=is%3Aissue+label%3Ahf) · [`community`](../../issues?q=is%3Aissue+label%3Acommunity).
 
 Only the most recent day's issues are left open — `pnpm close-stale` closes everything older on each run, so the issue list stays at roughly one day's worth instead of thousands. Nothing is deleted: the label links above include closed issues, and the full archive also lives under `digests/` and in the Web UI. Issues without a digest label, and pull requests, are never touched.
 

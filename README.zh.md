@@ -52,7 +52,7 @@
 
 **`https://agents-radar-mcp.duanyytop.workers.dev`**
 
-基于 [Model Context Protocol](https://modelcontextprotocol.io) 的托管服务，将 agents-radar 数据暴露为工具接口。任何支持 MCP 的客户端（Claude Desktop、OpenClaw 等）均可直接查询最新 AI 生态报告。
+基于 [Model Context Protocol](https://modelcontextprotocol.io) 的托管服务，将 agents-radar 数据暴露为工具接口。任何支持 MCP 的客户端（包括 Claude Desktop）均可直接查询最新 AI 生态报告。
 
 **可用工具：**
 
@@ -76,30 +76,6 @@
 ```
 
 保存后重启 Claude Desktop，即可直接提问：
-- *"最近 AI CLI 工具有什么动态？"* → 调用 `get_latest`
-- *"搜索本周提到 Claude Code 的报告"* → 调用 `search`
-- *"获取 2026-03-05 的 GitHub 趋势报告"* → 调用 `get_report`
-
-**OpenClaw 接入** — 执行以下命令：
-
-```bash
-openclaw mcp add --transport http agents-radar https://agents-radar-mcp.duanyytop.workers.dev
-```
-
-或手动编辑 `~/.openclaw/openclaw.json`：
-
-```json
-{
-  "mcpServers": {
-    "agents-radar": {
-      "type": "http",
-      "url": "https://agents-radar-mcp.duanyytop.workers.dev"
-    }
-  }
-}
-```
-
-配置完成后即可在 OpenClaw 中直接提问：
 - *"最近 AI CLI 工具有什么动态？"* → 调用 `get_latest`
 - *"搜索本周提到 Claude Code 的报告"* → 调用 `search`
 - *"获取 2026-03-05 的 GitHub 趋势报告"* → 调用 `get_report`
@@ -136,17 +112,22 @@ wrangler deploy
 
 PR 和 Issue 不设时间过滤，按社区热度（评论数）排序，报告始终反映当前最活跃的 Skills 讨论，而非仅看最新内容。
 
-### OpenClaw + AI Agent 生态（GitHub）
+### ADE 生态（GitHub）
 
-OpenClaw 作为重点追踪项目，同时横向对比多个同赛道项目，覆盖个人 AI 助手 / 自主 Agent 方向。
+智能体开发环境（ADE）是用来并行运行和编排编程智能体的工具。Orca 是重点项目（深度报告）。另外 9 个来自 [Matt Gapp 的 Conductor 替代名单](https://x.com/mattgapp/status/2118172089131929959) 前 10 名，顺序与原名单一致。
 
 | 项目 | 仓库 | Stars |
 |------|------|-------|
-| OpenClaw | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 387.8k |
-| Hermes Agent | [nousresearch/hermes-agent](https://github.com/nousresearch/hermes-agent) | 237.0k |
-| QwenPaw | [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) | 34.5k |
-| ZeroClaw | [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | 32.7k |
-| IronClaw | [nearai/ironclaw](https://github.com/nearai/ironclaw) | 12.6k |
+| Orca | [stablyai/orca](https://github.com/stablyai/orca) | 165.5k |
+| T3 Code | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 93.1k |
+| Paseo | [getpaseo/paseo](https://github.com/getpaseo/paseo) | 27.5k |
+| Orchestrator | [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 15.6k |
+| Paradev | [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) | 17.3k |
+| cmux | [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) | 29.1k |
+| Emdash | [generalaction/emdash](https://github.com/generalaction/emdash) | 6.4k |
+| Maestro | [RunMaestro/Maestro](https://github.com/RunMaestro/Maestro) | 3.7k |
+| Nimbalyst | [nimbalyst/nimbalyst](https://github.com/nimbalyst/nimbalyst) | 2.2k |
+| Zeron | [zeronsh/zeron](https://github.com/zeronsh/zeron) | 3.9k |
 
 ### AI 基础设施（GitHub）
 
@@ -192,7 +173,7 @@ LLM 负责过滤非 AI 项目，将结果按维度分类（AI 基础工具 / AI 
 - 抓取所有追踪仓库过去 24 小时内更新的 Issues、PR 和 Releases
 - 追踪热门 Claude Code Skills，按社区参与度而非时间排序
 - 为每个 CLI 仓库生成单独摘要，并输出跨工具横向对比分析
-- 生成 OpenClaw 深度项目报告，并与 4 个同赛道项目进行横向对比
+- 生成 Orca 深度项目报告，并与另外 9 个 ADE 进行横向对比
 - 追踪 6 个 AI 基础设施项目（推理引擎、网关、微调框架），独立成报并输出横向对比
 - 通过 Sitemap 抓取 Anthropic 和 OpenAI 官网内容，增量检测新文章
 - 每日监测 GitHub Trending + 搜索 6 个 AI 主题标签，按维度分类并提炼趋势信号
@@ -218,7 +199,7 @@ cli_repos:
     name: My AI Tool
 
 # 添加新的同赛道对比项目
-openclaw_peers:
+ade_peers:
   - id: my-agent
     repo: owner/my-agent
     name: My Agent
@@ -327,7 +308,7 @@ pnpm start
 | 文件 | 内容 | GitHub Issue 标签 |
 |------|------|------------------|
 | `ai-cli.md` | CLI 简报 — 跨工具横向对比 + 各工具详细报告 | `digest` |
-| `ai-agents.md` | OpenClaw 深度报告 + 横向生态对比 + 4 个同赛道项目详情 | `openclaw` |
+| `ai-agents.md` | ADE 简报 — Orca 深度报告 + 横向生态对比 + 9 个同赛道项目详情 | `ade` |
 | `ai-infra.md` | AI 基础设施日报 — 横向对比 + 各项目详细报告 | `infra` |
 | `ai-web.md` | 官网内容报告（仅在有新内容时生成） | `web` |
 | `ai-trending.md` | GitHub AI 趋势热榜 — 按维度分类 + 趋势信号分析（仅在有数据时生成） | `trending` |
@@ -356,21 +337,26 @@ pnpm start
 
 `ai-agents.md` 结构：
 ```
-Issues: N | PRs: N | 覆盖项目: 5 个
+Issues: N | PRs: N | 覆盖项目: 10 个
 
-## OpenClaw 项目深度报告
+## Orca 项目深度报告
   今日速览 / 版本发布 / 项目进展 / 社区热点 /
   Bug稳定性 / 功能请求 / 用户反馈 / 待处理积压
 
 ## 横向生态对比
-  生态全景 / 活跃度对比表 / OpenClaw定位分析 /
+  生态全景 / 活跃度对比表 / Orca 定位分析 /
   共同技术方向 / 差异化定位 / 社区热度与成熟度 / 趋势信号
 
 ## 同赛道项目详细报告
-  <details> ZeroClaw     — 今日速览 / 版本发布 / 项目进展 / ...（8节）
-  <details> Hermes Agent — ...
-  <details> IronClaw     — ...
-  <details> QwenPaw      — ...
+  <details> T3 Code      — 今日速览 / 版本发布 / 项目进展 / ...（8节）
+  <details> Paseo        — ...
+  <details> Orchestrator — ...
+  <details> Paradev      — ...
+  <details> cmux         — ...
+  <details> Emdash       — ...
+  <details> Maestro      — ...
+  <details> Nimbalyst    — ...
+  <details> Zeron        — ...
 ```
 
 `ai-infra.md` 结构：
@@ -434,7 +420,7 @@ OpenAI 内容精选            (research / release / company / safety / ...)
 
 只有最近一天的 Issue 保持 open —— 每次运行 `pnpm close-stale` 会关闭更早的全部日报 Issue，列表因此稳定在一天的量级，而不是几千条。不会删除任何内容：上面的标签链接包含已关闭的 Issue，完整存档同时保存在 `digests/` 和 Web UI 里。没有日报标签的 Issue 以及 Pull Request 不会被动到。
 
-历史简报存储在 [`digests/`](./digests/)。已发布的 Issues 按类型打标签：[`digest`](../../issues?q=is%3Aissue+label%3Adigest) · [`openclaw`](../../issues?q=is%3Aissue+label%3Aopenclaw) · [`web`](../../issues?q=is%3Aissue+label%3Aweb) · [`trending`](../../issues?q=is%3Aissue+label%3Atrending) · [`hn`](../../issues?q=is%3Aissue+label%3Ahn)。
+历史简报存储在 [`digests/`](./digests/)。已发布的 Issues 按类型打标签：[`digest`](../../issues?q=is%3Aissue+label%3Adigest) · [`ade`](../../issues?q=is%3Aissue+label%3Aade) · [`web`](../../issues?q=is%3Aissue+label%3Aweb) · [`trending`](../../issues?q=is%3Aissue+label%3Atrending) · [`hn`](../../issues?q=is%3Aissue+label%3Ahn)。
 
 ## 定时计划
 
