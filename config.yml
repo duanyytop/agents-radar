@@ -17,12 +17,9 @@ cli_repos:
     repo: openai/codex
     name: OpenAI Codex
     discussions: true
-  - id: gemini-cli
-    repo: google-gemini/gemini-cli
-    name: Gemini CLI
-  - id: copilot-cli
-    repo: github/copilot-cli
-    name: GitHub Copilot CLI
+  - id: antigravity-cli
+    repo: google-antigravity/antigravity-cli
+    name: Antigravity CLI
   - id: opencode
     repo: anomalyco/opencode
     name: OpenCode
