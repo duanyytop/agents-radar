@@ -47,7 +47,7 @@ export ANTHROPIC_API_KEY=sk-ant-xxxxx
 
 The pipeline runs in five sequential phases, each implemented as a named async function in `src/index.ts`:
 
-1. **`fetchAllData`** — all network I/O in parallel: GitHub API (issues/PRs/releases) for 23 repos, Claude Code Skills, Anthropic/OpenAI sitemaps, GitHub Trending HTML + Search API, Hacker News Algolia API.
+1. **`fetchAllData`** — all network I/O in parallel: GitHub API (issues/PRs/releases) for configured repos, Claude Code Skills, Anthropic/OpenAI sitemaps, GitHub Trending HTML + Search API, Hacker News Algolia API.
 2. **`generateSummaries`** — per-repo LLM calls **in English only**, all in parallel, rate-limited to 5 concurrent requests by a queue in `src/report.ts`.
 3. **`translateSummaries`** — translates the English bodies to Chinese via `translateToZh`.
 4. **Comparisons** — three English LLM calls (cross-tool CLI, ADE cross-ecosystem, infra), each then translated.
@@ -106,7 +106,7 @@ Files written to `digests/YYYY-MM-DD/`:
 
 ## Tracked sources
 
-- **CLI_REPOS** (7): claude-code, codex, gemini-cli, copilot-cli, opencode, pi, qwen-code
+- **CLI_REPOS** (6): claude-code, codex, antigravity-cli, opencode, pi, qwen-code
 - **Discussions** (`discussions: true` in `config.yml`): codex, pi.
 - **ADE** + **ADE_PEERS** (10): stablyai/orca as the focus project, plus T3 Code, Paseo, Orchestrator, Paradev, cmux, Emdash, Maestro, Nimbalyst, and Zeron — the top 10 of the Conductor-alternatives list, in that order
 - **INFRA_REPOS** (6): vllm, sglang, llama-cpp, ollama, litellm, unsloth — inference engines, gateway and fine-tuning layer

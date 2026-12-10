@@ -43,8 +43,7 @@ export interface RadarConfig {
 const DEFAULT_CLI_REPOS: RepoConfig[] = [
   { id: "claude-code", repo: "anthropics/claude-code", name: "Claude Code" },
   { id: "codex", repo: "openai/codex", name: "OpenAI Codex", discussions: true },
-  { id: "gemini-cli", repo: "google-gemini/gemini-cli", name: "Gemini CLI" },
-  { id: "copilot-cli", repo: "github/copilot-cli", name: "GitHub Copilot CLI" },
+  { id: "antigravity-cli", repo: "google-antigravity/antigravity-cli", name: "Antigravity CLI" },
   { id: "opencode", repo: "anomalyco/opencode", name: "OpenCode" },
   { id: "pi", repo: "earendil-works/pi", name: "Pi", discussions: true },
   { id: "qwen-code", repo: "QwenLM/qwen-code", name: "Qwen Code" },

@@ -96,8 +96,7 @@ wrangler deploy
 |------|-----------|
 | Claude Code | [anthropics/claude-code](https://github.com/anthropics/claude-code) |
 | OpenAI Codex | [openai/codex](https://github.com/openai/codex) |
-| Gemini CLI | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) |
-| GitHub Copilot CLI | [github/copilot-cli](https://github.com/github/copilot-cli) |
+| Antigravity CLI | [google-antigravity/antigravity-cli](https://github.com/google-antigravity/antigravity-cli) |
 | OpenCode | [anomalyco/opencode](https://github.com/anomalyco/opencode) |
 | Pi | [earendil-works/pi](https://github.com/earendil-works/pi) |
 | Qwen Code | [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) |
@@ -336,8 +335,7 @@ Each report is generated in both Chinese (`ai-cli.md`) and English (`ai-cli-en.m
                              ---
                              Today's summary / Hot issues / PR progress / Trends
   <details> OpenAI Codex   — Today's summary / Hot issues / PR progress / Trends
-  <details> Gemini CLI     — ...
-  <details> GitHub Copilot CLI — ...
+  <details> Antigravity CLI — ...
   <details> OpenCode       — ...
   <details> Pi             — ...
   <details> Qwen Code      — ...
