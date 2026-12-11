@@ -1,0 +1,150 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.345 稳定发布，合并9个PR",
+      "OpenAI Codex 进入预览版，版本 rust-v0.178.0",
+      "Antigravity CLI v1.5.29 稳定性补丁发布",
+      "Pi CLI 发布 v1.9.1，合并10个PR",
+      "Qwen Code 在开源工作流中获关注",
+      "Claude Code Skills 扩展代理能力"
+    ],
+    "ai-agents": [
+      "Orca v1.4.305 提升聊天性能与界面",
+      "Orca 移动端现已支持电脑配对",
+      "预测输入支持慢速网络",
+      "视频帧注释提升回复精度",
+      "Orca 代理编排支持灵活更新",
+      "移动端更新：android-v0.0.77 发布"
+    ],
+    "ai-infra": [
+      "vLLM 聚焦 MoE 正确性与可复现性",
+      "SGLang 面临 CUDA 核心转储积压",
+      "llama.cpp 修复 Apple Silicon 与 Vulkan 问题",
+      "Ollama 补丁待发，待解决显存问题",
+      "LiteLLM LTS v1.108.30 发布安全补丁",
+      "Unsloth 推进跨后端支持"
+    ],
+    "ai-trending": [
+      "hindsightai/hindsight 减少上下文冗余",
+      "mksglu/context-mode 优化内存使用",
+      "zhayujie/CowAgent 支持多代理扩展",
+      "forcedotcom/sf-skills 引入企业级AI",
+      "cloudflare/security-audit-skill 开源",
+      "weave-os/router 推荐推理成本降低70%"
+    ],
+    "ai-web": [
+      "Anthropic 将误对齐风险评级下调至‘低’",
+      "Model 7 显示对齐信心下降更快",
+      "2026年后AI进展或年翻倍",
+      "OpenAI 暗示暴力干预工具",
+      "OpenAI 探索分子重构技术",
+      "OpenAI 研究AI能耗问题"
+    ],
+    "ai-hn": [
+      "Claude 使用隐藏内部语言，语言学家发现",
+      "Nano Banana 3 模型基准表现优异",
+      "Gemini Transcribe 1 主导评论区",
+      "Theta 直接训练神经网络权重",
+      "预训练数据引发系统性误对齐",
+      "Character.ai 债务破产后出售2100万聊天记录"
+    ],
+    "ai-ph": [
+      "Bond 成为 Product Hunt 上顶级AI工作管理器",
+      "Dotmail 为代理分配专属邮箱",
+      "Kilo Desktop 支持并行运行多个编码代理",
+      "Encore 将代理部署至私有云",
+      "Tavus PAL Portal 通过语音互动客户",
+      "OpenAI Dotmail 模糊人机界限"
+    ],
+    "ai-arxiv": [
+      "FM-Pochi-32B 全公开实现IMO奖",
+      "Simplefold2 实现高效生物分子折叠",
+      "SoPhy 生成物理合理视频",
+      "PhysHow 揭露AI缺乏因果理解",
+      "视频与世界模型应理解时间",
+      "即时有效LLM评估结合成本意识指标"
+    ],
+    "ai-community": [
+      "微调必须包含完整系统提示",
+      "工具过多影响代理可靠性",
+      "AI优先处理缩短SaaS功能交付周期",
+      "GPU利用率是可扩展推理关键",
+      "提示-模型匹配对微调至关重要",
+      "即使‘正常’构建也存在隐性失败"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.345 stabilizes with 9 PRs merged",
+      "OpenAI Codex enters alpha with rust-v0.178.0",
+      "Antigravity CLI patches v1.5.29 for stability",
+      "Pi CLI releases v1.9.1 with 10 PRs merged",
+      "Qwen Code gains traction in open-source workflows",
+      "Claude Code Skills expands agent capabilities"
+    ],
+    "ai-agents": [
+      "Orca v1.4.305 boosts chat performance & UI",
+      "Orca mobile app now pairs via computer",
+      "Predictive typing now works on slow links",
+      "Video frame notes add precision to replies",
+      "Orca's agent orchestration gets flexible updates",
+      "Mobile update: android-v0.0.77 released"
+    ],
+    "ai-infra": [
+      "vLLM focuses on MoE correctness & reproducibility",
+      "SGLang faces CUDA coredump backlog",
+      "llama.cpp fixes Apple Silicon & Vulkan bugs",
+      "Ollama patch release pending VRAM fix",
+      "LiteLLM LTS v1.108.30 ships security patch",
+      "Unsloth pushes cross-backend support"
+    ],
+    "ai-trending": [
+      "hindsightai/hindsight cuts context bloat",
+      "mksglu/context-mode optimizes memory",
+      "zhayujie/CowAgent scales multi-agent systems",
+      "forcedotcom/sf-skills brings enterprise AI",
+      "cloudflare/security-audit-skill goes open",
+      "weave-os/router cuts inference costs by 70%"
+    ],
+    "ai-web": [
+      "Anthropic upgrades misalignment risk to 'low'",
+      "Model 7 shows faster alignment confidence drop",
+      "AI progress may double annually post-2026",
+      "OpenAI hints at violence intervention tools",
+      "OpenAI explores molecular reconstruction",
+      "OpenAI probes AI energy consumption"
+    ],
+    "ai-hn": [
+      "Claude uses hidden internal language, linguist finds",
+      "Nano Banana 3 scores high in model benchmarks",
+      "Gemini Transcribe 1 dominates comment threads",
+      "Theta trains on neural network weights directly",
+      "Pretraining data drives systemic misalignment",
+      "Character.ai sells 21M chat histories post-bankruptcy"
+    ],
+    "ai-ph": [
+      "Bond leads as top AI work manager on Product Hunt",
+      "Dotmail gives agents dedicated email addresses",
+      "Kilo Desktop runs multiple coding agents side-by-side",
+      "Encore ships agents into private clouds",
+      "Tavus PAL Portal engages customers via voice",
+      "OpenAI’s Dotmail blurs human-AI communication"
+    ],
+    "ai-arxiv": [
+      "FM-Pochi-32B achieves IMO medal with full openness",
+      "Simplefold2 enables efficient biomolecular folding",
+      "SoPhy generates physically plausible video",
+      "PhysHow exposes AI's lack of causal understanding",
+      "Video and World Models Should Understand Time",
+      "Anytime-Valid LLM Evaluation with Cost-Aware Metrics"
+    ],
+    "ai-community": [
+      "Fine-tune must ship with exact system prompt",
+      "Too many tools break agent reliability",
+      "AI triage reduces SaaS feature delivery time",
+      "GPU utilization key for scalable inference",
+      "Prompt-model pairing critical for fine-tuning",
+      "Hidden failures plague even 'working' builds"
+    ]
+  }
+}
