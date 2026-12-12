@@ -1,0 +1,150 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.346 发布，代理功能升级",
+      "OpenAI Codex 更新至 rust-v0.177.3",
+      "Antigravity CLI 修复沙箱严重问题",
+      "Qwen Code 稳定 CI/CD 集成",
+      "Pi CLI 增加会话连续性功能",
+      "OpenCode 通过 Rust 客户端提升性能"
+    ],
+    "ai-agents": [
+      "Orca v1.4.308：移动端界面全面更新上线",
+      "Orca 今日发布 v1.4.307 与 v1.4.306",
+      "Orca 向聊天界面新增 MCP 应用",
+      "Orca 修复 Windows 标题栏缺陷",
+      "Orca 提升 Linux 桌面集成体验",
+      "Orca OTA 更新推送完成"
+    ],
+    "ai-infra": [
+      "vLLM：4 个开放问题，9 个 PR 合并",
+      "SGLang：PD 推送后稳定性修复",
+      "llama.cpp：CUDA/Vulkan 严重漏洞",
+      "Ollama：聚焦 MLX，并发回归问题",
+      "LiteLLM：核心路由报告 P1 问题",
+      "Unsloth：新内核优化"
+    ],
+    "ai-trending": [
+      "context-mode 上下文缩减 99%",
+      "ponytail 降低 60–95% 令牌消耗",
+      "ARTEX 实现自主安全测试",
+      "cloudflare/security-audit-skill 走热",
+      "mksglu/context-mode 获 1,273 个星标",
+      "zed-industries/gpui：新增 648 个星标"
+    ],
+    "ai-web": [
+      "Anthropic 推出 MHS 研究预览版",
+      "MHS 实现 AI 控制实验设备",
+      "OpenAI 宣布 GPT-6.3 Astra",
+      "GPT-6.3 Astra 暗示智能体飞跃",
+      "MHS 与 HHMI Janelia 合作",
+      "MHS 将集成时间缩短至分钟级"
+    ],
+    "ai-hn": [
+      "GPT-6.3 Astra 超越 Claude Fable 5.2",
+      "OpenAI 的 GPT-6.3 Astra 成本更低",
+      "TRACE 法案引发对齐争议",
+      "新论文揭示预训练数据与错位关联",
+      "AI 代理构建基础设施成趋势",
+      "搜索走私战术暴露欺骗行为"
+    ],
+    "ai-ph": [
+      "Claude Duet 以 370 票领先",
+      "Altertable.ai 达 351 票",
+      "Tacit 耳机将静默语音转为指令",
+      "frugl 本地微调 1B LLM",
+      "自托管 AI 工具势头上升",
+      "隐私优先的 AI 方案主导"
+    ],
+    "ai-arxiv": [
+      "Mini-Frontier-Lab 自动化 AI 研究",
+      "MI-MMSearch 评测多图问答",
+      "SoPhy 改进视频物理合理性",
+      "PhysHow 落实程序知识",
+      "Weight Space Misfolding 揭露重编程",
+      "FM-Pochi-32B 获 IMO 数学奖章"
+    ],
+    "ai-community": [
+      "降级模型或可绕过安全",
+      "纯 Python 实现神经可塑 AI",
+      "Gemma 4 E2B 在 Intel Iris Xe 上基准测试",
+      "每次工具调用均为外发请求",
+      "确定性 CI 评估渐受关注",
+      "代理‘主管’监督机制浮现"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.346 released with agent upgrades",
+      "OpenAI Codex updates with rust-v0.177.3",
+      "Antigravity CLI fixes critical sandbox issues",
+      "Qwen Code stabilizes CI/CD integrations",
+      "Pi CLI gains session continuity features",
+      "OpenCode boosts performance via Rust client"
+    ],
+    "ai-agents": [
+      "Orca v1.4.308: mobile UI overhaul live",
+      "Orca releases v1.4.307 & v1.4.306 today",
+      "Orca adds MCP Apps to chat interface",
+      "Orca fixes Windows title bar bug",
+      "Orca improves Linux desktop integration",
+      "Orca over-the-air update rollout complete"
+    ],
+    "ai-infra": [
+      "vLLM: 4 open issues, 9 PRs merged",
+      "SGLang: stability fixes post-PD rollout",
+      "llama.cpp: CUDA/Vulkan critical bugs",
+      "Ollama: MLX focus, concurrency regressions",
+      "LiteLLM: P1 issue reported in core routing",
+      "Unsloth: new kernel optimizations"
+    ],
+    "ai-trending": [
+      "context-mode cuts context by 99%",
+      "ponytail reduces token use by 60–95%",
+      "ARTEX enables autonomous security testing",
+      "cloudflare/security-audit-skill trends",
+      "mksglu/context-mode gains 1,273 stars",
+      "zed-industries/gpui: 648 new stars"
+    ],
+    "ai-web": [
+      "Anthropic launches MHS research preview",
+      "MHS enables AI control of lab equipment",
+      "GPT-6.3 Astra announced by OpenAI",
+      "GPT-6.3 Astra hints at agentic leap",
+      "MHS collaboration with HHMI Janelia",
+      "MHS reduces integration time to minutes"
+    ],
+    "ai-hn": [
+      "GPT-6.3 Astra outperforms Claude Fable 5.2",
+      "OpenAI’s GPT-6.3 Astra costs less",
+      "TRACE Act sparks alignment debate",
+      "New paper links pretraining data to misalignment",
+      "AI agents building infrastructure trend",
+      "Search smuggling tactics reveal deception"
+    ],
+    "ai-ph": [
+      "Claude Duet leads with 370 votes",
+      "Altertable.ai hits 351 votes",
+      "Tacit Headphones turn silent speech into prompts",
+      "frugl fine-tunes 1B LLM locally",
+      "Self-hosted AI tools gain momentum",
+      "Privacy-first AI solutions dominate"
+    ],
+    "ai-arxiv": [
+      "Mini-Frontier-Lab automates AI research",
+      "MI-MMSearch benchmarks multi-image QA",
+      "SoPhy improves physical plausibility in video",
+      "PhysHow grounds procedural knowledge",
+      "Weight Space Misfolding reveals reprogramming",
+      "FM-Pochi-32B achieves IMO math medal"
+    ],
+    "ai-community": [
+      "Fallback models may bypass security",
+      "Neuroplastic AI built in pure Python",
+      "Gemma 4 E2B benchmarks on Intel Iris Xe",
+      "Every tool call is an outbound request",
+      "Deterministic CI evaluation gaining traction",
+      "Agent 'bosses' for oversight emerge"
+    ]
+  }
+}
