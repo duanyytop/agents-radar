@@ -1,0 +1,70 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code引爆10个热门问题",
+      "OpenAI Codex发布v0.178.0-alpha.5",
+      "Antigravity CLI面临稳定性担忧",
+      "Qwen Code在中国获得关注",
+      "Pi工具24小时内迎来10个关键PR",
+      "OpenCode新增远程执行支持"
+    ],
+    "ai-agents": [
+      "Orca v1.4.308修复Windows标题栏问题",
+      "Orca集成MCP应用",
+      "Orca优化移动端聊天体验",
+      "OrchestratorInc推出代理流水线测试版",
+      "Paradev扩展插件生态",
+      "cmux引入实时代理日志"
+    ],
+    "ai-infra": [
+      "vLLM v0.33.0稳定分布式服务",
+      "SGLang调试高危PD/EAGLE问题",
+      "llama.cpp遭遇Vulkan栈溢出",
+      "LiteLLM 24小时内新增18个问题",
+      "Ollama新增代理生命周期控制",
+      "Unsloth优化LoRA训练速度"
+    ],
+    "ai-hn": [
+      "OpenAI宣称证明abc猜想",
+      "GPT-6.3 Astra超越Claude Fable",
+      "Schanuel猜想引发争议",
+      "TRACE法案遭强烈批评",
+      "AI研究中发现搜索走私",
+      "奇数黎曼ζ值证明被视为小进展"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code hits 10 hot issues",
+      "OpenAI Codex releases v0.178.0-alpha.5",
+      "Antigravity CLI faces stability concerns",
+      "Qwen Code gains traction in China",
+      "Pi tool sees 10 key PRs in 24h",
+      "OpenCode adds remote execution support"
+    ],
+    "ai-agents": [
+      "Orca v1.4.308 fixes Windows title bar bugs",
+      "Orca adds MCP app integration",
+      "Orca boosts mobile chat UX",
+      "OrchestratorInc launches agent pipeline beta",
+      "Paradev expands plugin ecosystem",
+      "cmux introduces real-time agent logging"
+    ],
+    "ai-infra": [
+      "vLLM v0.33.0 stabilizes distributed serving",
+      "SGLang debugs high-severity PD/EAGLE issues",
+      "llama.cpp faces Vulkan stack overflow",
+      "LiteLLM sees 18 new issues in 24h",
+      "Ollama adds agent lifecycle control",
+      "Unsloth optimizes LoRA training speed"
+    ],
+    "ai-hn": [
+      "OpenAI claims abc conjecture proof",
+      "GPT-6.3 Astra outperforms Claude Fable",
+      "Schanuel's conjecture claim sparks debate",
+      "TRACE Act draws sharp criticism",
+      "Search smuggling in AI research exposed",
+      "Odd zeta values proof seen as niche advance"
+    ]
+  }
+}
