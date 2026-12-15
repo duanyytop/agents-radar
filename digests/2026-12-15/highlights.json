@@ -1,0 +1,150 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.347 增加 Ctrl+X 快捷键覆盖",
+      "OpenAI Codex 推出测试版 Rust 更新",
+      "Antigravity CLI v1.5.31 新增 /usage 命令",
+      "免费层不稳定影响主流工具",
+      "混合工作流结合 Codex 与 Claude 受关注",
+      "账单不透明仍是系统性痛点"
+    ],
+    "ai-agents": [
+      "Orca v1.4.310 增加多窗口支持",
+      "Orca 新增 Telegram 机器人连接器",
+      "Orca 改进 macOS/Windows 账号切换",
+      "Orca Antigravity 登录简化认证",
+      "Orca 性能修复解决界面卡顿",
+      "Orca 版本无重大变更报告"
+    ],
+    "ai-infra": [
+      "vLLM 新增 3 个问题，合并 9 个 PR",
+      "SGLang 增加 5 个问题，合并 11 个 PR",
+      "llama.cpp 开发分支有破坏性变更",
+      "Ollama v0.40.23-rc0 发布补丁",
+      "LiteLLM 推出安全补丁 v1.113.5",
+      "Unsloth 尽管活跃但出现严重退化"
+    ],
+    "ai-trending": [
+      "Free-claude-code 因本地访问受青睐",
+      "Alishahryar1/free-claude-code 爆火",
+      "Graphify-Labs/graphify 提升 RAG 基础设施",
+      "Infiniflow/ragflow 成为顶级 RAG 工具",
+      "CopilotKit 聚焦生产级代理框架",
+      "affaan-m/ECC 关注内存与安全"
+    ],
+    "ai-web": [
+      "Anthropic 预览模型硬件标准",
+      "MHS 实现 AI 控制物理实验室",
+      "OpenAI 宣布 GPT-6.3 Astra",
+      "OpenAI 元数据暗示 Skydive 启动",
+      "Anthropic 研究院论文预测 RSI 增长",
+      "MHS 将硬件集成时间从月缩短至分钟"
+    ],
+    "ai-hn": [
+      "GPT-6.3 Astra 引发两极分化争论",
+      "AI 正式验证复杂数学证明",
+      "LLM 内存计算器获 95 点赞",
+      "AI 生成人文学内容引发担忧",
+      "英国强制要求 WhatsApp 与 AI 代理互操作",
+      "Google 暂停数据标注合作伙伴"
+    ],
+    "ai-ph": [
+      "SoftSync 在 Product Hunt 领先 AI CRM",
+      "Gemini Transcribe 推出实时语音转写",
+      "MedGemma 2 将医疗 AI 带入手机",
+      "Free AI Mastering：无需上传文件，全程私密",
+      "Kite 推出侧边栏优先的私密浏览",
+      "开源工具主导开发者关注"
+    ],
+    "ai-arxiv": [
+      "LLM 拒绝自身解释中的说法",
+      "COHPB 阻止幻觉传播",
+      "同一功能，不同编辑：规范不变编辑",
+      "新方法缓解联邦学习标签偏移",
+      "探索代理定向社交工程风险",
+      "硬件感知量化提升效率"
+    ],
+    "ai-community": [
+      "Gemma 4 E2B 在 8GB GPU 上解析图表",
+      "RAG 机器人拒绝 10/10 有效问题",
+      "AI 编写的测试通过但无法通过变异测试",
+      "浏览器翻译受人工引导影响",
+      "小模型接近 E4B 准确率",
+      "AI 在密码学中的伦理担忧加剧"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.347 adds Ctrl+X override",
+      "OpenAI Codex now has alpha Rust updates",
+      "Antigravity CLI v1.5.31 adds /usage command",
+      "Free-tier instability affects all major tools",
+      "Hybrid workflows combining Codex & Claude gain traction",
+      "Opaque billing remains a systemic pain point"
+    ],
+    "ai-agents": [
+      "Orca v1.4.310 adds multi-window support",
+      "New Telegram connector in Orca for bots",
+      "Orca improves account switching on macOS/Windows",
+      "Orca's Antigravity sign-in simplifies auth",
+      "Orca performance fixes address UI lag issues",
+      "Orca release has no breaking changes reported"
+    ],
+    "ai-infra": [
+      "vLLM sees 3 new issues, 9 PRs merged",
+      "SGLang up 5 issues, 11 PRs merged",
+      "llama.cpp dev branch has breaking changes",
+      "Ollama v0.40.23-rc0 released as patch",
+      "LiteLLM releases security patches v1.113.5",
+      "Unsloth shows critical regressions despite activity"
+    ],
+    "ai-trending": [
+      "Free-claude-code gains traction for local access",
+      "Alishahryar1/free-claude-code goes viral",
+      "Graphify-Labs/graphify boosts RAG infrastructure",
+      "Infiniflow/ragflow emerges as top RAG tool",
+      "CopilotKit targets production-grade agent frameworks",
+      "affaan-m/ECC focuses on memory and security"
+    ],
+    "ai-web": [
+      "Anthropic previews Model Hardware Standard",
+      "MHS enables AI control of physical labs",
+      "GPT-6.3 Astra announced by OpenAI",
+      "Skydive launch hinted at in OpenAI metadata",
+      "Anthropic Institute papers predict RSI growth",
+      "MHS reduces hardware integration from months to minutes"
+    ],
+    "ai-hn": [
+      "GPT-6.3 Astra sparks polarized debate",
+      "AI verifies complex math proof formally",
+      "LLM Memory Calculator gains 95 upvotes",
+      "AI-generated humanities content raises concerns",
+      "UK mandates WhatsApp interoperability with AI agents",
+      "Google suspends data labeling partner"
+    ],
+    "ai-ph": [
+      "SoftSync leads AI CRM on Product Hunt",
+      "Gemini Transcribe launches for real-time speech",
+      "MedGemma 2 brings medical AI to mobile devices",
+      "Free AI Mastering: no file uploads, fully private",
+      "Kite offers sidebar-first private browsing",
+      "Open-source tools dominate developer focus"
+    ],
+    "ai-arxiv": [
+      "LLMs reject claims in their own explanations",
+      "COHPB blocks hallucination propagation",
+      "Same Function, Different Edits: gauge-invariant editing",
+      "New methods mitigate label shift in federated learning",
+      "Agent-targeted social engineering risks explored",
+      "Hardware-aware quantization boosts efficiency"
+    ],
+    "ai-community": [
+      "Gemma 4 E2B reads diagrams on 8GB GPU",
+      "RAG bot rejected 10/10 valid questions",
+      "AI-written tests pass but fail mutation tests",
+      "Browser translator shaped by human guidance",
+      "Small models achieve near-E4B accuracy",
+      "Ethical concerns grow over AI in cryptography"
+    ]
+  }
+}
