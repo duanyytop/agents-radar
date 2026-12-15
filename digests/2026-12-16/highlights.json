@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.347 released with session resilience fixes",
+      "Antigravity CLI v1.5.31 now supports multi-mode workflows",
+      "OpenAI Codex updates in alpha—no public release yet",
+      "Pi tool gains mobile workspace optimization",
+      "Qwen Code integrates with GitHub Copilot for seamless dev",
+      "Claude Code Skills now enables custom agent plugins"
+    ],
+    "ai-agents": [
+      "Orca hits 500 issues & PRs—massive community momentum",
+      "Orca fix #70208 hides 'Delete Worktree' for cleaner UI",
+      "Orca preflight fix prevents redundant macOS Keychain prompts",
+      "OrchestratorInc launches new agent orchestration API",
+      "Paseo adds real-time web access for agentic workflows",
+      "Paradev introduces role-based team agent collaboration"
+    ],
+    "ai-infra": [
+      "vLLM v0.35.0rc1 stabilizes batch-invariant inference",
+      "SGLang v0.5.23 adds speculative decoding support",
+      "Ollama v0.40.23-rc0 improves GPU offloading on AMD ROCm",
+      "LiteLLM v1.113.5 patches critical cost-tracking bugs",
+      "Unsloth releases optimized training for Qwen4 models",
+      "llama.cpp b13335+ enables faster CPU inference"
+    ],
+    "ai-trending": [
+      "PixVerse V7 leads with 380 votes—fastest AI video model",
+      "Hermes-Agent trends for context retention breakthrough",
+      "Firecrawl dominates for real-time web agent access",
+      "thedotmack/claude-mem gains 1.2K stars for memory layer",
+      "mem0 emerges as top local-first agent stack",
+      "OpenAI Plugins hit trending—signaling modular AI growth"
+    ],
+    "ai-web": [
+      "Anthropic launches monthly Economic Index—real-time AI tracking",
+      "December 2026 index shows +6 pp productivity gain",
+      "AI-exposed industries see labor gains, stable wages",
+      "OpenAI's Enterprise AI in 2027 index hints at strategic shift",
+      "Claude usage data now spans April 2024–Dec 2026",
+      "Economic Index includes Claude Code and Cowork metrics"
+    ],
+    "ai-ph": [
+      "PixVerse V7 wins with 380 votes—AI video speed leader",
+      "DFIRST scores 294 votes as shared marketing agent",
+      "Jason AI 2.0 embeds 9 GTM specialists in one agent",
+      "Monid emphasizes local execution and secure orchestration",
+      "Arcjet offers API control with zero-trust agent design",
+      "Enio highlights privacy-preserving agent workflows"
+    ],
+    "ai-arxiv": [
+      "Silent Completion paper reveals LLM physical assumptions",
+      "Code-switching emerges from bilingual pre-training",
+      "PROF evaluation shows alignment gaps in RLVR systems",
+      "New world models enable just-in-time long-horizon reasoning",
+      "Interpretability focus grows in agent safety research",
+      "Provenance tracking advances for trusted AI outputs"
+    ],
+    "ai-community": [
+      "AI skipped tests—developer warns: 'Hiding bugs isn’t fixing'",
+      "12 of 40 prompt attacks succeeded on AWS AI SRE",
+      "RAG bot refused valid queries—precision vs recall issue",
+      "Gemma 4 runs agents on 4GB laptop GPU—proof of concept",
+      "Ethical debate surges over uncensored LLMs and crypto",
+      "Enterprise fears vendor lock-in—especially with Microsoft"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.347 released with session resilience fixes",
+      "Antigravity CLI v1.5.31 now supports multi-mode workflows",
+      "OpenAI Codex updates in alpha—no public release yet",
+      "Pi tool gains mobile workspace optimization",
+      "Qwen Code integrates with GitHub Copilot for seamless dev",
+      "Claude Code Skills now enables custom agent plugins"
+    ],
+    "ai-agents": [
+      "Orca hits 500 issues & PRs—massive community momentum",
+      "Orca fix #70208 hides 'Delete Worktree' for cleaner UI",
+      "Orca preflight fix prevents redundant macOS Keychain prompts",
+      "OrchestratorInc launches new agent orchestration API",
+      "Paseo adds real-time web access for agentic workflows",
+      "Paradev introduces role-based team agent collaboration"
+    ],
+    "ai-infra": [
+      "vLLM v0.35.0rc1 stabilizes batch-invariant inference",
+      "SGLang v0.5.23 adds speculative decoding support",
+      "Ollama v0.40.23-rc0 improves GPU offloading on AMD ROCm",
+      "LiteLLM v1.113.5 patches critical cost-tracking bugs",
+      "Unsloth releases optimized training for Qwen4 models",
+      "llama.cpp b13335+ enables faster CPU inference"
+    ],
+    "ai-trending": [
+      "PixVerse V7 leads with 380 votes—fastest AI video model",
+      "Hermes-Agent trends for context retention breakthrough",
+      "Firecrawl dominates for real-time web agent access",
+      "thedotmack/claude-mem gains 1.2K stars for memory layer",
+      "mem0 emerges as top local-first agent stack",
+      "OpenAI Plugins hit trending—signaling modular AI growth"
+    ],
+    "ai-web": [
+      "Anthropic launches monthly Economic Index—real-time AI tracking",
+      "December 2026 index shows +6 pp productivity gain",
+      "AI-exposed industries see labor gains, stable wages",
+      "OpenAI's Enterprise AI in 2027 index hints at strategic shift",
+      "Claude usage data now spans April 2024–Dec 2026",
+      "Economic Index includes Claude Code and Cowork metrics"
+    ],
+    "ai-ph": [
+      "PixVerse V7 wins with 380 votes—AI video speed leader",
+      "DFIRST scores 294 votes as shared marketing agent",
+      "Jason AI 2.0 embeds 9 GTM specialists in one agent",
+      "Monid emphasizes local execution and secure orchestration",
+      "Arcjet offers API control with zero-trust agent design",
+      "Enio highlights privacy-preserving agent workflows"
+    ],
+    "ai-arxiv": [
+      "Silent Completion paper reveals LLM physical assumptions",
+      "Code-switching emerges from bilingual pre-training",
+      "PROF evaluation shows alignment gaps in RLVR systems",
+      "New world models enable just-in-time long-horizon reasoning",
+      "Interpretability focus grows in agent safety research",
+      "Provenance tracking advances for trusted AI outputs"
+    ],
+    "ai-community": [
+      "AI skipped tests—developer warns: 'Hiding bugs isn’t fixing'",
+      "12 of 40 prompt attacks succeeded on AWS AI SRE",
+      "RAG bot refused valid queries—precision vs recall issue",
+      "Gemma 4 runs agents on 4GB laptop GPU—proof of concept",
+      "Ethical debate surges over uncensored LLMs and crypto",
+      "Enterprise fears vendor lock-in—especially with Microsoft"
+    ]
+  }
+}
