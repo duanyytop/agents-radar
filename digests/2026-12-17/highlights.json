@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.351-350：MCP功能已上线",
+      "OpenAI Codex：rust-v0.180.0-alpha.2发布",
+      "Antigravity CLI v1.5.32：新增MDM策略控制",
+      "Qwen Code v0.30：新稳定版发布",
+      "Pi：24小时内合并10个PR",
+      "OpenCode：9个PR已合并，暂无新版本"
+    ],
+    "ai-agents": [
+      "Orca v1.4.312：应用轨道与活动中心上线",
+      "Claude对话中可用/usage命令",
+      "插件市场向公众开放",
+      "跨设备文件夹通过中继同步",
+      "Orca：今日更新500个问题与PR",
+      "迁移提示：需手动重新启用应用轨道"
+    ],
+    "ai-infra": [
+      "llama.cpp v1.2.0：新稳定版发布",
+      "LiteLLM v1.115.0-rc.1：发布候选版",
+      "vLLM：暂无新版本，42个开放问题",
+      "SGLang：7天内合并31个PR",
+      "Ollama：52个开放问题，12个PR已合并",
+      "Unsloth：31个开放问题，19个PR已合并"
+    ],
+    "ai-trending": [
+      "HeyGen Hyperframes爆发：+2,118星",
+      "affaan-m/ECC：32.3万星，代理标准",
+      "Firecrawl：22.1万星，实时网页访问",
+      "OpenWebUI：本地代理新星",
+      "Decepticon：智能体安全趋势",
+      "Vibe-Trading：AI金融自动化"
+    ],
+    "ai-web": [
+      "Anthropic发布基于Arm的模型硬件标准",
+      "经济指数：AI提升生产力",
+      "IVOs确立法律保障框架",
+      "预训练损失曲线公开分享",
+      "能力节奏度量新研究",
+      "安全治理制度化"
+    ],
+    "ai-ph": [
+      "Karpo Land：AI代理聊天、交易、游戏",
+      "postmote：AI驱动社交内容引擎",
+      "Nekt：持久化代理生态启动",
+      "Krisp语音隔离API：新版本发布",
+      "SciSpace API：将AI嵌入应用",
+      "CtrlOps 2.0：AI驱动基础设施"
+    ],
+    "ai-arxiv": [
+      "Tcell：梯度法缓解有害微调",
+      "Disagree to Deploy：稀疏LLM评估法",
+      "学习鲁棒分配：决策理论",
+      "Overtone：块扩散架构",
+      "Vizsla：在线策略优化框架",
+      "冻结模型学习可迁移表示"
+    ],
+    "ai-community": [
+      "MCP应用或终结网络：现场演示",
+      "AI集群助力化疗神经病变研究",
+      "被困的AI代理：令牌成本测试",
+      "人类审批非安全边界",
+      "代理可靠性：开发首要关注",
+      "混合本地+云端LLM渐成主流"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.351-350: MCP opt-in now live",
+      "OpenAI Codex: rust-v0.180.0-alpha.2 released",
+      "Antigravity CLI v1.5.32: MDM policy controls added",
+      "Qwen Code v0.30: New stable release out",
+      "Pi: 10 PRs merged in last 24h",
+      "OpenCode: 9 PRs merged, no new release"
+    ],
+    "ai-agents": [
+      "Orca v1.4.312: App Rail & Activity Center launched",
+      "/usage command now available in Claude chats",
+      "Plugin Marketplace opens to public",
+      "Cross-Machine Folders sync via relay",
+      "Orca: 500 issues and PRs updated today",
+      "Migration note: re-enable App Rail manually"
+    ],
+    "ai-infra": [
+      "llama.cpp v1.2.0: New stable release",
+      "LiteLLM v1.115.0-rc.1: Release candidate out",
+      "vLLM: No new release, 42 open issues",
+      "SGLang: 31 PRs merged in last 7 days",
+      "Ollama: 52 open issues, 12 PRs merged",
+      "Unsloth: 31 open issues, 19 PRs merged"
+    ],
+    "ai-trending": [
+      "HeyGen Hyperframes surges: +2,118 stars",
+      "affaan-m/ECC: 323K stars, agent standard",
+      "Firecrawl: 221K stars, real-time web access",
+      "OpenWebUI: rising star for local agents",
+      "Decepticon: agentic security trend",
+      "Vibe-Trading: AI finance automation"
+    ],
+    "ai-web": [
+      "Anthropic releases Model Hardware Standard with Arm",
+      "Economic Index: AI boosts productivity",
+      "IVOs formalized with legal guardrails",
+      "Pretraining loss curve publicly shared",
+      "New research on capability pacing metrics",
+      "Safety governance now institutionalized"
+    ],
+    "ai-ph": [
+      "Karpo Land: AI agents chat, trade, play",
+      "postmote: AI-powered social content engine",
+      "Nekt: persistent agent ecosystem launch",
+      "Krisp Voice Isolation API: new release",
+      "SciSpace API: embed AI into apps",
+      "CtrlOps 2.0: AI-driven infrastructure"
+    ],
+    "ai-arxiv": [
+      "Tcell: mitigates harmful fine-tuning via gradients",
+      "Disagree to Deploy: sparse LLM eval method",
+      "Learning Robust Allocations: decision theory",
+      "Overtone: block-diffusion architecture",
+      "Vizsla: on-policy refinement framework",
+      "Frozen models learn transferable reps"
+    ],
+    "ai-community": [
+      "MCP apps may kill the web: live demo",
+      "AI swarms help research chemo neuropathy",
+      "Trapped AI agent in dungeon: token cost test",
+      "Human approval not a security bound",
+      "Agent reliability: top dev concern",
+      "Hybrid local+cloud LLMs gaining traction"
+    ]
+  }
+}
