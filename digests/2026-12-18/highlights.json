@@ -1,0 +1,118 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.352 发布稳定性修复版",
+      "OpenAI Codex v0.180.0-alpha.3 进入测试阶段",
+      "Antigravity CLI 添加实时协作功能",
+      "Qwen Code 增加多语言支持",
+      "Pi CLI 引入本地优先模式",
+      "Claude Code Skills 支持自定义工具"
+    ],
+    "ai-agents": [
+      "Orca v1.4.313 适配 Telegram 原生文件共享",
+      "每终端账户切换功能已在 Orca 上线",
+      "Orca 通过轻量级守护进程提升性能",
+      "Paseo 实现团队代理实时同步",
+      "Maestro 推出跨代理工作流编辑器",
+      "Zeron 引入自愈代理节点"
+    ],
+    "ai-infra": [
+      "vLLM 近7天合并28个PR",
+      "SGLang 优化边缘设备KV缓存",
+      "Ollama v0.40.24-rc1 开放测试",
+      "Unsloth v0.1.936-beta 提升量化效果",
+      "LiteLLM 新增API路由层",
+      "llama.cpp 现支持128K上下文"
+    ],
+    "ai-trending": [
+      "Hermes-Agent GitHub星标破1万",
+      "Graphify-Labs 推出本地RAG系统",
+      "Codewhale HQ：轻量级AI代理",
+      "Minimind：2小时内训练LLM",
+      "Agent-Reach 支持网页浏览代理",
+      "Caveman：极简CLI任务代理"
+    ],
+    "ai-hn": [
+      "Mistral 5 Nano和Flash：面向边缘的模型",
+      "Gemini Live Duplex 1 展现自主聊天能力",
+      "Meta Muse Ember 1.1 优化音频控制",
+      "辩论：AI能否替代人类工作？",
+      "批评：Anthropic学术透明度不足",
+      "SDK臃肿与提示注入风险被提出"
+    ],
+    "ai-arxiv": [
+      "LLMs 模拟人脑激活模式",
+      "ViOMuRe：首个越南语引用基准",
+      "SPAL-EU 测试多语言安全对齐",
+      "具身代理通过记忆学习",
+      "机器人中的延迟绑定操作",
+      "几何约束提升3D对齐效果"
+    ],
+    "ai-community": [
+      "本地AI机器人存在幻觉风险",
+      "RAG可靠性仍是主要痛点",
+      "Perplexity Hydra 1 Flash 受欢迎",
+      "自托管AI被视为节省成本",
+      "视频编辑新API涌现",
+      "现场工程师本地运行AI代理"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.352 released with stability fixes",
+      "OpenAI Codex v0.180.0-alpha.3 now in testing",
+      "Antigravity CLI adds real-time collaboration",
+      "Qwen Code gains multi-language support",
+      "Pi CLI introduces local-first mode",
+      "Claude Code Skills enables custom tooling"
+    ],
+    "ai-agents": [
+      "Orca v1.4.313 ships native file sharing for Telegram",
+      "Per-terminal account switching now live in Orca",
+      "Orca boosts performance with lighter daemon",
+      "Paseo adds real-time team agent sync",
+      "Maestro launches cross-agent workflow editor",
+      "Zeron introduces self-healing agent nodes"
+    ],
+    "ai-infra": [
+      "vLLM sees 28 PRs merged in last 7 days",
+      "SGLang optimizes KV cache for edge devices",
+      "Ollama v0.40.24-rc1 out for testing",
+      "Unsloth v0.1.936-beta improves quantization",
+      "LiteLLM gains new API routing layer",
+      "llama.cpp now supports 128K context"
+    ],
+    "ai-trending": [
+      "Hermes-Agent hits 10K stars on GitHub",
+      "Graphify-Labs launches local RAG system",
+      "Codewhale HQ: lightweight AI agent",
+      "Minimind: train LLM in under 2 hours",
+      "Agent-Reach enables web browsing agents",
+      "Caveman: minimal agent for CLI tasks"
+    ],
+    "ai-hn": [
+      "Mistral 5 Nano and Flash: edge-ready model",
+      "Gemini Live Duplex 1 shows autonomous chat",
+      "Meta's Muse Ember 1.1 improves audio control",
+      "Debate: Can AI replace human jobs?",
+      "Criticism: Anthropic's academic transparency",
+      "SDK bloat and prompt injection risks raised"
+    ],
+    "ai-arxiv": [
+      "LLMs mirror human brain activation patterns",
+      "ViOMuRe: first Vietnamese citation benchmark",
+      "SPAL-EU tests multilingual safety alignment",
+      "Embodied agents learn through memory",
+      "Late-bound manipulation in robotics",
+      "Geometric constraints improve 3D alignment"
+    ],
+    "ai-community": [
+      "Local AI bots face hallucination risks",
+      "RAG reliability remains a top pain point",
+      "Perplexity Hydra 1 Flash gains traction",
+      "Self-hosted AI seen as cost-saving",
+      "New APIs emerge for video editing",
+      "Field engineers run AI bots locally"
+    ]
+  }
+}
