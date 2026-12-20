@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code 324个未解决问题停滞",
+      "OpenCode发布v2.6.5修复重大体验问题",
+      "Antigravity CLI 24小时内新增10个PR",
+      "Qwen Code展现强劲社区势头",
+      "Pi工具新增移动端支持与功能",
+      "Claude Code Skills支持代理工作流"
+    ],
+    "ai-agents": [
+      "Orca v1.4.315上线机器人文件夹与视频笔记",
+      "Orca移动应用按用户自定义文件夹分组机器人",
+      "Orca更新提升批量消息发送效率",
+      "Orca新增代理视频笔记集成",
+      "Orca移动更新优化机器人组织",
+      "Orca新版本增强会话管理"
+    ],
+    "ai-infra": [
+      "vLLM v0.36.0rc1修复KV卸载与ROCm问题",
+      "SGLang虽有8个PR仍遇CI不稳定",
+      "llama.cpp构建中回归问题增多",
+      "Ollama修复Windows/AMD稳定性问题",
+      "LiteLLM存在107个开放问题且快速增加",
+      "Unsloth通过新内核优化推理"
+    ],
+    "ai-trending": [
+      "Google GNM Head推出参数化虚拟形象",
+      "Firecrawl以AI精度爬取网络",
+      "Fastrepl/anarlog助力本地隐私工具",
+      "Graphify-Labs实现实时图AI",
+      "GNM Head树立数字人新标准",
+      "DS4引擎提升设备端LLM性能"
+    ],
+    "ai-web": [
+      "Anthropic禁止Opus预训练研究",
+      "Claude防护机制扩展防止自我进化",
+      "俄罗斯人员暴露于AI招聘骗局",
+      "FlashProve系统获现实效率提升",
+      "OpenAI暗示即将重大产品发布",
+      "Claude助力科学发现突破"
+    ],
+    "ai-hn": [
+      "Muse Glimmer 1.5引发实用性争议",
+      "Gemini Helium聚焦边缘部署效率",
+      "MITNC-1.0许可禁止使用Anthropic模型",
+      "Hacker News热议Claude许可问题",
+      "AI基准测试遭批评操纵风险",
+      "用户要求评估实践透明化"
+    ],
+    "ai-ph": [
+      "Agentcall以402票领先PH",
+      "Agentcall支持多语言会议代理",
+      "Revolte 2.0自动化软件开发",
+      "B8Grid实现协作代理编排",
+      "Inflow AI嵌入实时用户界面",
+      "Hintora将环境智能带入屏幕"
+    ],
+    "ai-community": [
+      "AI必须说明为何拒绝客户",
+      "QLoRA在8GB GPU运行Gemma 4 E2B",
+      "沉默代理故障逃避传统日志",
+      "可解释性对AI信任与合规至关重要",
+      "低资源硬件高效推理",
+      "内存持久性提升代理可靠性"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code stagnates with 324 open issues",
+      "OpenCode releases v2.6.5 with major UX fixes",
+      "Antigravity CLI gains 10 PRs in 24h",
+      "Qwen Code shows strong community momentum",
+      "Pi tool adds mobile support and new features",
+      "Claude Code Skills now supports agent workflows"
+    ],
+    "ai-agents": [
+      "Orca v1.4.315 launches bot folders & video notes",
+      "Orca mobile app now groups bots by user-defined folders",
+      "Orca updates boost batch message sending",
+      "Orca adds video note integration for agents",
+      "Orca mobile update improves bot organization",
+      "Orca’s new release enhances session management"
+    ],
+    "ai-infra": [
+      "vLLM v0.36.0rc1 fixes KV offload & ROCm",
+      "SGLang faces CI flakiness despite 8 PRs",
+      "llama.cpp sees high regression count in builds",
+      "Ollama patches Windows/AMD stability issues",
+      "LiteLLM sees 107 open issues, growing fast",
+      "Unsloth optimizes inference with new kernels"
+    ],
+    "ai-trending": [
+      "Google GNM Head launches for parametric avatars",
+      "Firecrawl crawls the web with AI precision",
+      "Fastrepl/anarlog boosts local privacy tools",
+      "Graphify-Labs enables real-time graph AI",
+      "GNM Head sets new standard for digital humans",
+      "DS4 engine powers on-device LLM performance"
+    ],
+    "ai-web": [
+      "Anthropic blocks pretraining research on Opus",
+      "Claude safeguards expand to prevent self-improvement",
+      "Russian actors exposed in AI recruitment scam",
+      "FlashProve system gets real-world efficiency boost",
+      "OpenAI hints at major product launch soon",
+      "Claude used for scientific discovery breakthroughs"
+    ],
+    "ai-hn": [
+      "Muse Glimmer 1.5 sparks debate on practicality",
+      "Gemini Helium targets edge deployment efficiency",
+      "MITNC-1.0 license bans Anthropic model use",
+      "Hacker News erupts over Claude licensing",
+      "AI benchmarks criticized for manipulation risks",
+      "Users demand transparency in evaluation practices"
+    ],
+    "ai-ph": [
+      "Agentcall leads PH with 402 votes",
+      "Agentcall enables multilingual meeting agents",
+      "Revolte 2.0 automates software development",
+      "B8Grid enables collaborative agent orchestration",
+      "Inflow AI embeds AI into live user interfaces",
+      "Hintora brings ambient intelligence to screens"
+    ],
+    "ai-community": [
+      "AI must prove why it declined a customer",
+      "QLoRA runs Gemma 4 E2B on 8GB GPU",
+      "Silent agent failures evade traditional logs",
+      "Explainability critical for AI trust & compliance",
+      "Efficient inference on low-resource hardware",
+      "Memory persistence boosts agent reliability"
+    ]
+  }
+}
