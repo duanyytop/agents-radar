@@ -1,0 +1,150 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.355 修复关键漏洞",
+      "OpenAI Codex 发布 v0.180.0-alpha",
+      "Antigravity CLI v1.5.27 正式发布",
+      "Qwen Code 新增多平台支持",
+      "Pi CLI 优先保障隐私与可审计性",
+      "Claude Code Skills 现支持代理"
+    ],
+    "ai-agents": [
+      "Orca v1.4.318 优化移动端体验",
+      "配额重置后消息排队处理",
+      "修复调试器崩溃与SSH绑定问题",
+      "Orca 支持代理编排",
+      "移动端中继稳定性提升",
+      "v1.4.318 无破坏性变更"
+    ],
+    "ai-infra": [
+      "vLLM：1,874 个问题，2,145 个PR合并",
+      "SGLang v1.0.1 发布：里程碑",
+      "llama.cpp 活跃，1,291 个问题",
+      "Ollama 活动下降",
+      "LiteLLM 存在严重漏洞",
+      "Unsloth 专注性能优化"
+    ],
+    "ai-trending": [
+      "ECC：326K 星标，顶级代理框架",
+      "anarlog：1,957 星标，本地便签",
+      "rune：Rust UI 框架，支持GPU",
+      "knolo-core：可验证知识流",
+      "Graphify：确定性代理共享",
+      "VoiceStudio：语音克隆新进展"
+    ],
+    "ai-web": [
+      "Anthropic 推出14天AI自我改进暂停实验",
+      "Claude宪法v2 更新",
+      "GPT-Ada 助力物理学家破解旧难题",
+      "OpenAI 更新：无新内容",
+      "Anthropic 强调安全治理",
+      "OpenAI 暗示重大新品发布"
+    ],
+    "ai-hn": [
+      "Opus 5.6 和 Sonnet 5.6 上线",
+      "Kimi K3.2 Flash 面向实时应用",
+      "GPT-Ada 解决数十年物理难题",
+      "社区热议AI对齐极限",
+      "企业影响担忧加剧",
+      "对大厂AI信任度下降"
+    ],
+    "ai-ph": [
+      "ZizkaDB：开源合规数据库",
+      "Morgen MCP 通过Claude规划日程",
+      "Fish Audio Realtime1-Mini：77ms 响应",
+      "Perch、Helmo、NotchOne：Mac AI 工具",
+      "PH上代理势头上升",
+      "本地执行趋势持续"
+    ],
+    "ai-arxiv": [
+      "Hidden Positives论文揭示基准缺陷",
+      "引入推理多样性度量",
+      "PAVER实现多模型共识",
+      "POISE建模潜在影响",
+      "提出分层风险控制",
+      "FisherQuant优化量化"
+    ],
+    "ai-community": [
+      "代理运行3小时却遗忘提交哈希",
+      "代码生成存在幻觉风险",
+      "持久记忆提升可访问性",
+      "使用llama.cpp调优性能",
+      "为何精致输出具有误导性",
+      "生产环境AI信任受质疑"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.355 fixes critical bugs",
+      "OpenAI Codex hits v0.180.0-alpha",
+      "Antigravity CLI v1.5.27 released",
+      "Qwen Code gains multi-platform support",
+      "Pi CLI prioritizes privacy & auditability",
+      "Claude Code Skills now supports agents"
+    ],
+    "ai-agents": [
+      "Orca v1.4.318 boosts mobile UX",
+      "Queued bot messages on quota reset",
+      "Fixes for debugger crash & SSH pinning",
+      "Orca now handles agent orchestration",
+      "Mobile relay resilience improved",
+      "No breaking changes in v1.4.318"
+    ],
+    "ai-infra": [
+      "vLLM: 1,874 issues, 2,145 PRs merged",
+      "SGLang v1.0.1 released: milestone",
+      "llama.cpp active with 1,291 issues",
+      "Ollama regressed: activity down",
+      "LiteLLM has critical bugs",
+      "Unsloth optimizing for speed"
+    ],
+    "ai-trending": [
+      "ECC: 326K stars, top agent harness",
+      "anarlog: 1,957 stars, local notepad",
+      "rune: Rust UI framework, GPU-ready",
+      "knolo-core: verifiable knowledge flow",
+      "Graphify: deterministic agent sharing",
+      "VoiceStudio: voice cloning advances"
+    ],
+    "ai-web": [
+      "Anthropic pilots 14-day AI self-improvement pause",
+      "Claude’s Constitution v2 updated",
+      "GPT-Ada aids physicists on old problems",
+      "OpenAI updates: no new content",
+      "Anthropic emphasizes safety governance",
+      "OpenAI hints at major upcoming launch"
+    ],
+    "ai-hn": [
+      "Opus 5.6 and Sonnet 5.6 launched",
+      "Kimi K3.2 Flash targets real-time use",
+      "GPT-Ada solves decades-old physics puzzles",
+      "Community debates AI alignment limits",
+      "Concerns over corporate influence grow",
+      "Trust in large AI firms declines"
+    ],
+    "ai-ph": [
+      "ZizkaDB: open-source compliance DB",
+      "Morgen MCP plans days via Claude",
+      "Fish Audio Realtime1-Mini: 77ms response",
+      "Perch, Helmo, NotchOne: Mac AI tools",
+      "AI agents gain momentum on PH",
+      "Local execution trend continues"
+    ],
+    "ai-arxiv": [
+      "Hidden Positives paper exposes benchmark flaw",
+      "Reasoning diversity metrics introduced",
+      "PAVER enables multi-LLM consensus",
+      "POISE models latent influence",
+      "Score-stratified risk control proposed",
+      "FisherQuant improves quantization"
+    ],
+    "ai-community": [
+      "Agent ran 3 hours, forgot commit hash",
+      "Hallucination risks in code generation",
+      "Persistent memory aids accessibility",
+      "Performance tuning with llama.cpp",
+      "Why polished outputs mislead",
+      "AI trust in production questioned"
+    ]
+  }
+}
