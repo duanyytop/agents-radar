@@ -1,0 +1,150 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.356：语音与多模态体验",
+      "OpenAI Codex：rust-v0.180.0 发布",
+      "Antigravity CLI：远程容错优化",
+      "OpenCode：性能与可审计性",
+      "Pi：跨平台人体工学优化",
+      "Qwen Code：企业级安全强化"
+    ],
+    "ai-agents": [
+      "Orca v1.4.319：代理自动更新实时生效",
+      "Orca android-v0.0.82：统一机器人文件夹",
+      "Orca：实验性线程对话",
+      "Orca：活动标签与‘为你推荐’任务",
+      "Orca：24小时内处理500个问题与PR",
+      "Orca：移动端与桌面端功能对齐"
+    ],
+    "ai-infra": [
+      "SGLang v1.0.1：稳定版发布",
+      "LiteLLM v1.115.0：修复更新",
+      "vLLM：1,247个开放问题",
+      "SGLang以12个合并PR领先",
+      "llama.cpp：1,302个开放问题",
+      "Ollama：1,458个开放问题"
+    ],
+    "ai-trending": [
+      "NVIDIA/NOCA：今日新增2,518颗星",
+      "openhackai/OpenHack：渗透测试首选工具",
+      "garak：LLM漏洞扫描器",
+      "infiniflow/ragflow：RAG基础设施",
+      "thedotmack/claude-mem：持久化上下文",
+      "fastrepl/anarlog：基于Rust的日志系统"
+    ],
+    "ai-web": [
+      "Anthropic：AI协同设计物理实验",
+      "FlashProve：密码学模型证明",
+      "OSS Scanner：大规模真实补丁实践",
+      "OpenAI：加拿大办公室开业",
+      "安全案例更新：透明但活跃",
+      "Anthropic研究：暗物质辅助"
+    ],
+    "ai-hn": [
+      "Mistral Max-tier：全民前沿AI",
+      "Dory2.0 4B：自学习循环模型",
+      "Claude Opus 5.6：隐私争议",
+      "AI治理质疑：病毒式传播帖子",
+      "Cloudflare：数据政策修订",
+      "Nvidia Nemotron：新型训练机制"
+    ],
+    "ai-ph": [
+      "Raycast Agents：整合Claude与Codex",
+      "Koji：模拟100名客户",
+      "Tembo Bots：开发者工作流协作者",
+      "AgentWeb：代理协作工具",
+      "Lake Browser：本地化隐私保护",
+      "Foremerge：安全的代理协作"
+    ],
+    "ai-arxiv": [
+      "LEAH：代理自修其框架",
+      "贝叶斯排名：实时排行榜",
+      "MedPreceptor：医疗决策基准",
+      "SpeechDecisionBench：语音评估",
+      "多代理推理：新兴焦点",
+      "高效推理：硬件感知设计"
+    ],
+    "ai-community": [
+      "ReptClip：浏览器扩展已上线",
+      "AI六次误删AWS生产环境：警示案例",
+      "AI助力个人开发者，减缓团队效率",
+      "Sentry揭示代理行为漂移",
+      "Devin：移动端发布扩大访问",
+      "ReptClip：无需再用Ctrl+C/V"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.356: voice & multimodal UX",
+      "OpenAI Codex: rust-v0.180.0 release",
+      "Antigravity CLI: remote resilience focus",
+      "OpenCode: performance & auditability",
+      "Pi: ergonomic polish across platforms",
+      "Qwen Code: enterprise security hardening"
+    ],
+    "ai-agents": [
+      "Orca v1.4.319: agent auto-updates live",
+      "Orca android-v0.0.82: unified bot folders",
+      "Orca: experimental threaded conversations",
+      "Orca: Activity tab & 'For You' tasks",
+      "Orca: 500 issues, 500 PRs in 24h",
+      "Orca: mobile parity with desktop"
+    ],
+    "ai-infra": [
+      "SGLang v1.0.1: stable release",
+      "LiteLLM v1.115.0: patched update",
+      "vLLM: 1,247 open issues",
+      "SGLang leads with 12 PRs merged",
+      "llama.cpp: 1,302 open issues",
+      "Ollama: 1,458 open issues"
+    ],
+    "ai-trending": [
+      "NVIDIA/NOCA: +2,518 stars today",
+      "openhackai/OpenHack: #1 pentest harness",
+      "garak: LLM vulnerability scanner",
+      "infiniflow/ragflow: RAG infrastructure",
+      "thedotmack/claude-mem: persistent context",
+      "fastrepl/anarlog: Rust-based logging"
+    ],
+    "ai-web": [
+      "Anthropic: AI co-designs physics experiments",
+      "FlashProve: cryptographic model proofs",
+      "OSS Scanner: real-world patching at scale",
+      "OpenAI: Canada office opening",
+      "Safety case updates: opaque but active",
+      "Anthropic research: dark matter help"
+    ],
+    "ai-hn": [
+      "Mistral Max-tier: frontier AI for all",
+      "Dory2.0 4B: self-teaching looped model",
+      "Claude Opus 5.6: privacy backlash",
+      "AI governance skepticism: viral post",
+      "Cloudflare: revised data policy",
+      "Nvidia Nemotron: new training dynamics"
+    ],
+    "ai-ph": [
+      "Raycast Agents: unify Claude & Codex",
+      "Koji: simulate 100 customers",
+      "Tembo Bots: developer workflow copilot",
+      "AgentWeb: agent coordination tool",
+      "Lake Browser: on-device privacy",
+      "Foremerge: safe agent collaboration"
+    ],
+    "ai-arxiv": [
+      "LEAH: agents revise their own harness",
+      "Bayesian ranking: live leaderboards",
+      "MedPreceptor: medical decision benchmark",
+      "SpeechDecisionBench: speech evaluation",
+      "Multi-agent reasoning: emerging focus",
+      "Efficient inference: hardware-aware design"
+    ],
+    "ai-community": [
+      "ReptClip: browser extension now live",
+      "AI deleted AWS prod 6 times: cautionary",
+      "AI boosts solo devs, slows teams",
+      "Sentry reveals agent behavior drift",
+      "Devin: mobile launch expands access",
+      "ReptClip: no more Ctrl+C/V needed"
+    ]
+  }
+}
