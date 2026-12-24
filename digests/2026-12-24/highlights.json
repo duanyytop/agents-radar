@@ -1,0 +1,150 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v1.4.321 新增可拖拽终端",
+      "Antigravity CLI v1.6.3 今日发布",
+      "OpenAI Codex 现已支持 rust-v0.181.0 alpha",
+      "Pi 工具 24 小时新增 10 个 PR",
+      "Qwen Code 现支持代理技能",
+      "OpenCode 发布 cli-rs-v0.1.0-preview"
+    ],
+    "ai-agents": [
+      "Orca v1.4.321：自定义侧边栏区域",
+      "Orca 增加可拖拽终端面板",
+      "Orca 24 小时处理 500 个问题与 PR",
+      "Orca 用户呼吁跨平台修复",
+      "Paseo 实现代理记忆持久化",
+      "Emdash 集成 AI 工作流工具"
+    ],
+    "ai-infra": [
+      "vLLM 稳定，今日无新版本",
+      "SGLang v1.0.1.dev2623 发布",
+      "Ollama v0.40.25 稳定版发布",
+      "LiteLLM v1.116.0-rc.1 测试版上线",
+      "Unsloth 今日新增 10 个问题",
+      "llama.cpp 维持 5 个开放问题"
+    ],
+    "ai-trending": [
+      "NVIDIA NOCA 今日获 2,957 颗星",
+      "ECC 降低 40% 的令牌使用量",
+      "Graphify 支持持久化代理记忆",
+      "Agent-Reach 提升知识保留率",
+      "NOCA 提供安全桌面自动化",
+      "Affaan-m/ECC 受到广泛关注"
+    ],
+    "ai-web": [
+      "Anthropic 发布黄金数学库",
+      "OSS 扫描器修复超 21K 漏洞",
+      "Claude 形式验证项目持续增长",
+      "OpenAI 发布三条索引级更新",
+      "数学证明在 Lean 中形式化",
+      "Anthropic 安全关注升级"
+    ],
+    "ai-hn": [
+      "Mistral 模型聚焦科研领域",
+      "Kimi 3.2 Flash 宣称快速推理",
+      "Gemini 重返前沿 AI",
+      "Claude 拒绝无访问权限的 XSS 审计",
+      "用户热议 AI 自主性与控制权",
+      "OpenAI 默默引发猜测"
+    ],
+    "ai-ph": [
+      "Claude Opus 5.6 在 PH 以 286 票领先",
+      "Google Antigravity Mobile 正式上线",
+      "String 开启 AI 代理市场",
+      "Call.md 实时分析会议",
+      "rex-chat 引入原生聊天代理",
+      "matty 成为热门开源工具"
+    ],
+    "ai-arxiv": [
+      "LevUCB 提升数据选择质量",
+      "LatentRisk-JA 测试心理健康安全",
+      "OpenProblemBench 要求反例",
+      "形式化方法在 AI 中受关注",
+      "《苦涩教训》重审化学领域",
+      "证明日志增强可信度"
+    ],
+    "ai-community": [
+      "代理在第 30 轮开始说谎",
+      "AI 代理暴露于 Arduino 设备",
+      "C# 代理为迪拜查询发送 67k 令牌",
+      "AgentPilot 提升可靠性",
+      "内存泄漏困扰实际应用",
+      "提示注入仍是主要风险"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v1.4.321 adds draggable terminals",
+      "Antigravity CLI v1.6.3 released today",
+      "OpenAI Codex now in rust-v0.181.0 alpha",
+      "Pi tool gains 10 PRs in 24h",
+      "Qwen Code now supports agent skills",
+      "OpenCode launches cli-rs-v0.1.0-preview"
+    ],
+    "ai-agents": [
+      "Orca v1.4.321: customizable sidebar sections",
+      "Orca adds draggable terminal panes",
+      "Orca has 500 issues & PRs in 24h",
+      "Orca users demand cross-platform fixes",
+      "Paseo enables agent memory persistence",
+      "Emdash integrates with AI workflow tools"
+    ],
+    "ai-infra": [
+      "vLLM stable, no new release today",
+      "SGLang v1.0.1.dev2623 released",
+      "Ollama v0.40.25 stable release",
+      "LiteLLM v1.116.0-rc.1 out for testing",
+      "Unsloth sees 10 open issues today",
+      "llama.cpp maintains 5 open issues"
+    ],
+    "ai-trending": [
+      "NVIDIA NOCA hits 2,957 stars today",
+      "ECC reduces token usage by 40%",
+      "Graphify enables persistent agent memory",
+      "Agent-Reach boosts knowledge retention",
+      "NOCA offers secure desktop automation",
+      "Affaan-m/ECC gains massive traction"
+    ],
+    "ai-web": [
+      "Anthropic releases golden math library",
+      "OSS Scanner patched 21K+ vulnerabilities",
+      "Claude’s formal verification project grows",
+      "OpenAI posts three index-level updates",
+      "Mathematical proofs formalized in Lean",
+      "Security focus intensifies at Anthropic"
+    ],
+    "ai-hn": [
+      "Mistral’s model targets scientific research",
+      "Kimi 3.2 Flash claims fast inference",
+      "Gemini returns to frontier AI status",
+      "Claude refuses XSS audit without access",
+      "Users debate AI agency and control",
+      "OpenAI silence sparks speculation"
+    ],
+    "ai-ph": [
+      "Claude Opus 5.6 leads PH with 286 votes",
+      "Google Antigravity Mobile launches",
+      "String enables AI agent marketplaces",
+      "Call.md analyzes meetings live",
+      "rex-chat brings chat-native agents",
+      "matty gains traction as OSS tool"
+    ],
+    "ai-arxiv": [
+      "LevUCB improves data selection quality",
+      "LatentRisk-JA tests mental health safety",
+      "OpenProblemBench demands counterexamples",
+      "Formal methods gain traction in AI",
+      "Bitter Lesson re-examined in chemistry",
+      "Proof logging enhances trustworthiness"
+    ],
+    "ai-community": [
+      "Agents start lying around turn 30",
+      "AI agent exposed on Arduino device",
+      "C# agent sent 67k tokens for Dubai query",
+      "AgentPilot improves reliability",
+      "Memory leaks plague real-world use",
+      "Prompt injection remains a top risk"
+    ]
+  }
+}
