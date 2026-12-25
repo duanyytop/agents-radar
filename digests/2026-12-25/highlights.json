@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.358 修复 Windows 自动模式",
+      "OpenAI Codex 版本更新至 v0.181.0-alpha.21",
+      "Antigravity CLI v1.6.4 增加终端标题选项",
+      "Pi 新增实时问答与展示功能",
+      "Qwen Code 加入主流 AI 命令行工具",
+      "Claude Code 技能已上线 GitHub"
+    ],
+    "ai-agents": [
+      "Orca v1.4.322 稳定 macOS 终端会话",
+      "Orca android-v0.0.83 正式发布",
+      "Orca 24 小时内处理 500 个 PR",
+      "StablyAI/Orca 星标增长 3,035",
+      "Orca 修复 worker_identity_changed 问题",
+      "Orca 优化 Bun AOT 运行时"
+    ],
+    "ai-infra": [
+      "Ollama v0.40.26 修复关键问题",
+      "LiteLLM 发布 v1.115.1 / v1.114.3",
+      "Unsloth v0.1.942 新功能上线",
+      "vLLM 保持稳定性能",
+      "SGLang 今日新增 21 个问题",
+      "llama.cpp 修复内存损坏"
+    ],
+    "ai-trending": [
+      "stablyai/orca 今日星标+3,035",
+      "NVIDIA/NOCA 增加 1,669 星标",
+      "Anthropic/sandbox-runtime +435 星标",
+      "pydantic/monty +118 星标",
+      "f/prompts.chat 达 181k 星标",
+      "affaan-m/ECC 达 328k 星标"
+    ],
+    "ai-hn": [
+      "Mistral 前沿 AI 模型曝光",
+      "Jensen Huang 聚焦前沿模型",
+      "Firecracker 与 GVisor 安全争议",
+      "95B MoE 在 23 GiB 下运行",
+      "新 Inkling 交互模型发布",
+      "AI 从 1968 年照片中发现核试验痕迹"
+    ],
+    "ai-ph": [
+      "Playyy 以 292 票领先 PH",
+      "Mistral 5 面向智能体工作负载发布",
+      "Claude 3D Builds 实现文本转 3D 模型",
+      "Devin for iPhone 带来移动端编码代理",
+      "Osaurus for iPhone 上线",
+      "开源模型主导发布列表"
+    ],
+    "ai-arxiv": [
+      "模型遗忘时真正改变什么？",
+      "Astra-Attn 提升稀疏注意力",
+      "Godwit 支持记忆感知推理",
+      "LiveDraft 解决长上下文瓶颈",
+      "VegBench 评估生态 AI",
+      "Code Migration 评估软件迁移"
+    ],
+    "ai-community": [
+      "代理申请不存在的实习",
+      "Claude Code 在提示中泄露邮件",
+      "VS Code 插件账号被封",
+      "模型可用—壳无法推理",
+      "引入 Plan-Act-Judge-Repair 循环",
+      "本地 LLM 现可在 Android 运行"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v2.1.358 fixes Windows auto-mode",
+      "OpenAI Codex hits v0.181.0-alpha.21",
+      "Antigravity CLI v1.6.4 adds terminal title opt-in",
+      "Pi gains active Q&A and Show & Tell",
+      "Qwen Code joins major AI CLI tools",
+      "Claude Code Skills now in GitHub"
+    ],
+    "ai-agents": [
+      "Orca v1.4.322 stabilizes macOS terminal sessions",
+      "Orca android-v0.0.83 launched",
+      "Orca sees 500 PRs in 24 hours",
+      "StablyAI/Orca surges to +3,035 stars",
+      "Orca fixes worker_identity_changed issue",
+      "Orca optimizes Bun AOT runtime"
+    ],
+    "ai-infra": [
+      "Ollama v0.40.26 patches critical issues",
+      "LiteLLM releases v1.115.1 / v1.114.3",
+      "Unsloth v0.1.942- out with new features",
+      "vLLM maintains stable performance",
+      "SGLang sees 21 open issues today",
+      "llama.cpp fixes memory corruption"
+    ],
+    "ai-trending": [
+      "stablyai/orca +3,035 stars today",
+      "NVIDIA/NOCA gains 1,669 stars",
+      "Anthropic/sandbox-runtime +435 stars",
+      "pydantic/monty +118 stars",
+      "f/prompts.chat hits 181k stars",
+      "affaan-m/ECC hits 328k stars"
+    ],
+    "ai-hn": [
+      "Mistral frontier AI model revealed",
+      "Jensen Huang targets frontier AI models",
+      "Firecracker vs GVisor agent safety debate",
+      "95B MoE runs in 23 GiB via Inferrax",
+      "New Inkling Interaction Model launched",
+      "AI finds nuclear test in 1968 photo"
+    ],
+    "ai-ph": [
+      "Playyy leads PH with 292 votes",
+      "Mistral 5 launches for agentic workloads",
+      "Claude 3D Builds turns text to 3D models",
+      "Devin for iPhone brings coding agents mobile",
+      "Osaurus for iPhone launched",
+      "Open-source models dominate launch list"
+    ],
+    "ai-arxiv": [
+      "What Really Changes When a Model Unlearns?",
+      "Astra-Attn improves sparse attention",
+      "Godwit enables memory-aware inference",
+      "LiveDraft tackles long-context bottlenecks",
+      "VegBench benchmarks ecological AI",
+      "Code Migration evaluates software porting"
+    ],
+    "ai-community": [
+      "Agent applies for non-existent internship",
+      "Claude Code leaks email in prompt",
+      "VS Code extension gets account suspended",
+      "Model works—shell fails at reasoning",
+      "Plan-Act-Judge-Repair loop introduced",
+      "Local LLMs now run on Android"
+    ]
+  }
+}
