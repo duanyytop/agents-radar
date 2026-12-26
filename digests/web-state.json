@@ -1,6 +1,6 @@
 {
   "anthropic": {
-    "lastChecked": "2026-12-25T02:44:52.984Z",
+    "lastChecked": "2026-12-26T02:36:31.603Z",
     "seenUrls": {
       "https://www.anthropic.com/news/responsible-scaling-policy-v3": "2026-11-13T22:37:05.591Z",
       "https://www.anthropic.com/research/deprecation-updates-opus-3": "2026-09-09T21:14:42.000Z",
@@ -598,7 +598,7 @@
     }
   },
   "openai": {
-    "lastChecked": "2026-12-25T02:44:54.572Z",
+    "lastChecked": "2026-12-26T02:36:33.183Z",
     "seenUrls": {
       "https://openai.com/index/arvind-kc-chief-people-officer/": "2026-11-03T13:34:40.079Z",
       "https://openai.com/index/put-ai-to-work-for-your-product-team/": "2026-11-10T09:52:35.698Z",
@@ -1597,11 +1597,11 @@
       "https://openai.com/index/next-generation-game-development/": "2026-12-24T20:22:56.460Z",
       "https://openai.com/business/learn/firmware-vulnerability-research-with-codex/": "2026-12-24T13:04:32.180Z",
       "https://openai.com/index/the-demand-for-frontier-intelligence/": "2026-12-21T17:17:47.050Z",
-      "https://openai.com/index/chatgpt-financial-services-updates/": "2026-12-23T23:58:50.123Z",
+      "https://openai.com/index/chatgpt-financial-services-updates/": "2026-12-25T15:23:31.791Z",
       "https://openai.com/index/openai-safety-cases-update/": "2026-12-24T16:03:35.617Z",
       "https://openai.com/index/opening-an-openai-office-in-canada/": "2026-12-22T22:20:03.803Z",
-      "https://openai.com/index/surprising-agent-behavior-in-eim1/": "2026-12-24T04:07:15.969Z",
-      "https://openai.com/index/animating-worlds/": "2026-12-25T02:41:22.369Z"
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/": "2026-12-26T02:27:51.548Z",
+      "https://openai.com/index/animating-worlds/": "2026-12-25T18:08:39.715Z"
     }
   }
 }

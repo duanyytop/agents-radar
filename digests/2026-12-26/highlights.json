@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v1.4.323 新增置顶机器人与待办徽章",
+      "Qwen Code 发布 AOT 打包实现快速执行",
+      "Pi v1.12.0 引入声明式配置",
+      "OpenCode 支持多智能体协同工作流",
+      "Antigravity CLI 现支持本地模型运行",
+      "Orca 移动端发布 iOS 与 Android 符号 v0.0.84"
+    ],
+    "ai-agents": [
+      "Orca v1.4.323：置顶机器人，追踪 Claude 子代理",
+      "Orca 新增‘待你完成’任务徽章提升清晰度",
+      "Orca 优化远程终端启动速度",
+      "Orca 提升大图聊天流畅滚动体验",
+      "Orca 新版本增强会话稳定性",
+      "Orca 在超模式下改善视觉追踪"
+    ],
+    "ai-infra": [
+      "vLLM v0.36.0 发布，含会话感知优化",
+      "SGLang 增加原生代理运行时支持",
+      "Ollama 集成 LiteLLM 统一 API 路由",
+      "Unsloth 加速苹果芯片微调",
+      "LiteLLM 现支持 100+ API 成本追踪",
+      "llama.cpp 首次支持 AMD MI350X"
+    ],
+    "ai-trending": [
+      "dsh-go 将 AI 代理带至移动端无云端依赖",
+      "Agent-Reach 实现自演化个人代理",
+      "PageIndex：边缘计算的隐私优先 RAG",
+      "LEANN 实现高效向量检索",
+      "BerriAI/litellm 星标达 158K，今日新增 271",
+      "pydantic/monty：安全的 Rust 代码执行沙箱"
+    ],
+    "ai-hn": [
+      "Claude Opus 5.6 性价比超越 Fable 5.2",
+      "热门讨论：Anthropic 是否使用拒绝数据？",
+      "邪恶吸引态引发 LLM 安全争议",
+      "Neon vs. Opus 基准测试火爆传播",
+      "社区用户数据隐私担忧上升",
+      "Anthropic 规则遵循性触发安全辩论"
+    ],
+    "ai-ph": [
+      "21st：设计工程师专用 NPM 上线",
+      "Fastdive：Mac 实时识屏执行命令",
+      "n8n Werk：沙箱化 AI 代理环境",
+      "Railway Express：可扩展代理部署",
+      "21st 实现个性化设计模式复用",
+      "Fastdive 利用 macOS 实时屏幕视觉"
+    ],
+    "ai-arxiv": [
+      "RSI-Galaxy：递归自我改进框架",
+      "RSIBench：评测代理进化能力",
+      "审计 LLM 评审员揭示位置偏见",
+      "LLM 更青睐重写论文",
+      "跨载体攻击暴露代理控制缺陷",
+      "MurdokuBench 测试组合推理"
+    ],
+    "ai-community": [
+      "代理推理轨迹常与工具调用矛盾",
+      "协作难题：多智能体流程中责任归属？",
+      "WebMCP 工具列表为空？早期失败征兆",
+      "以 LLM 为裁判：偏见破坏公平性",
+      "真实验证需审计执行日志",
+      "构建 AI 工厂，而非仅助手"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v1.4.323 adds pinned bots & needs-you badges",
+      "Qwen Code launches AOT packaging for faster execution",
+      "Pi v1.12.0 introduces declarative configuration",
+      "OpenCode enables multi-agent swarm workflows",
+      "Antigravity CLI now supports local model execution",
+      "Orca mobile releases iOS & Android symbols v0.0.84"
+    ],
+    "ai-agents": [
+      "Orca v1.4.323: pin bots, track Claude subagents",
+      "Orca adds 'Needs You' task badges for clarity",
+      "Orca improves remote terminal startup speed",
+      "Orca enhances smooth scrolling in large image chats",
+      "Orca boosts session stability with new release",
+      "Orca gains better visual tracking in ultramode"
+    ],
+    "ai-infra": [
+      "vLLM v0.36.0 released with session-aware optimizations",
+      "SGLang adds agent-native runtime support",
+      "Ollama integrates LiteLLM for unified API routing",
+      "Unsloth accelerates fine-tuning on Apple Silicon",
+      "LiteLLM now supports cost tracking across 100+ APIs",
+      "llama.cpp adds first-class AMD MI350X support"
+    ],
+    "ai-trending": [
+      "dsh-go brings AI agents to mobile without cloud",
+      "Agent-Reach enables self-evolving personal agents",
+      "PageIndex: privacy-first RAG at the edge",
+      "LEANN delivers high-efficiency vector retrieval",
+      "BerriAI/litellm hits 158K stars with +271 today",
+      "pydantic/monty: secure Rust sandbox for code exec"
+    ],
+    "ai-hn": [
+      "Claude Opus 5.6 beats Fable 5.2 at half cost",
+      "Viral thread: Did Anthropic use opted-out data?",
+      "Evil attractor states spark alarmist LLM debate",
+      "Neon vs. Opus benchmark comparison goes viral",
+      "User data privacy concerns surge in community",
+      "Anthropic's rule-following sparks safety debate"
+    ],
+    "ai-ph": [
+      "21st: NPM for design engineers launches",
+      "Fastdive: Mac sees screen, executes commands",
+      "n8n Werk: sandboxed AI agent environment",
+      "Railway Express: scalable agent deployment",
+      "21st enables personalized design pattern reuse",
+      "Fastdive uses real-time screen vision on macOS"
+    ],
+    "ai-arxiv": [
+      "RSI-Galaxy: recursive self-improvement framework",
+      "RSIBench: benchmarks agent evolution capabilities",
+      "Auditing LLM judges reveals positional bias",
+      "LLM reviewers favor LLM-rewritten papers",
+      "Cross-carrier attacks expose agent harness flaws",
+      "MurdokuBench tests compositional reasoning"
+    ],
+    "ai-community": [
+      "Agent reasoning traces often contradict tool calls",
+      "Handoff problem: who owns outcome in multi-agent flows?",
+      "WebMCP tool list empty? Early sign of failure",
+      "LLM as a judge: bias undermines fairness",
+      "Real validation requires auditing execution logs",
+      "Build AI factories, not just helpers"
+    ]
+  }
+}
