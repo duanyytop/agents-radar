@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code：新技能API上线",
+      "OpenAI Codex：24小时内发布2个测试版",
+      "Qwen Code v0.32.0：重大变更",
+      "Antigravity CLI：今日无更新",
+      "Pi：PR活跃，暂无发布",
+      "OpenCode：Rust原生CLI预览"
+    ],
+    "ai-agents": [
+      "Orca Android v0.0.85：视频保存至相册",
+      "Orca：24小时内处理500个问题与PR",
+      "Paseo：多智能体编排需求",
+      "Paradev：持久化状态请求",
+      "cmux：移动网络修复",
+      "Emdash：需优化UI/UX控制"
+    ],
+    "ai-infra": [
+      "vLLM：CUDA图与推测解码",
+      "SGLang：扩展至T-Head/Ascend",
+      "llama.cpp：GPU崩溃报告",
+      "Ollama：本地模型部署",
+      "LiteLLM：网关编排",
+      "Unsloth：训练加速"
+    ],
+    "ai-trending": [
+      "Horizon：自主网页代理",
+      "Graphify：无向量RAG检索",
+      "Caveman：轻量级本地代理",
+      "alibaba/open-code-review：433颗星",
+      "google-gemini/demolab：740颗星",
+      "ollama/ollama：191k颗星"
+    ],
+    "ai-web": [
+      "Anthropic：数学黄金库",
+      "Claude：钴边流形形式证明",
+      "数学库：Lean代码验证",
+      "David Jordan：量子拓扑学家",
+      "AI增强形式验证",
+      "协作数学语料库"
+    ],
+    "ai-hn": [
+      "前沿AI笔记本端：延迟11个月",
+      "超智能1：7290万最优表现",
+      "Claude Opus 5.6：疑虑成真",
+      "美国法案：AI模型身份验证",
+      "zLLM：高效本地大模型",
+      "Rogue：抗越狱编辑"
+    ],
+    "ai-ph": [
+      "Pushary for Partners：代理提示",
+      "Neutrino-2：4.8GB前沿模型",
+      "Bun 1.5：JS/TS转原生二进制",
+      "Vercel Drives：持久化存储",
+      "ElevenCreative：AI内容工具",
+      "ChatGPT：音频生成"
+    ],
+    "ai-community": [
+      "Sentry：SEO代理漏洞曝光",
+      "代理知代码有误",
+      "AI导师浪费67%令牌",
+      "提示注入：重大风险",
+      "可观测性：智能体关键",
+      "Grug Brain AI：认知模型"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code: New Skills API launched",
+      "OpenAI Codex: 2 alpha releases in 24h",
+      "Qwen Code v0.32.0: Breaking changes",
+      "Antigravity CLI: No updates today",
+      "Pi: Active PRs, no release",
+      "OpenCode: Rust-native CLI preview"
+    ],
+    "ai-agents": [
+      "Orca Android v0.0.85: Save videos to gallery",
+      "Orca: 500 issues, 500 PRs in 24h",
+      "Paseo: Multi-agent orchestration demand",
+      "Paradev: Persistent state requests",
+      "cmux: Mobile connectivity fixes",
+      "Emdash: UI/UX control needs"
+    ],
+    "ai-infra": [
+      "vLLM: CUDA graphs & speculative decoding",
+      "SGLang: T-Head/Ascend expansion",
+      "llama.cpp: GPU crash reports",
+      "Ollama: Local model deployment",
+      "LiteLLM: Gateway orchestration",
+      "Unsloth: Training acceleration"
+    ],
+    "ai-trending": [
+      "Horizon: Autonomous web agents",
+      "Graphify: Vectorless RAG retrieval",
+      "Caveman: Lightweight local agent",
+      "alibaba/open-code-review: 433 stars",
+      "google-gemini/demolab: 740 stars",
+      "ollama/ollama: 191k stars"
+    ],
+    "ai-web": [
+      "Anthropic: Golden Library for math",
+      "Claude: Formal proof of cobordism",
+      "Math library: Lean code verified",
+      "David Jordan: Quantum topologist",
+      "AI-augmented formal verification",
+      "Collaborative math corpus"
+    ],
+    "ai-hn": [
+      "Frontier AI on laptops: 11 months late",
+      "Superintelligence 1: 72.9M SOTA",
+      "Claude Opus 5.6: Paranoia confirmed",
+      "US bill: AI model identity checks",
+      "zLLM: Efficient local LLMs",
+      "Rogue: Jailbreak-resistant editing"
+    ],
+    "ai-ph": [
+      "Pushary for Partners: Agent prompts",
+      "Neutrino-2: 4.8GB frontier model",
+      "Bun 1.5: JS/TS to native binaries",
+      "Vercel Drives: Persistent storage",
+      "ElevenCreative: AI content tool",
+      "ChatGPT: Audio generation"
+    ],
+    "ai-community": [
+      "Sentry: Exposed SEO agent flaw",
+      "Agent knew code was wrong",
+      "AI tutor wasted 67% tokens",
+      "Prompt injection: Major risk",
+      "Observability: Critical for agents",
+      "Grug Brained AI: Cognitive models"
+    ]
+  }
+}
