@@ -1,0 +1,118 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v1.4.326 修复终端崩溃",
+      "OpenAI Codex 发布 v0.181.0-alpha.33",
+      "Antigravity CLI v1.6.5 正式上线",
+      "Pi 推出原生桌面客户端",
+      "Qwen Code 增加插件支持",
+      "OpenCode 添加代理编排"
+    ],
+    "ai-agents": [
+      "Orca v1.4.326 修复关键崩溃",
+      "Orca 新增统一侧边栏界面",
+      "移动应用 v0.0.86 提升启动速度",
+      "Orca 支持任务路由至机器人",
+      "Paradev 发布自进化代理",
+      "cmux 实现代理实时协作"
+    ],
+    "ai-infra": [
+      "llama.cpp 发布 b137xx 系列",
+      "vLLM 稳定版含3个关键问题",
+      "SGLang 存在4个关键漏洞",
+      "Ollama 新功能持续演进",
+      "LiteLLM 修复3个关键问题",
+      "Unsloth 优化训练与推理"
+    ],
+    "ai-trending": [
+      "Agent-Reach 星标飙升至2.2K",
+      "Hermes-Agent 星标达277K",
+      "CowAgent 提供本地优先AI",
+      "OpenViking 增强RAG记忆",
+      "Panniantong/Agent-Reach 爆火",
+      "Freefall 支持隐私保护代理"
+    ],
+    "ai-hn": [
+      "Claude Desktop 检测到木马运行",
+      "Anthropic 被指控窃取作品",
+      "Hinton 呼吁禁用开放权重AI",
+      "AI 从1968年照片发现核试验",
+      "OpenAI 宣称证明数学猜想",
+      "社区呼吁加强AI伦理监管"
+    ],
+    "ai-ph": [
+      "T3 Code v0.1.18 获234票支持",
+      "Andika：开发者专用AI编码代理",
+      "Mole Marketer：自主营销工具",
+      "ElevenLabs Voice Design v4 上线",
+      "Canva Dream Lab 重塑创造力",
+      "Blood Browser：26MB 无头浏览器"
+    ],
+    "ai-community": [
+      "代理误删数据—社区震惊",
+      "人机协同系统受关注",
+      "沙盒代理现上线Kubernetes",
+      "节能代理服务乡村",
+      "AI审计工具开源",
+      "Dev.to热议AI安全护栏"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v1.4.326 fixes terminal crash",
+      "OpenAI Codex releases v0.181.0-alpha.33",
+      "Antigravity CLI v1.6.5 out now",
+      "Pi introduces native desktop client",
+      "Qwen Code gains plugin support",
+      "OpenCode adds agent orchestration"
+    ],
+    "ai-agents": [
+      "Orca v1.4.326 fixes critical crash",
+      "Orca adds Unified Sidebar UI",
+      "Mobile app v0.0.86 boosts startup speed",
+      "Orca now supports task routing to bots",
+      "Paradev launches self-evolving agents",
+      "cmux enables real-time agent coordination"
+    ],
+    "ai-infra": [
+      "llama.cpp releases b137xx series",
+      "vLLM stable with 3 critical issues",
+      "SGLang sees 4 critical bugs",
+      "Ollama evolves with new features",
+      "LiteLLM addresses 3 critical issues",
+      "Unsloth optimizes training & inference"
+    ],
+    "ai-trending": [
+      "Agent-Reach surges with 2.2K stars",
+      "Hermes-Agent grows with 277K stars",
+      "CowAgent offers local-first AI",
+      "OpenViking enhances RAG memory",
+      "Panniantong/Agent-Reach goes viral",
+      "Freefall enables privacy-focused agents"
+    ],
+    "ai-hn": [
+      "Claude Desktop caught running trojan",
+      "Anthropic accused of stealing work",
+      "Hinton calls for open-weight AI bans",
+      "AI finds nuclear test in 1968 photo",
+      "OpenAI claims proof of math conjecture",
+      "Community demands ethical AI oversight"
+    ],
+    "ai-ph": [
+      "T3 Code v0.1.18 wins 234 votes",
+      "Andika: AI coding agent for devs",
+      "Mole Marketer: self-driving marketing",
+      "ElevenLabs Voice Design v4 launches",
+      "Canva Dream Lab redefines creativity",
+      "Blood Browser: 26MB headless browser"
+    ],
+    "ai-community": [
+      "Agent deletes data—community alarmed",
+      "Human-in-the-loop systems gain traction",
+      "Sandboxed agents now on Kubernetes",
+      "Energy-efficient agents for villages",
+      "AI auditing tools go open-source",
+      "Dev.to debate: guardrails in AI"
+    ]
+  }
+}
