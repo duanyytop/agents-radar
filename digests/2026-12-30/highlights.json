@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code：今日10大热点",
+      "OpenAI Codex：24小时内12个关键PR",
+      "Antigravity CLI v1.6.5发布",
+      "OpenCode v2.7.0 12月30日上线",
+      "Pi工具：10个活跃讨论",
+      "Claude Code技能：新功能聚焦"
+    ],
+    "ai-agents": [
+      "Orca：android-v0.0.88新增折叠屏支持",
+      "Orca：iOS符号v0.0.87用于调试",
+      "Orca：+按钮一键输入",
+      "Orca：实验性Threads V2上线",
+      "Orca：今日500个问题，500个PR",
+      "Orca：移动端稳定性持续优化"
+    ],
+    "ai-infra": [
+      "vLLM：KV卸载进展",
+      "SGLang：NPU/ROCm支持扩展",
+      "llama.cpp：安全补丁发布",
+      "Ollama：本地LLM运行时稳定",
+      "LiteLLM：编排获关注",
+      "Unsloth：微调对接运行时"
+    ],
+    "ai-trending": [
+      "Agent-Reach：自主网络代理兴起",
+      "Hermes-Agent：实时社交行动",
+      "Firecrawl：可扩展私有RAG",
+      "RAGFlow：低成本知识引擎",
+      "Ollama：191K星标，本地优先AI",
+      "LangChain：151K星标，代理平台"
+    ],
+    "ai-hn": [
+      "Anthropic遭质疑：指纹暴露",
+      "Glistening Summit：新型AI追踪法",
+      "Nemotron 4胜过Claude Fable 5.2？",
+      "Trapman：AI代理蜜罐迷宫",
+      "驯化Inkling 2的奖励追逐",
+      "AI安全辩论主导Hacker News"
+    ],
+    "ai-ph": [
+      "Lanes by Polylane：自进化代理",
+      "代理商业世界模型",
+      "Conjuro：AI自动处理自由职业账单",
+      "AIWriteBook：以你声音出版",
+      "Doppio：实时多语言笔记",
+      "从零开始的AI工程：新课程"
+    ],
+    "ai-arxiv": [
+      "X0R稳定高学习率训练",
+      "晚层防护导致误报",
+      "诊断代理中的‘经验幻觉’",
+      "模拟中封闭世界谬误暴露",
+      "医疗分期混合推理",
+      "量化保持模型保真度"
+    ],
+    "ai-community": [
+      "AI代理无法被创作者审计",
+      "52份报告中44份为假",
+      "共识虚假：代理一致却出错",
+      "测试框架是产品一部分",
+      "AI代理工作流中的令牌浪费",
+      "Kubernetes权限管理"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code: 10 hot issues today",
+      "OpenAI Codex: 12 key PRs in 24h",
+      "Antigravity CLI v1.6.5 released",
+      "OpenCode v2.7.0 launched Dec 30",
+      "Pi tool: 10 active discussions",
+      "Claude Code Skills: new feature focus"
+    ],
+    "ai-agents": [
+      "Orca: android-v0.0.88 adds foldable support",
+      "Orca: iOS symbols v0.0.87 for debugging",
+      "Orca: One-box input via + button",
+      "Orca: Experimental Threads V2 live",
+      "Orca: 500 issues, 500 PRs today",
+      "Orca: mobile stability focus continues"
+    ],
+    "ai-infra": [
+      "vLLM: KV offloading progress",
+      "SGLang: NPU/ROCm support expanding",
+      "llama.cpp: security patch released",
+      "Ollama: local LLM runtime stable",
+      "LiteLLM: orchestration gains traction",
+      "Unsloth: fine-tuning meets runtime"
+    ],
+    "ai-trending": [
+      "Agent-Reach: autonomous web agents rise",
+      "Hermes-Agent: real-time social action",
+      "Firecrawl: scalable private RAG",
+      "RAGFlow: low-cost knowledge engine",
+      "Ollama: 191K stars, local-first AI",
+      "LangChain: 151K stars, agent platform"
+    ],
+    "ai-hn": [
+      "Anthropic under fire: fingerprinting exposed",
+      "Glistening Summit: new AI tracking method",
+      "Nemotron 4 beats Claude Fable 5.2?",
+      "Trapman: honeypot maze for AI agents",
+      "Taming reward seeking in Inkling 2",
+      "AI safety debates dominate HN"
+    ],
+    "ai-ph": [
+      "Lanes by Polylane: self-improving agents",
+      "World Model for Agentic Commerce",
+      "Conjuro: AI automates freelance billing",
+      "AIWriteBook: publish in your voice",
+      "Doppio: real-time multilingual notes",
+      "AI Engineering from Scratch: new course"
+    ],
+    "ai-arxiv": [
+      "X0R stabilizes high-learning-rate training",
+      "Late-layer guardrails cause false negatives",
+      "Diagnosing 'experience mirage' in agents",
+      "Closed-world fallacy exposed in sims",
+      "Hybrid reasoning for medical staging",
+      "Quantization preserves model fidelity"
+    ],
+    "ai-community": [
+      "AI agents can't be audited by creators",
+      "44/52 agent reports were false",
+      "False consensus: agents agree but err",
+      "Test harness is part of the product",
+      "Token waste in AI agent workflows",
+      "Permission management in Kubernetes"
+    ]
+  }
+}
