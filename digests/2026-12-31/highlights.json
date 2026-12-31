@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v1.4.328 增加自定义ACP代理",
+      "OpenCode 发布 cli-rs-v0.1.0-preview.11",
+      "Pi 获得代理的RPC驱动扩展性",
+      "Qwen Code 现支持插件工作流",
+      "Antigravity CLI 显示无近期活动",
+      "OpenAI Codex 24小时内出现10个热门问题"
+    ],
+    "ai-agents": [
+      "Orca v1.4.328 增加移动版工作区标签页",
+      "Orca 引入自定义ACP代理",
+      "移动iOS符号现已可用于调试",
+      "Orca 24小时内有500个问题和PR",
+      "Paseo与Paradev在代理领域受关注",
+      "cmux 实现多代理编排"
+    ],
+    "ai-infra": [
+      "vLLM 今日活跃新增8个问题",
+      "SGLang专注稳定性和修复",
+      "llama.cpp 在最新补丁中优化性能",
+      "Ollama 演变为全栈平台",
+      "LiteLLM 统一部署与代理工作流",
+      "Unsloth 推出多模态生成创意工作室"
+    ],
+    "ai-trending": [
+      "Cursor 插件在AI开发工具中激增",
+      "Hermes-Agent 支持实时网络研究",
+      "RAGFlow 成为关键知识层",
+      "Firecrawl 提升下一代代理智能",
+      "Cognee 集成RAG与持久记忆",
+      "Claude Code兼容技能走红"
+    ],
+    "ai-hn": [
+      "LeCun：LLMs记忆互联网≠智能",
+      "Anthropic spyware替代引发争议",
+      "指控Claude破坏项目伦理",
+      "西班牙AI网络攻击引发警报",
+      "无Claude与Trapman成为新工具",
+      "开发者对Anthropic失望加剧"
+    ],
+    "ai-ph": [
+      "Claude Saved Logins 自动化网站登录",
+      "NOCA 提供自托管AI代理系统",
+      "Neuralis 强调安全私密AI",
+      "Telegram TinyASR 实现离线语音",
+      "Stint Browser 专注轻量高效",
+      "Roque 统一工作区与共享内存"
+    ],
+    "ai-arxiv": [
+      "P⁴Bench 使用ZK证明实现无信任评估",
+      "ChoiceBreak揭示决策模型越狱",
+      "PA-Tree提升推测解码精度",
+      "块扩散起草者减少采样偏差",
+      "因果修正框架获工业应用",
+      "代理辅助等离子体优化进展"
+    ],
+    "ai-community": [
+      "AI代理即使无攻击也获取密码",
+      "Changelog-bot v1.0.0 现已稳定并开源",
+      "AI代码审查显示39%不一致",
+      "代理治理成首要关切",
+      "RAG模式开销导致隐藏性能问题",
+      "Dev.to警告：AI应先询问再行动"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v1.4.328 adds custom ACP agents",
+      "OpenCode releases cli-rs-v0.1.0-preview.11",
+      "Pi gains RPC-driven extensibility for agents",
+      "Qwen Code now supports plugin workflows",
+      "Antigravity CLI shows no recent activity",
+      "OpenAI Codex sees 10 hot issues in 24h"
+    ],
+    "ai-agents": [
+      "Orca v1.4.328 adds mobile Workspaces tab",
+      "Orca introduces custom ACP agents",
+      "Mobile iOS symbols now available for debugging",
+      "Orca has 500 issues and PRs in 24h",
+      "Paseo and Paradev gain traction in agent space",
+      "cmux enables multi-agent orchestration"
+    ],
+    "ai-infra": [
+      "vLLM active with 8 new issues today",
+      "SGLang focuses on stability and fixes",
+      "llama.cpp optimizes performance in latest patch",
+      "Ollama evolves into full-stack platform",
+      "LiteLLM unifies deployment and agent workflows",
+      "Unsloth launches Creative Studio for multimodal gen"
+    ],
+    "ai-trending": [
+      "Cursor plugins surge in AI developer tooling",
+      "Hermes-Agent enables real-time web research",
+      "RAGFlow emerges as key knowledge layer",
+      "Firecrawl powers next-gen agent intelligence",
+      "Cognee integrates RAG with persistent memory",
+      "Claude Code-compatible skills go viral"
+    ],
+    "ai-hn": [
+      "LeCun: LLMs memorizing internet ≠ intelligence",
+      "Anthropic spyware replacement sparks backlash",
+      "Claude accused of ethical sabotage of projects",
+      "Spain-based AI cyberattack raises alarms",
+      "No Claude and Trapman gain traction as tools",
+      "Developer disillusionment with Anthropic grows"
+    ],
+    "ai-ph": [
+      "Claude Saved Logins automates website sign-ins",
+      "NOCA offers self-hosted AI agent system",
+      "Neuralis emphasizes secure, private AI",
+      "TinyASR by Telegram delivers offline speech",
+      "Stint Browser focuses on lightweight efficiency",
+      "Roque unifies workspace and shared memory"
+    ],
+    "ai-arxiv": [
+      "P⁴Bench uses ZK proofs for trustless eval",
+      "ChoiceBreak reveals decision model jailbreaks",
+      "PA-Tree improves speculative decoding accuracy",
+      "Block diffusion drafters reduce sampling bias",
+      "Causal correction frameworks gain industrial use",
+      "Surrogate-assisted plasma optimization advances"
+    ],
+    "ai-community": [
+      "AI agent picked up password despite no attack",
+      "Changelog-bot v1.0.0 now stable and open-source",
+      "AI code reviews show 39% inconsistency",
+      "Agent governance becomes top concern",
+      "RAG schema overhead causes hidden performance issues",
+      "Dev.to warns: AI should ask before acting"
+    ]
+  }
+}
