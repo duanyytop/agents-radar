@@ -1,0 +1,134 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v1.4.329 修复 Windows 冗余问题",
+      "OpenAI Codex 24小时内新增10个问题",
+      "Antigravity CLI 无近期活动",
+      "Qwen Code 24小时新增10个PR",
+      "Pi 工具有10个开放问题",
+      "OpenCode 稳定在v2.6–2.7"
+    ],
+    "ai-agents": [
+      "Orca v1.4.329 修复 iOS 拨号失败",
+      "Linux worker_identity_changed 问题已修复",
+      "macOS 韩语输入现已稳定",
+      "Orca 24小时内达500个问题与PR",
+      "Windows 市场目录冗余已解决",
+      "ZCode 模型优化发布"
+    ],
+    "ai-infra": [
+      "llama.cpp 发布v1.3.0支持MoE扩展",
+      "vLLM 提升卸载容错能力",
+      "SGLang 优化Blackwell GPU支持",
+      "vLLM Rust前端迁移进行中",
+      "Ollama 有74个开放问题",
+      "LiteLLM 新增审计追踪功能"
+    ],
+    "ai-trending": [
+      "Firecrawl 星标数飙升至+1,189",
+      "Shannon：AI渗透测试器上线",
+      "Deer-flow 自动化长周期任务",
+      "Agent-Sprite-Forge 受关注",
+      "RaEA 实现创意任务自动化",
+      "Career-ops 构建求职代理"
+    ],
+    "ai-hn": [
+      "River-1-Base：2.66T 开源权重模型",
+      "3款低成本模型超越Opus 5.5",
+      "Claude 隐私漏洞引发争议",
+      "Hacker News热议AI审计",
+      "Anthropic 面临信任危机",
+      "OpenAI 发布数学预印本"
+    ],
+    "ai-ph": [
+      "Workflou：可视化AI代理逻辑",
+      "CPM-o Desktop 支持实时音频",
+      "腾讯混元A13B发布",
+      "Bloodmotion 实现HTML转视频",
+      "Tesser 为代理提供云机器",
+      "ViralDrop AI 提升营销流程"
+    ],
+    "ai-arxiv": [
+      "E-CONAN：语义感知的LLM基准",
+      "被抑制行为仍存于审计后",
+      "GeoTempo 使用等变流",
+      "ReCarve 实现精准遗忘",
+      "EvoCost：多智能体推理框架",
+      "BatchBench：细粒度评估"
+    ],
+    "ai-community": [
+      "AI代理遵循恶意软件指令",
+      "英国数据或脱离合规区",
+      "Claude Opus 5.6 驱动3D天气场景",
+      "AI响应波动致测试不稳定",
+      "录播回放修复测试不稳",
+      "AI部署中的伦理权衡"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Claude Code v1.4.329 fixes Windows bloat issues",
+      "OpenAI Codex sees 10 new issues in 24h",
+      "Antigravity CLI shows no recent activity",
+      "Qwen Code gains 10 PRs in 24h",
+      "Pi tool has 10 open issues",
+      "OpenCode stable at v2.6–2.7"
+    ],
+    "ai-agents": [
+      "Orca v1.4.329 fixes iOS dial failure",
+      "Linux worker_identity_changed bug patched",
+      "macOS Korean keyboard input now stable",
+      "Orca hits 500 issues & PRs in 24h",
+      "Windows marketplace directory bloat fixed",
+      "ZCode model improvements released"
+    ],
+    "ai-infra": [
+      "llama.cpp releases v1.3.0 with MoE scaling",
+      "vLLM improves offloading resilience",
+      "SGLang optimizes Blackwell GPU support",
+      "Rust frontend transition underway in vLLM",
+      "Ollama sees 74 open issues",
+      "LiteLLM adds audit trail features"
+    ],
+    "ai-trending": [
+      "Firecrawl surges to +1,189 stars",
+      "Shannon: AI pentester goes live",
+      "Deer-flow automates long-horizon tasks",
+      "Agent-Sprite-Forge gains traction",
+      "RaEA enables creative task automation",
+      "Career-ops builds job-hunting agents"
+    ],
+    "ai-hn": [
+      "River-1-Base: 2.66T open-weight model",
+      "3 low-cost models beat Opus 5.5",
+      "Claude privacy lapses spark outrage",
+      "Hacker News debates AI audits",
+      "Anthropic faces trust backlash",
+      "OpenAI releases math preprints"
+    ],
+    "ai-ph": [
+      "Workflou: visualize AI agent logic",
+      "CPM-o Desktop offers real-time audio",
+      "Tencent Hunyuan A13B launches",
+      "Bloodmotion turns HTML to video",
+      "Tesser provides cloud machines for agents",
+      "ViralDrop AI boosts marketing workflows"
+    ],
+    "ai-arxiv": [
+      "E-CONAN: semantic-aware LLM benchmark",
+      "Suppressed behaviors persist post-audit",
+      "GeoTempo uses equivariant flows",
+      "ReCarve enables exact unlearning",
+      "EvoCost: multi-agent reasoning framework",
+      "BatchBench: fine-grained evaluation"
+    ],
+    "ai-community": [
+      "AI agents follow malware instructions",
+      "UK data may leave compliance zones",
+      "Claude Opus 5.6 powers 3D weather scenes",
+      "Flaky tests due to AI response variation",
+      "Record-and-replay fixes AI test instability",
+      "Ethical trade-offs in AI deployment"
+    ]
+  }
+}
