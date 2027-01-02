@@ -1,0 +1,118 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Qwen Code v0.36.0-nightly 发布 SDK v0.1.67",
+      "OpenCode CLI-rs-v0.1.0-preview.12 正式上线",
+      "Claude Code Skills 新增代理编排支持",
+      "Pi CLI 增加多模态输入能力",
+      "Antigravity CLI 首次公开发布",
+      "OpenAI Codex 24小时问题激增至10个"
+    ],
+    "ai-agents": [
+      "Orca android-v0.0.90：玻璃效果界面重构",
+      "Orca 今日新增500+ PR与问题",
+      "Orca 寻求 HarmonyOS 与同步功能",
+      "Paseo 扩展实时协作",
+      "Maestro 引入自愈代理",
+      "Zeron 发布去中心化代理网络"
+    ],
+    "ai-infra": [
+      "vLLM：83个开放问题，核心引擎调优",
+      "SGLang：97个问题，CI 不稳定报告",
+      "llama.cpp：142个开放问题，后端修复",
+      "Ollama：128个问题，稳定性担忧",
+      "Unsloth：支持 MXFP4 与 W4A16 量化",
+      "LiteLLM：多提供方路由更新"
+    ],
+    "ai-trending": [
+      "Firecrawl 达22.8万星标（+909）",
+      "Ollama：19.2万星标，本地模型库",
+      "LangChain4j：Java原生企业级工具",
+      "RAGFlow：持久化上下文感知AI",
+      "Graphify：知识即基础设施",
+      "Cognee：可扩展的 RAG 流水线"
+    ],
+    "ai-hn": [
+      "River-1-Base：2.66T 开源权重大模型",
+      "18 KiB C代码实现语音检测",
+      "Anthropic 数据追踪引发争议",
+      "开源AI代理获得关注",
+      "能源成本基准引发警报",
+      "自托管AI被视为未来保障"
+    ],
+    "ai-ph": [
+      "Firecrawl 人脉搜索：255票",
+      "0security：开源漏洞AI",
+      "Brandy Agents：营销自动化",
+      "ActionMeshV2：视频转3D转换",
+      "Stem Fission：歌曲分离工具",
+      "Gabriel Operator 4.0：团队AI协作"
+    ],
+    "ai-arxiv": [
+      "Sapience：持续学习混合记忆",
+      "长输入悄然抹除安全规则",
+      "SuperMem：全原生超图记忆",
+      "PersonalOSWorld：现实世界代理基准",
+      "泛化惊喜：新评估指标",
+      "可验证无奖励强化学习：对齐进展"
+    ]
+  },
+  "en": {
+    "ai-cli": [
+      "Qwen Code v0.36.0-nightly released with SDK v0.1.67",
+      "OpenCode CLI-rs-v0.1.0-preview.12 now live",
+      "Claude Code Skills adds agent orchestration support",
+      "Pi CLI gains multimodal input capabilities",
+      "Antigravity CLI sees first public release",
+      "OpenAI Codex issues spike to 10 in 24h"
+    ],
+    "ai-agents": [
+      "Orca android-v0.0.90: glass-effect UI overhaul",
+      "500+ PRs and issues in Orca today",
+      "Orca seeks HarmonyOS and sync features",
+      "Paseo expands real-time collaboration",
+      "Maestro introduces self-healing agents",
+      "Zeron launches decentralized agent network"
+    ],
+    "ai-infra": [
+      "vLLM: 83 open issues, core engine tuning",
+      "SGLang: 97 issues, CI instability reported",
+      "llama.cpp: 142 open issues, backend fixes",
+      "Ollama: 128 issues, stability concerns",
+      "Unsloth: MXFP4 & W4A16 quantization support",
+      "LiteLLM: multi-provider routing updates"
+    ],
+    "ai-trending": [
+      "Firecrawl hits 228K stars (+909)",
+      "Ollama: 192K stars, local model hub",
+      "LangChain4j: Java-native enterprise tooling",
+      "RAGFlow: persistent context-aware AI",
+      "Graphify: knowledge as infrastructure",
+      "Cognee: scalable RAG pipelines"
+    ],
+    "ai-hn": [
+      "River-1-Base: 2.66T open-weight LLM",
+      "Speech detection in 18 KiB of C",
+      "Anthropic data tracking sparks backlash",
+      "Open-source AI agents gain traction",
+      "Energy cost benchmark raises alarms",
+      "Self-hosted AI seen as future-proof"
+    ],
+    "ai-ph": [
+      "Firecrawl People Search: 255 votes",
+      "0security: open-source vulnerability AI",
+      "Brandy Agents: marketing automation",
+      "ActionMeshV2: video-to-3D conversion",
+      "Stem Fission: song separation tool",
+      "Gabriel Operator 4.0: team AI collaboration"
+    ],
+    "ai-arxiv": [
+      "Sapience: hybrid memory for continual learning",
+      "Long inputs erase safety rules silently",
+      "SuperMem: omni-native hypergraph memory",
+      "PersonalOSWorld: real-world agent benchmark",
+      "Generalization surprise: new evaluation metric",
+      "Verifiable reward-free RL: alignment advance"
+    ]
+  }
+}
